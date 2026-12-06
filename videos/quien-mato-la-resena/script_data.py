@@ -1,4 +1,4 @@
-# «¿QUIÉN MATÓ A LA RESEÑA?» — cine negro / true crime para etiquetas NFC en Melilla (9:16, ~42 s)
+# «¿QUIÉN MATÓ A LA RESEÑA?» — cine negro / true crime para tarjetas NFC de reseñas en Melilla (9:16, ~42 s)
 # VOICE: (inicio, personaje, texto para la voz, texto del subtítulo)
 # TITLES: (inicio, fin, líneas, estilo, y_centro)    SHOTS: (inicio, fin, plano)
 
@@ -8,10 +8,10 @@ VOICE = [
     (8.40, "paco", "Inspector, la clienta quería dejarnos su opinión… pero no encontraba nuestro perfil.", "Inspector, la clienta quería dejarnos su opinión… pero no encontraba nuestro perfil."),
     (13.2, "marta", "Busqué el nombre, abrí el mapa, bajé, bajé… y me rendí.", "Busqué el nombre, abrí el mapa, bajé, bajé… y me rendí."),
     (16.9, "inspector", "Las pistas: demasiados pasos, nombres mal escritos, enlaces que nadie encuentra.", "Las pistas: demasiados pasos, nombres mal escritos, enlaces que nadie encuentra."),
-    (22.0, "inspector", "Hasta que encontré la pieza que faltaba: una etiqueta NFC.", "Hasta que encontré la pieza que faltaba: una etiqueta NFC."),
-    (26.0, "inspector", "Acercas el móvil… y se abre directamente tu enlace: reseñas, carta, web o contacto.", "Acercas el móvil… y se abre directamente tu enlace: reseñas, carta, web o contacto."),
+    (22.0, "inspector", "Hasta que encontré la pieza que faltaba: una tarjeta NFC.", "Hasta que encontré la pieza que faltaba: una tarjeta NFC."),
+    (26.0, "inspector", "Acercas el móvil… y se abren directamente tus reseñas de Google. Sin buscar nada.", "Acercas el móvil… y se abren directamente tus reseñas de Google. Sin buscar nada."),
     (31.2, "inspector", "Caso cerrado. Que en tu negocio no vuelva a morir ninguna reseña.", "Caso cerrado. Que en tu negocio no vuelva a morir ninguna reseña."),
-    (35.4, "inspector", "Etiquetas NFC por treinta euros. Llama al seiscientos tres, once, cuarenta y cinco, veintiséis.", "Etiquetas NFC por 30 €. Llama al +34 603 11 45 26."),
+    (35.4, "inspector", "Tarjetas NFC por treinta euros. Llama al seiscientos tres, once, cuarenta y cinco, veintiséis.", "Tarjetas NFC por 30 €. Llama al +34 603 11 45 26."),
 ]
 SPEAKER = {"inspector": "INSPECTOR GARRIDO", "paco": "PACO · dueño del bar", "marta": "MARTA · la testigo"}
 EN_OFF = {0, 4, 5, 6, 7, 8}       # índices de VOICE que van en off (voz del narrador-inspector)
@@ -37,12 +37,10 @@ SHOTS = [
 TITLES = [
     (0.4, 4.3, ["¿QUIÉN MATÓ", "A LA *RESEÑA*?"], "noir", 330),
     (21.9, 23.8, ["LA PIEZA", "QUE *FALTABA*"], "noir", 330),
-    (27.8, 28.8, ["*RESEÑAS*"], "uso", 300),
-    (28.8, 29.2, ["*CARTA*"], "uso", 300),
-    (29.2, 29.6, ["*WEB*"], "uso", 300),
-    (29.6, 30.2, ["*CONTACTO*"], "uso", 300),
+    (27.8, 29.0, ["*SIN BUSCAR*"], "uso", 300),
+    (29.0, 30.2, ["*SIN PASOS DE MÁS*"], "uso", 300),
     (31.3, 35.0, ["CASO CERRADO"], "sello", 960),
-    (35.0, 42.5, ["QUE NO MUERA", "*NI UNA RESEÑA MÁS*", "ETIQUETAS NFC: *30 €*", "LLAMA AL", "*+34 603 11 45 26*"], "final", 1180),
+    (35.0, 42.5, ["QUE NO MUERA", "*NI UNA RESEÑA MÁS*", "TARJETAS NFC: *30 €*", "LLAMA AL", "*+34 603 11 45 26*"], "final", 1180),
 ]
 TOTAL = 42.5
 LABELS = {"noche_medieval": "MELILLA LA VIEJA", "lopez_moreno": "CENTRO MODERNISTA", "plaza_espana": "PLAZA DE ESPAÑA",

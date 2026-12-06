@@ -14,29 +14,24 @@ CYAN = (60, 235, 255); MAG = (255, 60, 200); WHITE = (255, 255, 255); YEL = (255
 F_BLACK = C.F_BLACK; F_BOLD = C.F_BOLD; F_MONO = C.F_MONO
 rng = np.random.default_rng(12)
 
-# ------------------------------------------------------------------ la etiqueta NFC (pegatina redonda) en lugar de la tarjeta
-TS = 600
+# ------------------------------------------------------------------ la tarjeta NFC real de reseñas de Google
+TW, THh = 600, 604   # tarjeta NFC real de reseñas de Google (assets/tarjeta_resenas.png)
+TS = TW
 def make_tag():
-    img = Image.new("RGBA", (TS, TS), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
-    yy, xx = np.mgrid[0:TS, 0:TS].astype(np.float32)
-    g = 245 - 25 * (yy / TS) - 10 * (xx / TS)
-    base = to_img(np.stack([g, g, g + 4], 2)).convert("RGBA")
-    mask = Image.new("L", (TS, TS), 0); ImageDraw.Draw(mask).ellipse([4, 4, TS - 5, TS - 5], fill=255)
-    img.paste(base, (0, 0), mask); d = ImageDraw.Draw(img)
-    d.ellipse([4, 4, TS - 5, TS - 5], outline=(200, 205, 215, 255), width=6)
-    d.ellipse([40, 40, TS - 41, TS - 41], outline=(30, 140, 220, 255), width=10)
-    nfc_icon(d, TS / 2 - 20, TS / 2 - 40, 170, (20, 30, 50, 255))
-    d.text((TS / 2, TS / 2 + 150), "NFC", font=font(F_BLACK, 90), fill=(20, 30, 50, 255), anchor="mm")
+    img = Image.open(os.path.join(HERE, "assets", "tarjeta_resenas.png")).convert("RGBA").resize((TW, THh), Image.LANCZOS)
+    img.putalpha(rrect_mask(TW, THh, 26))
     return img
 TAG = make_tag()
 def tag_tex(sheen):
     t = TAG.copy()
-    yy, xx = np.mgrid[0:TS, 0:TS].astype(np.float32)
-    u = (xx / TS + yy / TS * 0.45) / 1.45
-    band = np.exp(-((u - sheen) / 0.07) ** 2) * 60
+    yy, xx = np.mgrid[0:THh, 0:TW].astype(np.float32)
+    u = (xx / TW + yy / THh * 0.45) / 1.45
+    band = np.exp(-((u - sheen) / 0.07) ** 2) * 55
     a = np.asarray(t, np.float32).copy(); a[..., :3] = np.clip(a[..., :3] + band[..., None], 0, 255)
-    return Image.fromarray(a.astype(np.uint8), "RGBA")
-C.card_tex = tag_tex; C.CW = TS; C.CH = TS
+    out = Image.fromarray(a.astype(np.uint8), "RGBA")
+    ImageDraw.Draw(out).rounded_rectangle([1, 1, TW - 2, THh - 2], 26, outline=(235, 240, 250, 255), width=4)
+    return out
+C.card_tex = tag_tex; C.CW = TW; C.CH = THh
 def draw_tag(img, cx, cy, scale, rx, ry, rz, sheen=0.5, glow=0.8, shadow=True, reflect=False):
     return draw_card(img, cx, cy, scale, rx, ry, rz, sheen, glow, shadow, reflect)
 
@@ -53,8 +48,8 @@ def phone_screen(state, p, t):
             y = -150 + 230 * ease_out(p / 0.3)
             d.rounded_rectangle([18, y, PW - 18, y + 140], 34, fill=(250, 250, 252))
             nfc_icon(d, 80, y + 70, 40, (40, 110, 255))
-            d.text((130, y + 48), "Etiqueta NFC", font=font(F_BOLD, 28), fill=(20, 20, 30), anchor="lm")
-            d.text((130, y + 92), "Abrir enlace", font=font(F_BOLD, 26), fill=(90, 90, 100), anchor="lm")
+            d.text((130, y + 48), "Tarjeta NFC", font=font(F_BOLD, 28), fill=(20, 20, 30), anchor="lm")
+            d.text((130, y + 92), "Abrir reseñas de Google", font=font(F_BOLD, 26), fill=(90, 90, 100), anchor="lm")
         return s
     # barra superior común
     col = {"web": (40, 110, 255), "catalogo": (20, 150, 120), "promo": (230, 60, 90), "contacto": (120, 70, 220)}[state]
@@ -465,7 +460,7 @@ def shot_frame(name, t, a, b):
     if name == "usos":
         img = noir(cam(bg("bar"), p, 1.4, 1.5).filter(ImageFilter.GaussianBlur(12)))
         img = to_img(arr(img) * 0.6)
-        sub = [(27.8, "resenas"), (28.8, "carta"), (29.2, "web"), (29.6, "contacto")]
+        sub = [(27.8, "resenas")]
         st = [s for (s0, s) in sub if t >= s0][-1] if t >= sub[0][0] else "resenas"
         s0 = [s0 for (s0, s) in sub if s == st][0]
         k = clamp01((t - s0) / 0.12)
