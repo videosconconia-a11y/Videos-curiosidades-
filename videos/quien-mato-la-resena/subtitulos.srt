@@ -1,0 +1,36 @@
+1
+00:00:00,350 --> 00:00:04,876
+INSPECTOR GARRIDO: Melilla. 18:00. Alguien ha matado una reseña.
+
+2
+00:00:04,600 --> 00:00:08,523
+INSPECTOR GARRIDO: Soy el inspector Garrido. Y este caso me iba a quitar el sueño.
+
+3
+00:00:08,400 --> 00:00:13,090
+PACO: Inspector, la clienta quería dejarnos su opinión… pero no encontraba nuestro perfil.
+
+4
+00:00:13,200 --> 00:00:16,532
+MARTA: Busqué el nombre, abrí el mapa, bajé, bajé… y me rendí.
+
+5
+00:00:16,900 --> 00:00:21,997
+INSPECTOR GARRIDO: Las pistas: demasiados pasos, nombres mal escritos, enlaces que nadie encuentra.
+
+6
+00:00:22,000 --> 00:00:26,063
+INSPECTOR GARRIDO: Hasta que encontré la pieza que faltaba: una etiqueta NFC.
+
+7
+00:00:26,000 --> 00:00:30,644
+INSPECTOR GARRIDO: Acercas el móvil… y se abre directamente tu enlace: reseñas, carta, web o contacto.
+
+8
+00:00:31,200 --> 00:00:35,344
+INSPECTOR GARRIDO: Caso cerrado. Que en tu negocio no vuelva a morir ninguna reseña.
+
+9
+00:00:35,400 --> 00:00:41,146
+INSPECTOR GARRIDO: Etiquetas NFC por 30 €. Llama al +34 603 11 45 26.
+
