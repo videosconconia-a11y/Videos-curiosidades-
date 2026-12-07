@@ -418,6 +418,11 @@ export const ESolucion: React.FC = () => {
 const ESTRELLA_X = [190, 365, 540, 715, 890];
 const ESTRELLA_Y = 760;
 
+const CONFETI = (() => {
+  const r = rnd(77);
+  return Array.from({ length: 40 }).map(() => ({ a: r() * Math.PI * 2, v: 500 + r() * 700, rot: (r() - 0.5) * 900, s: 30 + r() * 40, c: [C.oro, C.turquesa, "#ff7aa8", "#ffffff"][Math.floor(r() * 4)] }));
+})();
+
 export const EToque: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -473,10 +478,6 @@ export const EToque: React.FC = () => {
   const pubP = interpolate(frame, [pub, pub + 0.12 * fps, pub + 0.25 * fps], [1, 0.9, 1], clamp);
   const exito = muelle(frame, pub + 0.15 * fps, fps, 12, 200);
   const dedoObjetivo = frame < est[0] - 0.2 * fps ? null : frame < pub - 0.25 * fps ? { x: ESTRELLA_X[Math.min(4, est.filter((e) => frame >= e - 0.08 * fps).length)] ?? 890, y: ESTRELLA_Y } : { x: 540, y: 1130 };
-  const confeti = useMemo(() => {
-    const r = rnd(77);
-    return Array.from({ length: 40 }).map(() => ({ a: r() * Math.PI * 2, v: 500 + r() * 700, rot: (r() - 0.5) * 900, s: 30 + r() * 40, c: [C.oro, C.turquesa, "#ff7aa8", "#ffffff"][Math.floor(r() * 4)] }));
-  }, []);
   const tc = (frame - pub) / fps;
   return (
     <AbsoluteFill style={{ background: "#f4f6fb", fontFamily: UI, scale: String(0.6 + 0.4 * abre), borderRadius: 80 * (1 - abre), overflow: "hidden", opacity: Math.min(1, abre * 3) }}>
@@ -535,7 +536,7 @@ export const EToque: React.FC = () => {
         />
       ) : null}
       {frame >= pub
-        ? confeti.map((c, i) => (
+        ? CONFETI.map((c, i) => (
             <span
               key={i}
               style={{
