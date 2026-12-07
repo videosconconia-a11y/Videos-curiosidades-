@@ -458,7 +458,7 @@ export const PlanoSin: React.FC = () => {
         </group>
       </Lienzo>
       <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: k === 2 ? 0 : 640 }}>
-        <Grande size={150} style={{ scale: String(s), opacity: o, color: k === 2 ? ORO : "white", letterSpacing: -4 }}>
+        <Grande size={150} style={{ scale: String(s), opacity: o, color: k === 0 ? "#0a1440" : k === 2 ? ORO : "white", letterSpacing: -4, textShadow: k === 0 ? "0 4px 24px rgba(255,255,255,0.6)" : "0 8px 34px rgba(0,0,0,0.85)" }}>
           {tm.palabra}
         </Grande>
       </AbsoluteFill>

@@ -32,6 +32,8 @@ export const UnToque: React.FC = () => {
         );
       })}
       <Vineta />
+      {/* velo inferior para que los subtítulos se lean siempre */}
+      <AbsoluteFill style={{ top: 1290, height: 420, bottom: "auto", background: "linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.55) 40%, rgba(0,0,0,0.55) 70%, rgba(0,0,0,0) 100%)" }} />
       <Grano />
       <Bandas abre={reveal} />
       {timings.subs.map((s, i) =>
