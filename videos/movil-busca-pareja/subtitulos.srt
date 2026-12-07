@@ -1,0 +1,48 @@
+1
+00:00:00,300 --> 00:00:03,040
+PRESENTADOR: Esta noche, en Melilla… un móvil busca pareja.
+
+2
+00:00:02,900 --> 00:00:06,174
+PRESENTADOR: Primera cita: un papelito con la web escrita a mano.
+
+3
+00:00:06,000 --> 00:00:11,760
+EL PAPELITO: Hola… apúntame letra a letra: w, w, w, punto, barra…
+
+4
+00:00:12,150 --> 00:00:12,963
+EL MÓVIL: Siguiente.
+
+5
+00:00:13,000 --> 00:00:15,357
+PRESENTADOR: Segunda cita: un código QR.
+
+6
+00:00:15,200 --> 00:00:19,712
+EL QR: Abre la cámara. Enfócame. Más cerca. ¡No tiembles! ¿Tienes buena luz?
+
+7
+00:00:20,100 --> 00:00:21,470
+EL MÓVIL: Uf… cuántas condiciones.
+
+8
+00:00:21,400 --> 00:00:23,269
+PRESENTADOR: Y la tercera cita… es otra cosa.
+
+9
+00:00:23,400 --> 00:00:25,767
+LA TARJETA NFC: Hola. Solo tienes que acercarte.
+
+10
+00:00:27,000 --> 00:00:29,935
+EL MÓVIL: ¿Ya está? ¿Sin buscar nada? ¡Es el amor de mi vida!
+
+11
+00:00:30,600 --> 00:00:34,780
+PRESENTADOR: Desde entonces son inseparables: ella le lleva directo a las reseñas de Google.
+
+12
+00:00:35,000 --> 00:00:41,234
+PRESENTADOR: Tarjetas NFC para tu negocio, por 30 €. Llama al +34 603 11 45 26.
+
