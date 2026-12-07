@@ -9,7 +9,7 @@ efectos de sonido y subtítulos sincronizados.
 | Carpeta | Tema | Duración |
 |---|---|---|
 | `videos/rana-de-bosque` | La rana que se congela… y vuelve a la vida | 58,5 s |
-| `videos/diana-y-calisto` | Diana y Calisto (Rubens) — vídeo 16:9 para exposición de clase | 2 min 20 s |
+| `videos/diana-y-calisto` | Diana y Calisto (Rubens) — vídeo 16:9 para exposición de clase | 2 min 28 s |
 
 ## Estructura de cada vídeo
 

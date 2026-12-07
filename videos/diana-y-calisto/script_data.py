@@ -6,10 +6,14 @@ import os, json, wave
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 SCENES = [
+    ("presentacion",
+     "Ahora os vamos a presentar un vídeo sobre Diana y Calisto, el cuadro de Rubens, y sobre el mito que se esconde detrás.",
+     ["Ahora os vamos a presentar un vídeo", "sobre *Diana y Calisto*, el cuadro de Rubens,", "y sobre el mito que se esconde detrás."],
+     ["forest_title"]),
     ("gancho",
      "Un baño en el bosque. Un secreto imposible de ocultar. Y una diosa que no perdona.",
      ["Un baño en el bosque.", "Un secreto imposible de ocultar.", "Y una diosa que no perdona."],
-     ["forest_title", "p_wide"]),
+     ["p_wide", "p_callisto"]),
     ("ninfa",
      "Calisto era una de las ninfas de Diana, la diosa de la caza. Como todas ellas, había jurado no enamorarse jamás.",
      ["Calisto era una de las ninfas de Diana,", "la diosa de la caza.", "Como todas ellas, había jurado", "no enamorarse jamás."],
