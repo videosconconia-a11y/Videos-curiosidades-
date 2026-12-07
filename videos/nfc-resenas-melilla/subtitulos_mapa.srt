@@ -1,0 +1,36 @@
+1
+00:00:00,200 --> 00:00:02,205
+Alguien busca dónde cenar en Melilla.
+
+2
+00:00:02,505 --> 00:00:05,409
+Le salen dos sitios. ¿Cuál crees que elige?
+
+3
+00:00:05,809 --> 00:00:08,296
+El de 500 reseñas. Siempre.
+
+4
+00:00:08,596 --> 00:00:10,449
+Aunque tú cocines igual de bien.
+
+5
+00:00:10,899 --> 00:00:16,020
+Tus clientes salen encantados y te dicen: «luego te pongo la reseña». Pero nunca llega.
+
+6
+00:00:16,520 --> 00:00:18,620
+Por eso existe esta tarjeta NFC.
+
+7
+00:00:18,920 --> 00:00:23,572
+Tu cliente acerca el móvil, se abre tu ficha de Google y te deja su valoración en un momento.
+
+8
+00:00:24,472 --> 00:00:27,182
+Reseña a reseña, tu ficha empieza a subir.
+
+9
+00:00:27,882 --> 00:00:33,387
+Tarjetas NFC de reseñas en Melilla. Llámanos: +34 603 11 45 26
+

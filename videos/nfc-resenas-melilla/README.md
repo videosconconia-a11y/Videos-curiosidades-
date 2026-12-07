@@ -88,3 +88,33 @@ Una película de producto con estética de lanzamiento tecnológico. **La idea:*
 - La pantalla del móvil es una interfaz genérica, no la de Google. El logo de Google solo aparece en la foto real de la tarjeta.
 - "Reseñas nuevas hoy: 0" y el resto de textos son ilustrativos: no hay estadísticas en el vídeo.
 - Para usar una foto real de Melilla la Vieja en el plano 7, guárdala como `public/fotos/melilla-la-vieja.jpg`. Usa una foto propia o con licencia libre y anota aquí el autor.
+
+# «¿A QUIÉN ELIGEN?» · anuncio TikTok a 60 fps (`AQuienEligen`, 36 s)
+
+`a_quien_eligen_9x16.mp4` y `subtitulos_mapa.srt`. Guion y eventos: `audio/guion_mapa.json` · audio: `audio/make_audio_mapa.py` · escenas: `src/mapa/`.
+
+**La idea:** el espectador se pone en el lugar del cliente. Ante dos restaurantes, casi todo el mundo elige el que tiene más reseñas. El vídeo hace la pregunta, deja que el espectador responda mentalmente y después le da la vuelta: «aunque tú cocines igual de bien».
+
+| # | Escena | Qué se ve |
+|---|---|---|
+| 1 | Gancho | Mapa nocturno de Melilla; se escribe «cenar en Melilla» tecla a tecla y aparece «¿A QUIÉN eligen?» |
+| 2 | La duda | Zoom a dos pines; las fichas aparecen al ritmo del sonido: 4,8 (512) frente a 4,3 (9). «¿Cuál elige? 🤔» |
+| 3 | El veredicto | Un dedo toca la del 512, sello «EL DE 500 RESEÑAS», la tuya se apaga |
+| 4 | Ciudad 3D | Vuelo nocturno sobre una ciudad 3D: la columna de luz de cada local mide sus reseñas |
+| 5 | El olvido | Chat de clientes («luego te pongo la reseña…»), sello rojo «NUNCA LLEGÓ» con sacudida |
+| 6 | La solución | La tarjeta NFC 3D cae y rebota sobre una barra de madera, con bokeh cálido |
+| 7 | El toque | El móvil 3D toca la tarjeta (ondas NFC), se abre una ficha genérica, se llenan las 5 estrellas, «Publicar» y lluvia de estrellas |
+| 8 | Crece | La cámara orbita la ciudad: llegan notificaciones de reseñas y tu columna sube con cada una |
+| 9 | Llamada a la acción | Marca «NFC MELILLA», tarjeta 3D girando, teléfono que se descifra y pregunta para comentarios |
+
+## Mejoras respecto a los anteriores
+- **60 fps** para un movimiento más fluido en TikTok.
+- **Eventos sincronizados:** cada golpe, tecla, estrella y notificación se define una sola vez en el guion. El script de audio coloca el efecto de sonido y Remotion anima la imagen en el mismo fotograma.
+- Transiciones *whip* con desenfoque de movimiento entre escenas, físicas de muelle, subtítulos estilo TikTok en grupos de 2–3 palabras con palabras clave en oro, y titulares con SplitText de GSAP.
+- La música cambia de un lo-fi en menor (el problema) a un ritmo brillante en mayor con *pumping* justo cuando aparece la tarjeta.
+- Las fuentes (Bricolage Grotesque e Instrument Serif, licencia OFL) están incluidas en `public/fuentes/` para que el render no dependa de internet.
+
+## Datos y fuentes
+- La idea de que el número de reseñas y la puntuación influyen en la posición en Google Maps viene de la ayuda oficial de Google: *Consejos para mejorar el posicionamiento local en Google*. Esa página dice que «la cantidad de reseñas y las puntuaciones positivas» pueden mejorar el posicionamiento local de una empresa. https://support.google.com/business/answer/7091
+- Los negocios, cifras (512 / 9 reseñas), mensajes y nombres del vídeo son **ilustrativos**, no datos reales. Por eso el vídeo no presenta ninguna estadística como hecho.
+- Las interfaces de móvil y de mapa son genéricas (no imitan Google). El logo de Google solo aparece en la foto real de la tarjeta.

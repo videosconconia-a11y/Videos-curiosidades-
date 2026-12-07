@@ -1,0 +1,32 @@
+{
+  "_info": "Cada evento: t = segundos desde el inicio de la frase (si 'desde_fin' es true, segundos antes del final de la frase). El audio y la animación leen los mismos eventos.",
+  "lineas": [
+    {"id": "busca", "pausa": 0.2, "extra": 0.35,
+     "voz": "Alguien busca dónde cenar en Melilla.", "sub": "Alguien busca dónde cenar en Melilla.",
+     "eventos": [{"tipo": "teclear", "t": -0.1, "texto": "cenar en Melilla"}]},
+    {"id": "elige", "pausa": 0.15, "extra": 0.5,
+     "voz": "Le salen dos sitios. ¿Cuál crees que elige?", "sub": "Le salen dos sitios. ¿Cuál crees que elige?",
+     "eventos": [{"tipo": "pop", "t": 0.05}, {"tipo": "pop", "t": 0.3}]},
+    {"id": "gana", "pausa": 0.1, "extra": 0.35,
+     "voz": "El de quinientas reseñas. Siempre.", "sub": "El de 500 reseñas. Siempre.",
+     "eventos": [{"tipo": "tap", "t": -0.05}, {"tipo": "sello", "t": 0.3}]},
+    {"id": "igual", "pausa": 0.15, "extra": 0.45,
+     "voz": "Aunque tú cocines igual de bien.", "sub": "Aunque tú cocines igual de bien.",
+     "eventos": []},
+    {"id": "olvido", "pausa": 0.2, "extra": 0.45,
+     "voz": "Tus clientes salen encantados, y te dicen: luego te pongo la reseña. Pero nunca llega.", "sub": "Tus clientes salen encantados y te dicen: «luego te pongo la reseña». Pero nunca llega.",
+     "eventos": [{"tipo": "mensaje", "t": 0.5}, {"tipo": "mensaje", "t": 1.6}, {"tipo": "mensaje", "t": 2.6}, {"tipo": "sello", "t": 0.55, "desde_fin": true}]},
+    {"id": "solucion", "pausa": 0.25, "extra": 0.35,
+     "voz": "Por eso existe esta tarjeta NFC.", "sub": "Por eso existe esta tarjeta NFC.",
+     "eventos": [{"tipo": "caida", "t": 0.75}]},
+    {"id": "toque", "pausa": 0.15, "extra": 0.9,
+     "voz": "Tu cliente acerca el móvil, se abre tu ficha de Google, y te deja su valoración en un momento.", "sub": "Tu cliente acerca el móvil, se abre tu ficha de Google y te deja su valoración en un momento.",
+     "eventos": [{"tipo": "nfc", "t": 0.75}, {"tipo": "estrella", "t": 1.0, "desde_fin": true, "n": 5, "paso": 0.14}, {"tipo": "publicar", "t": -0.05, "desde_fin": true}]},
+    {"id": "crece", "pausa": 0.2, "extra": 0.6,
+     "voz": "Reseña a reseña, tu ficha empieza a subir.", "sub": "Reseña a reseña, tu ficha empieza a subir.",
+     "eventos": [{"tipo": "noti", "t": 0.1}, {"tipo": "noti", "t": 0.6}, {"tipo": "noti", "t": 1.1}, {"tipo": "noti", "t": 1.6}, {"tipo": "noti", "t": 2.1}]},
+    {"id": "cta", "pausa": 0.3, "extra": 2.8,
+     "voz": "Tarjetas NFC de reseñas en Melilla. Llámanos al seis, cero, tres... once... cuarenta y cinco... veintiséis.", "sub": "Tarjetas NFC de reseñas en Melilla. Llámanos: +34 603 11 45 26",
+     "eventos": [{"tipo": "golpe", "t": -0.2}]}
+  ]
+}
