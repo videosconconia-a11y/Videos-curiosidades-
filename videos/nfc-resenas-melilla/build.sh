@@ -11,8 +11,10 @@ fi
 python3 -c "import piper, numpy, scipy" 2>/dev/null || pip install -q piper-tts numpy scipy
 [ -d node_modules ] || npm ci
 python3 audio/make_audio.py "$VOZ.onnx"
+python3 audio/make_audio.py "$VOZ.onnx" guion_v2.json _v2
 BROWSER=""
 [ -x /opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell ] && \
   BROWSER="--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell"
 npx remotion render AnuncioNFC final_9x16.mp4 --codec=h264 --crf=20 --audio-codec=aac $BROWSER
-echo "Listo: final_9x16.mp4 y subtitulos.srt"
+npx remotion render AnuncioNFCv2 final_9x16_v2.mp4 --codec=h264 --crf=20 --audio-codec=aac $BROWSER
+echo "Listo: final_9x16.mp4, final_9x16_v2.mp4 y sus subtítulos"

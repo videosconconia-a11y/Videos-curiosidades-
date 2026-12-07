@@ -28,3 +28,30 @@ Vídeo animado con **Remotion** (1080×1920, 30 fps, 32 s) para anunciar la tarj
 - Voz: Piper TTS, voz `es_ES-davefx-medium` (rhasspy/piper-voices).
 - Música y efectos: generados por código en `audio/make_audio.py`.
 - Remotion: gratis para particulares y empresas de hasta 3 personas.
+
+---
+
+# Versión 2 (`AnuncioNFCv2`, 35 s) · Remotion + GSAP
+
+`final_9x16_v2.mp4` y `subtitulos_v2.srt`. Guion en `audio/guion_v2.json` y escenas en `src/AnuncioV2.tsx`.
+
+**Cómo se sincroniza GSAP con Remotion** (`src/useGsap.ts`): cada escena crea una línea de tiempo GSAP en pausa y, en cada fotograma, la coloca en el segundo exacto (`fotograma / fps`). Así el render sale sin saltos y siempre igual.
+
+Novedades:
+- **SplitText**: "MELILLA" cae letra a letra, frases que entran palabra a palabra, letras que "se caen" cuando el cliente se olvida de la reseña.
+- **ScrambleText**: "PEOR?" se descifra en "¡NO!" y el teléfono aparece descifrándose como un código.
+- **DrawSVG**: silueta de Melilla la Vieja (murallas, faro con haz de luz, palmeras y mar) que se dibuja sola, tachones, bocadillo de pensamiento, ondas NFC, reloj y flechas.
+- Tarjeta con giro 3D y destello, estallido de estrellas al tocar con el móvil, polaroids de Melilla (Centro modernista, puerto, Melilla la Vieja), lluvia de estrellas y subtítulos con la palabra activa en dorado.
+
+## Fotos reales de Melilla
+El vídeo ya está preparado para usarlas. Copia las fotos en `public/fotos/` con estos nombres y ejecuta `./build.sh`:
+
+| Archivo | Dónde sale |
+|---|---|
+| `melilla-la-vieja.jpg` | fondo del gancho y polaroid "Melilla la Vieja" |
+| `plaza-espana.jpg` | fondo de "salen encantados…" |
+| `centro-modernista.jpg` | fondo y polaroid "Centro modernista" |
+| `puerto.jpg` | polaroid "El puerto" |
+| `atardecer.jpg` | fondo del final (sustituye a la silueta dibujada) |
+
+Si falta alguna foto, se usa la ilustración. Usa solo fotos propias o con licencia libre, y anota aquí el autor y la licencia.

@@ -4,7 +4,8 @@ Salidas:
   public/mezcla.wav     -> pista de audio final que usa Remotion
   src/timings.json      -> inicio/duración de cada escena y de cada subtítulo (en fotogramas)
   subtitulos.srt        -> subtítulos para subir a TikTok
-Uso: python3 audio/make_audio.py <ruta_al_modelo_piper.onnx>
+Uso: python3 audio/make_audio.py <modelo_piper.onnx> [guion.json] [sufijo]
+     (con sufijo "_v2" escribe mezcla_v2.wav, timings_v2.json y subtitulos_v2.srt)
 """
 import json, os, subprocess, sys, tempfile, wave
 import numpy as np
@@ -13,9 +14,11 @@ from scipy.signal import lfilter, resample_poly
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 MODEL = sys.argv[1]
+GUION_FILE = sys.argv[2] if len(sys.argv) > 2 else "guion.json"
+SUF = sys.argv[3] if len(sys.argv) > 3 else ""
 SR = 48000
 FPS = 30
-GUION = json.load(open(os.path.join(HERE, "guion.json"), encoding="utf-8"))
+GUION = json.load(open(os.path.join(HERE, GUION_FILE), encoding="utf-8"))
 GAP = 0.32          # silencio entre frases
 START = 0.12        # la voz empieza casi en el fotograma 0 (gancho inmediato)
 TAIL = 2.6          # segundos tras la última frase (número en pantalla)
@@ -173,7 +176,7 @@ mix = voz * 1.0 + mus * 0.5 * duck + sfx * 0.8
 mix *= 0.95 / np.abs(mix).max()
 
 os.makedirs(os.path.join(ROOT, "public"), exist_ok=True)
-with wave.open(os.path.join(ROOT, "public", "mezcla.wav"), "w") as w:
+with wave.open(os.path.join(ROOT, "public", f"mezcla{SUF}.wav"), "w") as w:
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
     w.writeframes((mix * 32767).astype(np.int16).tobytes())
 
@@ -181,7 +184,7 @@ json.dump({"fps": FPS, "total": round(TOTAL * FPS),
            "escenas": escenas,
            "subs": [{"texto": s["texto"], "from": round(s["inicio"] * FPS),
                      "dur": round((s["fin"] - s["inicio"]) * FPS) + 6} for s in subs]},
-          open(os.path.join(ROOT, "src", "timings.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          open(os.path.join(ROOT, "src", f"timings{SUF}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
 def ts(x):
@@ -189,7 +192,7 @@ def ts(x):
     return f"{int(h):02d}:{int(m):02d}:{int(s):02d},{int(round((s % 1) * 1000)):03d}"
 
 
-with open(os.path.join(ROOT, "subtitulos.srt"), "w", encoding="utf-8") as f:
+with open(os.path.join(ROOT, f"subtitulos{SUF}.srt"), "w", encoding="utf-8") as f:
     for i, s in enumerate(subs, 1):
         f.write(f"{i}\n{ts(s['inicio'])} --> {ts(s['fin'] + 0.2)}\n{s['texto']}\n\n")
 

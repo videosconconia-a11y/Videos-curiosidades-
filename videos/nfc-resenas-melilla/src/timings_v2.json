@@ -1,0 +1,98 @@
+{
+ "fps": 30,
+ "total": 1047,
+ "escenas": [
+  {
+   "id": "gancho",
+   "from": 0,
+   "dur": 112
+  },
+  {
+   "id": "peor",
+   "from": 112,
+   "dur": 55
+  },
+  {
+   "id": "olvido",
+   "from": 167,
+   "dur": 96
+  },
+  {
+   "id": "solucion",
+   "from": 263,
+   "dur": 68
+  },
+  {
+   "id": "toque",
+   "from": 331,
+   "dur": 137
+  },
+  {
+   "id": "sin",
+   "from": 468,
+   "dur": 106
+  },
+  {
+   "id": "melilla",
+   "from": 574,
+   "dur": 142
+  },
+  {
+   "id": "mas",
+   "from": 716,
+   "dur": 133
+  },
+  {
+   "id": "cta",
+   "from": 849,
+   "dur": 198
+  }
+ ],
+ "subs": [
+  {
+   "texto": "¿Tu negocio en Melilla tiene 5 reseñas en Google… y el de enfrente, 500?",
+   "from": 4,
+   "dur": 108
+  },
+  {
+   "texto": "Y no, no es porque lo hagas peor.",
+   "from": 115,
+   "dur": 51
+  },
+  {
+   "texto": "Tus clientes salen encantados… pero se olvidan de dejarte la reseña.",
+   "from": 169,
+   "dur": 92
+  },
+  {
+   "texto": "La solución cabe en la palma de tu mano.",
+   "from": 265,
+   "dur": 65
+  },
+  {
+   "texto": "Tu cliente acerca el móvil a esta tarjeta NFC y se abre tu ficha de Google para valorarte.",
+   "from": 334,
+   "dur": 133
+  },
+  {
+   "texto": "Sin apps. Sin buscarte. Al instante.",
+   "from": 470,
+   "dur": 103
+  },
+  {
+   "texto": "Del Centro modernista al puerto, de la barra a la caja: funciona en cualquier negocio de Melilla.",
+   "from": 576,
+   "dur": 138
+  },
+  {
+   "texto": "Más reseñas. Más confianza. Más clientes que te encuentran.",
+   "from": 718,
+   "dur": 129
+  },
+  {
+   "texto": "¿Quieres la tuya? Llámanos: +34 603 11 45 26",
+   "from": 851,
+   "dur": 124
+  }
+ ]
+}

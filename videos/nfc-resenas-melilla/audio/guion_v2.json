@@ -1,0 +1,11 @@
+[
+  {"id": "gancho",   "voz": "¿Tu negocio en Melilla tiene cinco reseñas en Google... y el de enfrente, quinientas?", "sub": "¿Tu negocio en Melilla tiene 5 reseñas en Google… y el de enfrente, 500?"},
+  {"id": "peor",     "voz": "Y no, no es porque lo hagas peor.", "sub": "Y no, no es porque lo hagas peor."},
+  {"id": "olvido",   "voz": "Tus clientes salen encantados... pero se olvidan de dejarte la reseña.", "sub": "Tus clientes salen encantados… pero se olvidan de dejarte la reseña."},
+  {"id": "solucion", "voz": "La solución cabe en la palma de tu mano.", "sub": "La solución cabe en la palma de tu mano."},
+  {"id": "toque",    "voz": "Tu cliente acerca el móvil a esta tarjeta NFC, y se abre tu ficha de Google para valorarte.", "sub": "Tu cliente acerca el móvil a esta tarjeta NFC y se abre tu ficha de Google para valorarte."},
+  {"id": "sin",      "voz": "Sin apps. Sin buscarte. Al instante.", "sub": "Sin apps. Sin buscarte. Al instante."},
+  {"id": "melilla",  "voz": "Del centro modernista al puerto, de la barra a la caja: funciona en cualquier negocio de Melilla.", "sub": "Del Centro modernista al puerto, de la barra a la caja: funciona en cualquier negocio de Melilla."},
+  {"id": "mas",      "voz": "Más reseñas. Más confianza. Más clientes que te encuentran.", "sub": "Más reseñas. Más confianza. Más clientes que te encuentran."},
+  {"id": "cta",      "voz": "¿Quieres la tuya? Llámanos al seis, cero, tres... once... cuarenta y cinco... veintiséis.", "sub": "¿Quieres la tuya? Llámanos: +34 603 11 45 26"}
+]
