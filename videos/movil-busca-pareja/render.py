@@ -136,14 +136,14 @@ C.phone_screen = phone_screen2
 
 # ------------------------------------------------------------------ estética «reality de citas»
 PINK = (255, 70, 140); RED = (230, 30, 60); CREAM = (255, 244, 230); WHITE = (255, 255, 255); DARK = (25, 10, 25); GOLD = (255, 205, 80)
-SPK_COL = {"presentador": GOLD, "papel": (120, 170, 255), "qr": (140, 230, 140), "tarjeta": PINK, "movil": (120, 220, 255)}
+SPK_COL = {"presentador": GOLD, "pizarra": (230, 200, 150), "papel": (120, 170, 255), "qr": (140, 230, 140), "tarjeta": PINK, "movil": (120, 220, 255)}
 yy0, xx0 = np.mgrid[0:H, 0:W].astype(np.float32)
 VIG = np.clip(1.2 - (((xx0 - W / 2) / (W * 0.65)) ** 2 + ((yy0 - H / 2) / (H * 0.6)) ** 2) * 0.55, 0.3, 1)[..., None]
 GRAIN = [rng.standard_normal((H // 2, W // 2)).astype(np.float32) * 4 for _ in range(4)]
 HEARTS = rng.random((60, 5))
 
 ENV = {k: (np.load(os.path.join(HERE, "tmp", f"env_{k}.npy")) if os.path.exists(os.path.join(HERE, "tmp", f"env_{k}.npy")) else np.zeros(1))
-       for k in ("presentador", "papel", "qr", "tarjeta", "movil")}
+       for k in ("presentador", "papel", "pizarra", "qr", "tarjeta", "movil")}
 def mouth(who, t):
     e = ENV[who]; i = int(t * FPS)
     if i >= len(e): return 0.0
@@ -255,6 +255,33 @@ def papel_char(img, cx, cy, s, t, expr="neutral", m=0.0, look=(0, 0), arms="down
     d.text((x0 + 0.12 * s, y0 + 1.25 * s), "www.barpaco-", font=hand, fill=(30, 60, 170))
     d.text((x0 + 0.12 * s, y0 + 1.48 * s), "melila.es/carta?", font=hand, fill=(30, 60, 170))
     face(d, cx, cy - 0.12 * s, 0.5 * s, expr, m, look, t, lid=(250, 248, 238))
+    return img
+
+CHALK = "/usr/share/fonts/truetype/freefont/FreeSerifBoldItalic.ttf"
+def pizarra_char(img, cx, cy, s, t, expr="neutral", m=0.0, look=(0, 0), arms="down", legs=False, nombres=0.0):
+    d = ImageDraw.Draw(img, "RGBA")
+    w, h = 1.5 * s, 1.8 * s
+    x0, y0 = cx - w / 2, cy - h * 0.42
+    limbs(d, cx, y0, y0 + h, w, s, t, arms, False, col=(110, 70, 35))
+    if legs:   # patas de caballete
+        for sx in (-1, 1): d.line([cx + sx * w * 0.35, y0 + h, cx + sx * w * 0.55, y0 + h + 0.7 * s], fill=(110, 70, 35), width=max(6, int(0.12 * s)))
+    d.polygon([(x0 + 0.06 * w, y0), (x0 + 0.94 * w, y0), (x0 + w, y0 + h), (x0, y0 + h)], fill=(120, 78, 40))
+    bx0, by0, bx1, by1 = x0 + 0.1 * w, y0 + 0.06 * h, x0 + 0.9 * w, y0 + 0.94 * h
+    d.rectangle([bx0, by0, bx1, by1], fill=(36, 60, 48))
+    fc = font(CHALK, max(10, int(0.17 * s)))
+    d.text((cx, by0 + 0.16 * s), "BÚSCANOS", font=fc, fill=(240, 240, 230), anchor="mm")
+    d.text((cx, by0 + 0.36 * s), "EN GOOGLE", font=fc, fill=(240, 240, 230), anchor="mm")
+    face(d, cx, cy + 0.05 * s, 0.45 * s, expr, m, look, t, lid=(36, 60, 48))
+    # nombres que se va inventando, tachados
+    if nombres > 0:
+        fn = font(CHALK, max(10, int(0.13 * s)))
+        for k, nm in enumerate(["bar Paco", "Paco's bar", "bar de Paco"]):
+            q = clamp01(nombres * 3 - k)
+            if q <= 0: continue
+            y = by1 - 0.42 * s + k * 0.0 - (2 - k) * 0.0
+            yy = by1 - (0.55 - k * 0.17) * s
+            d.text((bx0 + 0.08 * s, yy), nm[:int(len(nm) * q)], font=fn, fill=(250, 230, 120), anchor="lm")
+            if q >= 1 and k < 2: d.line([bx0 + 0.06 * s, yy, bx0 + 0.08 * s + d.textlength(nm, font=fn), yy], fill=(255, 90, 90), width=max(3, int(0.03 * s)))
     return img
 
 def qr_modules():
@@ -412,6 +439,12 @@ def title_layer(t):
         f = font(F_BLACK, int(200 * sc))
         d.text((W / 2, yc), lines[0], font=f, fill=WHITE + (al,), anchor="mm", stroke_width=int(14 * sc), stroke_fill=PINK + (al,))
         return lay
+    if style == "triste":
+        y = yc
+        for i, ln in enumerate(lines):
+            li = clamp01((age - i * 0.2) / 0.3) * fade
+            d.text((W / 2, y + i * 120), ln, font=font(F_BLACK, 110), fill=(200, 210, 230, int(255 * li)), anchor="mm", stroke_width=8, stroke_fill=(30, 30, 60, int(255 * li)))
+        return lay
     if style == "final":
         y = yc - 380
         for i, ln in enumerate(lines):
@@ -474,7 +507,41 @@ def shot_frame(name, t, a, b):
         img = movil_char(img, ML, 1010, 225, t, "happy", 0, (0.6, 0), arms="wave")
         img = mesa(img, t)
         return hearts_fx(img, t, 30, 0.8)
-    if name in ("entra_papel", "entra_qr", "entra_tarjeta"):
+    if name == "movil_espera":
+        img = resto(0.5, 1.4, 1.4, 10)
+        img = movil_char(img, W / 2, 960, 360 + 40 * p, t, "happy", mouth("presentador", t) * 0, (math.sin(t * 6), 0), arms="up")
+        return hearts_fx(img, t, 30, 0.8)
+    if name == "cita_pizarra":
+        img = resto(p, 1.0, 1.06)
+        img = movil_char(img, ML, 1010, 225, t, "neutral", 0, (1, 0.2))
+        img = pizarra_char(img, MR, 970, 200, t, "happy", mouth("pizarra", t), (-1, 0))
+        return mesa(img, t)
+    if name == "pizarra_cerca":
+        img = resto(0.5, 1.5, 1.5, 12)
+        return pizarra_char(img, W / 2, 900, 420 + 30 * p, t, "sad" if p > 0.7 else "neutral", mouth("pizarra", t), (0.5 * math.sin(t * 5), -0.5), arms="up", nombres=p)
+    if name == "movil_duda":
+        img = resto(0.5, 1.45, 1.45, 10)
+        img = movil_char(img, W / 2, 960, 390, t, "sad", mouth("movil", t), (0.8 * math.sin(t * 7), -0.5), arms="up")
+        d = ImageDraw.Draw(img, "RGBA")
+        for i, q in enumerate("¿?¿"):
+            d.text((W / 2 - 260 + i * 260, 330 - 30 * math.sin(t * 5 + i)), q, font=font(F_BLACK, 150), fill=(255, 230, 120, 230), anchor="mm", stroke_width=6, stroke_fill=DARK)
+        return img
+    if name == "perdedores":
+        img = to_img(arr(resto(0.5, 1.2, 1.25, 8)) * 0.45 * np.array([0.8, 0.85, 1.1]))
+        img = papel_char(img, 220, 1050, 150, t, "sad", 0, (0, 0.5))
+        img = pizarra_char(img, 540, 1030, 150, t, "sad", 0, (0, 0.5))
+        img = qr_char(img, 860, 1040, 130, t, "sad", 0, (0, 0.5))
+        d = ImageDraw.Draw(img, "RGBA")
+        d.rectangle([0, 1300, W, H], fill=(70, 40, 30)); d.rectangle([0, 1300, W, 1340], fill=(110, 70, 45))   # barra
+        for x in (220, 540, 860):   # vasos
+            d.rectangle([x - 30, 1220, x + 30, 1300], fill=(200, 220, 230, 160))
+        # lluvia de tristeza
+        r = np.random.default_rng(int(t * 30))
+        for _ in range(60):
+            x = r.uniform(0, W); y = r.uniform(0, H)
+            d.line([x, y, x + 6, y + 40], fill=(180, 200, 255, 110), width=2)
+        return img
+    if name in ("entra_papel", "entra_pizarra", "entra_qr", "entra_tarjeta"):
         img = resto(0.5, 1.0, 1.0)
         if name == "entra_tarjeta":
             img = to_img(arr(img) * 0.45); img = spotlight(img, MR, 0.8)
@@ -483,6 +550,7 @@ def shot_frame(name, t, a, b):
         img = movil_char(img, ML, 1010, 225, t, "heart" if (name == "entra_tarjeta" and p > 0.5) else "neutral", 0, (1, 0))
         if name == "entra_papel": img = papel_char(img, x, 980 - bob, 225, t, "happy", mouth("papel", t), (-1, 0), arms="wave", legs=True)
         if name == "entra_qr": img = qr_char(img, x, 980 - bob, 190, t, "neutral", 0, (-1, 0), legs=True)
+        if name == "entra_pizarra": img = pizarra_char(img, x, 960 - bob, 200, t, "happy", 0, (-1, 0), arms="wave", legs=True)
         if name == "entra_tarjeta":
             img = tarjeta_char(img, x, 950 - bob, 215, t, "wink", 0, (-1, 0), arms="wave", legs=True)
             img = hearts_fx(img, t, 40, 0.9)
@@ -570,7 +638,7 @@ def shot_frame(name, t, a, b):
         return img
     raise KeyError(name)
 
-FLASH = [11.8, 19.7, 26.3, 30.4, 35.0]
+FLASH = [10.1, 16.6, 23.5, 29.1, 32.4, 38.3]
 TIMING = json.load(open(os.path.join(HERE, "tmp", "voice_timing.json"))) if os.path.exists(os.path.join(HERE, "tmp", "voice_timing.json")) else []
 
 def frame(t, fi):

@@ -58,24 +58,28 @@ def groove(t0, t1, full=True):
         piano(ch, t, 2.4, 0.05)
         t += 4 * B; bar += 1
 
-groove(0.0, 2.9, full=True)
+groove(0.0, 2.6, full=True)
 def tension(t0, d):   # suspense: tic-tac de pizzicatos
-    for k in range(int(d / 0.3)):
-        piano([48 + (k % 2) * 7], t0 + k * 0.3, 0.3, 0.05, 0)
+    for k in range(int(d / 0.25)):
+        piano([48 + (k % 2) * 7], t0 + k * 0.25, 0.25, 0.05, 0)
 for (a, b, n) in SHOTS:
-    if n in ("entra_papel", "entra_qr"): tension(a, b - a)
-groove(5.9, 11.8, full=False)
-groove(15.1, 19.7, full=False)
-# tercera cita: arpa + cuerdas románticas, luego el estribillo
+    if n in ("entra_papel", "entra_pizarra", "entra_qr"): tension(a, b - a)
+groove(5.3, 10.1, full=False)
+groove(12.8, 16.6, full=False)
+tension(19.4, 4.1)
+# última cita: arpa + cuerdas románticas, luego el estribillo
 for i, m in enumerate([60, 64, 67, 72, 76, 79, 84, 88]):
-    s = tt(1.5); put(mus, np.sin(2 * np.pi * mid(m) * s) * np.exp(-s * 3), 21.3 + i * 0.06, 0.07, -0.5 + i * 0.13)
-strings([60, 64, 67, 72], 21.3, 4.7, 0.09)
-piano([72, 76, 79], 23.3, 2.6, 0.05)
-groove(26.3, 35.0, full=True)
-for k in range(10): bell([84, 88, 91, 96][k % 4], 26.3 + k * 0.6)
-groove(35.0, 42.0, full=True)
-strings([60, 64, 67, 72, 76], 35.0, 7.0, 0.06)
-piano([48, 60, 64, 67, 72], 41.2, 1.8, 0.07)
+    s_ = tt(1.5); put(mus, np.sin(2 * np.pi * mid(m) * s_) * np.exp(-s_ * 3), 24.9 + i * 0.05, 0.07, -0.5 + i * 0.13)
+strings([60, 64, 67, 72], 24.9, 4.2, 0.09)
+piano([72, 76, 79], 26.4, 2.4, 0.05)
+groove(29.1, 35.9, full=True)
+for k in range(11): bell([84, 88, 91, 96][k % 4], 29.1 + k * 0.6)
+# los rechazados: piano triste en menor
+for i, ch in enumerate([[57, 60, 64], [53, 57, 60], [55, 59, 62], [52, 56, 59]]):
+    piano(ch, 35.95 + i * 0.6, 1.2, 0.06)
+groove(38.3, 44.4, full=True)
+strings([60, 64, 67, 72, 76], 38.3, 6.4, 0.06)
+piano([48, 60, 64, 67, 72], 43.9, 1.8, 0.07)
 
 # ---------- efectos
 def whoosh(d=0.4):
@@ -85,16 +89,16 @@ def whoosh(d=0.4):
 for (a, b, n) in SHOTS[1:]: put(sfx, whoosh(0.35), a - 0.2, 0.08, rng.uniform(-0.4, 0.4))
 def buzzer(at, g=0.18):   # «¡MEEEC!»
     s = tt(0.32); put(sfx, lp(np.sign(np.sin(2 * np.pi * 110 * s)) + np.sign(np.sin(2 * np.pi * 116 * s)), 1800) * np.minimum(1, (0.32 - s) / 0.04), at, g)
-buzzer(11.8); buzzer(19.7)
+buzzer(9.95); buzzer(16.5); buzzer(23.4)
 def steps(t0, d, g=0.12):   # pasitos de entrada
     for k in range(int(d / 0.18)):
         s = tt(0.06); put(sfx, lp(rng.standard_normal(len(s)), 900) * np.exp(-s * 60), t0 + k * 0.18, g, 0.4)
-steps(2.95, 1.2); steps(13.05, 0.8)
-s = tt(0.5); put(sfx, np.sin(2 * np.pi * np.cumsum(300 + 900 * (s / 0.5) ** 2) / SR) * np.exp(-s * 3), 14.3, 0.05)   # «beep» del enfoque
+steps(2.65, 1.0); steps(11.05, 0.8); steps(17.75, 0.7)
+s = tt(0.5); put(sfx, np.sin(2 * np.pi * np.cumsum(300 + 900 * (s / 0.5) ** 2) / SR) * np.exp(-s * 3), 21.5, 0.04)   # «beep» del enfoque
 for k in range(6):   # disparos de cámara fallidos en el visor
-    s = tt(0.08); put(sfx, hp(rng.standard_normal(len(s)), 2500) * np.exp(-s * 60), 17.6 + k * 0.35, 0.08)
-s = tt(0.35); put(sfx, hp(np.sin(2 * np.pi * np.cumsum(1500 - 1200 * s / 0.35) / SR), 300) * np.exp(-s * 6), 24.9, 0.06)   # «muac»
-TAP = 26.3
+    s = tt(0.08); put(sfx, hp(rng.standard_normal(len(s)), 2500) * np.exp(-s * 60), 21.6 + k * 0.3, 0.05)
+s = tt(0.35); put(sfx, hp(np.sin(2 * np.pi * np.cumsum(1500 - 1200 * s / 0.35) / SR), 300) * np.exp(-s * 6), 28.6, 0.06)   # «muac»
+TAP = 29.1
 s = tt(0.03); put(sfx, hp(rng.standard_normal(len(s)), 2000) * np.exp(-s * 250), TAP, 0.5)
 for i, m in enumerate([84, 88, 91, 96, 100]):
     s = tt(1.0); put(sfx, np.sin(2 * np.pi * mid(m) * s) * np.exp(-s * 5), TAP + 0.03 + i * 0.06, 0.13)

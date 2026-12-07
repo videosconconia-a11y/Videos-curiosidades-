@@ -6,16 +6,17 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from script_data import VOICE, TOTAL, write_srt
 V = os.path.join(HERE, "voices")
 SR = 48000
-CFG = {  # modelo, hablante, velocidad, tono, filtros extra
-    "presentador": ("es_ES-davefx-medium.onnx", None, 0.92, 0.98, "aecho=0.8:0.4:45:0.12"),
-    "papel": ("es_ES-carlfm-x_low.onnx", None, 1.0, 1.18, "aecho=0.8:0.3:20:0.06"),
-    "qr": ("es_ES-sharvard-medium.onnx", 1, 0.85, 1.12, "flanger=delay=1:depth=1:speed=2,aecho=0.8:0.3:15:0.1"),
-    "tarjeta": ("es_ES-sharvard-medium.onnx", 1, 1.15, 0.90, "aecho=0.8:0.55:60|120:0.2|0.12"),
-    "movil": ("es_ES-sharvard-medium.onnx", 0, 0.95, 1.04, "aecho=0.8:0.3:20:0.06"),
+CFG = {  # modelo, hablante, velocidad, tono, filtros extra  (versión rápida)
+    "presentador": ("es_ES-davefx-medium.onnx", None, 0.78, 0.98, "aecho=0.8:0.4:45:0.12"),
+    "papel": ("es_ES-carlfm-x_low.onnx", None, 0.82, 1.18, "aecho=0.8:0.3:20:0.06"),
+    "pizarra": ("es_ES-sharvard-medium.onnx", 0, 0.82, 0.86, "aecho=0.8:0.35:30:0.1"),
+    "qr": ("es_ES-sharvard-medium.onnx", 1, 0.74, 1.12, "flanger=delay=1:depth=1:speed=2,aecho=0.8:0.3:15:0.1"),
+    "tarjeta": ("es_ES-sharvard-medium.onnx", 1, 0.98, 0.90, "aecho=0.8:0.55:60|120:0.2|0.12"),
+    "movil": ("es_ES-sharvard-medium.onnx", 0, 0.82, 1.04, "aecho=0.8:0.3:20:0.06"),
 }
 os.makedirs(os.path.join(HERE, "tmp"), exist_ok=True)
 track = np.zeros(int(SR * (TOTAL + 1)))
-per = {k: np.zeros_like(track) for k in ("presentador", "papel", "qr", "tarjeta", "movil")}
+per = {k: np.zeros_like(track) for k in ("presentador", "papel", "pizarra", "qr", "tarjeta", "movil")}
 timing = []
 for i, (start, who, text, sub) in enumerate(VOICE):
     model, spk, ls, pitch, extra = CFG[who]
