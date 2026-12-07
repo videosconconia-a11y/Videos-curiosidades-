@@ -1,0 +1,11 @@
+[
+  {"id": "escapan", "pausa": 0.35, "extra": 0.0, "voz": "Cada día, en tu negocio, se escapan reseñas de cinco estrellas.", "sub": "Cada día, en tu negocio, se escapan reseñas de 5 estrellas."},
+  {"id": "puerta",  "pausa": 0.35, "extra": 0.5, "voz": "Clientes encantados... que se van sin decir nada.", "sub": "Clientes encantados… que se van sin decir nada."},
+  {"id": "hastahoy","pausa": 0.55, "extra": 0.45, "voz": "Hasta hoy.", "sub": "Hasta hoy."},
+  {"id": "presenta","pausa": 0.25, "extra": 0.9, "voz": "Presentamos la tarjeta NFC de reseñas.", "sub": "Presentamos la tarjeta NFC de reseñas."},
+  {"id": "toque",   "pausa": 0.3, "extra": 0.6, "voz": "Un toque con el móvil... y tu cliente aparece en tu ficha de Google, listo para valorarte.", "sub": "Un toque con el móvil… y tu cliente aparece en tu ficha de Google, listo para valorarte."},
+  {"id": "sin",     "pausa": 0.25, "extra": 0.3, "voz": "Sin apps. Sin códigos. Sin esperas.", "sub": "Sin apps. Sin códigos. Sin esperas."},
+  {"id": "melilla", "pausa": 0.3, "extra": 0.5, "voz": "Para bares, tiendas y negocios de Melilla.", "sub": "Para bares, tiendas y negocios de Melilla."},
+  {"id": "lema",    "pausa": 0.45, "extra": 0.6, "voz": "Un toque. Cinco estrellas.", "sub": "Un toque. Cinco estrellas."},
+  {"id": "cta",     "pausa": 0.3, "extra": 2.6, "voz": "Pide la tuya: seis, cero, tres... once... cuarenta y cinco... veintiséis.", "sub": "Pide la tuya: +34 603 11 45 26"}
+]

@@ -1,8 +1,11 @@
-import { Composition } from "remotion";
+import { Composition, Still } from "remotion";
 import { Anuncio } from "./Anuncio";
 import { AnuncioV2 } from "./AnuncioV2";
 import timings from "./timings.json";
 import timingsV2 from "./timings_v2.json";
+import { UnToque } from "./cine/UnToque";
+import timingsCine from "./timings_cine.json";
+import { Pantalla } from "./cine/Pantallas";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -23,6 +26,9 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
       />
+      <Still id="PantallaBloqueo" component={Pantalla} width={690} height={1490} defaultProps={{ variante: "bloqueo" as const }} />
+      <Still id="PantallaResena" component={Pantalla} width={690} height={1490} defaultProps={{ variante: "resena" as const }} />
+      <Composition id="UnToque" component={UnToque} durationInFrames={timingsCine.total} fps={timingsCine.fps} width={1080} height={1920} />
     </>
   );
 };

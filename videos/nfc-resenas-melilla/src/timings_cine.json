@@ -1,0 +1,112 @@
+{
+ "fps": 30,
+ "total": 995,
+ "escenas": [
+  {
+   "id": "escapan",
+   "from": 0,
+   "dur": 118
+  },
+  {
+   "id": "puerta",
+   "from": 118,
+   "dur": 99
+  },
+  {
+   "id": "hastahoy",
+   "from": 217,
+   "dur": 39
+  },
+  {
+   "id": "presenta",
+   "from": 256,
+   "dur": 107
+  },
+  {
+   "id": "toque",
+   "from": 363,
+   "dur": 156
+  },
+  {
+   "id": "sin",
+   "from": 519,
+   "dur": 108
+  },
+  {
+   "id": "melilla",
+   "from": 627,
+   "dur": 90
+  },
+  {
+   "id": "lema",
+   "from": 717,
+   "dur": 91
+  },
+  {
+   "id": "cta",
+   "from": 808,
+   "dur": 187
+  }
+ ],
+ "cues": {
+  "hit_hoy": 223,
+  "tap": 388,
+  "reveal": 256,
+  "golpes_sin": [
+   525,
+   557,
+   589
+  ],
+  "golpes_lema": [
+   724,
+   758
+  ]
+ },
+ "subs": [
+  {
+   "texto": "Cada día, en tu negocio, se escapan reseñas de 5 estrellas.",
+   "from": 10,
+   "dur": 112
+  },
+  {
+   "texto": "Clientes encantados… que se van sin decir nada.",
+   "from": 125,
+   "dur": 76
+  },
+  {
+   "texto": "Hasta hoy.",
+   "from": 224,
+   "dur": 26
+  },
+  {
+   "texto": "Presentamos la tarjeta NFC de reseñas.",
+   "from": 263,
+   "dur": 79
+  },
+  {
+   "texto": "Un toque con el móvil… y tu cliente aparece en tu ficha de Google, listo para valorarte.",
+   "from": 370,
+   "dur": 138
+  },
+  {
+   "texto": "Sin apps. Sin códigos. Sin esperas.",
+   "from": 525,
+   "dur": 98
+  },
+  {
+   "texto": "Para bares, tiendas y negocios de Melilla.",
+   "from": 633,
+   "dur": 70
+  },
+  {
+   "texto": "Un toque. Cinco estrellas.",
+   "from": 724,
+   "dur": 72
+  },
+  {
+   "texto": "Pide la tuya: +34 603 11 45 26",
+   "from": 815,
+   "dur": 105
+  }
+ ]
+}

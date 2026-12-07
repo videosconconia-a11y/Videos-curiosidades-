@@ -55,3 +55,36 @@ El vídeo ya está preparado para usarlas. Copia las fotos en `public/fotos/` co
 | `atardecer.jpg` | fondo del final (sustituye a la silueta dibujada) |
 
 Si falta alguna foto, se usa la ilustración. Usa solo fotos propias o con licencia libre, y anota aquí el autor y la licencia.
+
+---
+
+# «UN TOQUE.» · película de producto (`UnToque`, 33 s)
+
+`un_toque_9x16.mp4` y `subtitulos_cine.srt`. Guion: `audio/guion_cine.json` · banda sonora: `audio/make_audio_cine.py` · planos: `src/cine/`.
+
+## Tratamiento de dirección
+Una película de producto con estética de lanzamiento tecnológico. **La idea:** cada cliente contento que se va sin opinar se lleva sus cinco estrellas. La tarjeta es lo que las recupera.
+
+| # | Plano | Qué se ve | Sonido |
+|---|---|---|---|
+| 1 | Se escapan (0–3,9 s) | Estrellas doradas 3D que huyen hacia la oscuridad; "SE ESCAPAN" se deshace letra a letra | Latido, dron grave, caja de música que se apaga |
+| 2 | La puerta | Interior cálido de un local; un cliente sale a la noche de Melilla y sus 5 estrellas se van con él. Contador "Reseñas nuevas hoy: 0" | Igual, sube la tensión |
+| 3 | Hasta hoy. | Silencio, negro, golpe: "HASTA HOY." con destello anamórfico | Medio segundo de silencio + braam, sub y platillo |
+| 4 | Presentamos | Las bandas de cine se abren. Órbita de cámara alrededor de la tarjeta 3D de metacrilato, con barrido de luz | Arpegio pulsante que crece |
+| 5 | El toque | El móvil baja, toca la tarjeta (onda expansiva y destello), se abre la ficha y las 5 estrellas vuelven volando a su sitio una a una | Subida, impacto, campanas de cristal |
+| 6 | Sin apps / Sin códigos / Sin esperas | Tres cortes secos al ritmo: macro del icono NFC, canto de la tarjeta y cenital | Batería; un golpe por palabra |
+| 7 | Melilla | Atardecer sobre Melilla la Vieja, faro con haz de luz y reflejo en el mar | La música pasa a modo mayor |
+| 8 | Un toque. Cinco estrellas. | Dos golpes de texto y cinco estrellas 3D en arco | Dos impactos |
+| 9 | Pide la tuya | Tarjeta 3D girando con estrellas en órbita y teléfono que se descifra | Pad final, sin prisa |
+
+## Técnica
+- **3D real** con React Three Fiber (`@remotion/three`): tarjeta de metacrilato con la impresión real (material con transmisión y barniz), móvil genérico con pantallas diseñadas en Remotion (`PantallaBloqueo`, `PantallaResena`), estrellas extruidas metálicas e iluminación de estudio con *Lightformers* (reflejos sin descargar HDRI). Todo animado con `useCurrentFrame()` para que cada fotograma sea determinista.
+- **GSAP** (`src/useGsap.ts`): SplitText, ScrambleText y DrawSVG sincronizados fotograma a fotograma.
+- **Postproducción**: bandas de cine 2.39 que se abren en la revelación, grano de película, viñeta, destellos anamórficos, flashes de impacto, fundidos y subtítulos de cine con la palabra activa en oro.
+- **Sonido**: narrador Piper es_ES con el tono un 5 % más grave y una reverberación corta. La música y los efectos están compuestos por código y se calculan a partir de los tiempos exactos de la voz, así que cada golpe cae justo en su corte. La música baja automáticamente mientras habla la voz (ducking).
+- El render 3D necesita `--gl=swangle`. El bloom de `@react-three/postprocessing` no funciona en este modo de render: los brillos se hacen con materiales emisivos y capas 2D.
+
+## Notas
+- La pantalla del móvil es una interfaz genérica, no la de Google. El logo de Google solo aparece en la foto real de la tarjeta.
+- "Reseñas nuevas hoy: 0" y el resto de textos son ilustrativos: no hay estadísticas en el vídeo.
+- Para usar una foto real de Melilla la Vieja en el plano 7, guárdala como `public/fotos/melilla-la-vieja.jpg`. Usa una foto propia o con licencia libre y anota aquí el autor.
