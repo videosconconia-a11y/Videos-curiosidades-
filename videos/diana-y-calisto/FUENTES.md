@@ -19,6 +19,16 @@
 - Ese final explica, según los antiguos, por qué la Osa Mayor gira alrededor de la Estrella Polar y no se pone.
   Matiz astronómico: desde España (unos 40° N) las estrellas principales del «carro» casi nunca se ponen; Alkaid, la del extremo, roza el horizonte.
 
+**Tiziano y Rubens**
+- Tiziano pintó *Diana y Calisto* en 1556-1559 para Felipe II, dentro de sus «poesías» mitológicas. Hoy está en la National Gallery de Londres
+  y la National Gallery of Scotland, que la compraron juntas. Entre esa obra y la de Rubens hay casi 80 años.
+- Rubens murió en 1640, pocos años después de pintar este cuadro.
+- Lo que se dice en el vídeo sobre los detalles (fuente, perro de caza, carcaj y cuerno en el suelo) se ha comprobado mirando el cuadro.
+
+**Voz**
+- Narración con Kokoro-82M (licencia Apache-2.0), voz `em_alex`. Se comprobó transcribiéndola con Whisper: error medio de palabras del 4,5 %,
+  casi todo por cómo escribe los números («1635» en vez de «mil seiscientos treinta y cinco»).
+
 **Relación literaria (Dante)**
 - Dante, *Divina Comedia*, Purgatorio XXV, 130-132: «Al bosco / si tenne Diana, ed Elice caccionne / che di Venere avea sentito il tòsco».
   Hélice es Calisto. https://it.wikisource.org/wiki/Pagina:Alighieri,_Dante_%E2%80%93_La_Divina_Commedia,_1933_%E2%80%93_BEIC_1730903.djvu/273 ·

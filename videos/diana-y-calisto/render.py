@@ -39,6 +39,12 @@ CROPS = {
     "p_callisto_close":((0.66, 0.36, 0.56), (0.66, 0.32, 0.46)),
     "p_diana_close":   ((0.22, 0.36, 0.55), (0.20, 0.32, 0.46)),
     "p_pan":           ((0.30, 0.50, 0.66), (0.70, 0.50, 0.66)),
+    "p_fountain_top":  ((0.55, 0.30, 0.62), (0.55, 0.22, 0.55)),
+    "p_dog":           ((0.20, 0.30, 0.62), (0.15, 0.25, 0.55)),
+    "p_floor":         ((0.28, 0.80, 0.56), (0.72, 0.80, 0.56)),
+    "p_diag":          ((0.40, 0.50, 0.80), (0.60, 0.50, 0.72)),
+    "p_red":           ((0.25, 0.72, 0.60), (0.22, 0.76, 0.55)),
+    "p_blue":          ((0.45, 0.46, 0.62), (0.45, 0.42, 0.55)),
 }
 MIN_VW = 0.0 if PW >= 2400 else 0.55   # con la imagen de baja resolución no se hace zoom extremo
 
@@ -185,6 +191,47 @@ def shot(name, t, p):
         text_c(d, (W * 0.78, H / 2), "disfrazado", F_ITAL, CREAM)
         text_c(d, (W * 0.78, H / 2 + 70), "de Diana", F_ITAL, CREAM)
         return vignette(img)
+    if name == "card_titian":
+        if CARD is None: CARD = card_bg()
+        img = CARD.copy(); d = ImageDraw.Draw(img)
+        cols = [(W * 0.25, "TIZIANO", "1556 – 1559", "para Felipe II"), (W * 0.75, "RUBENS", "hacia 1635", "para Felipe IV")]
+        for k, (x, a1, a2, a3) in enumerate(cols):
+            al = ease((p - 0.05 - k * 0.35) * 5)
+            if al <= 0: continue
+            lay = Image.new("RGBA", (W, H)); dl = ImageDraw.Draw(lay); A = int(255 * al)
+            text_c(dl, (x, 330), a1, F_TITLE_S, MAROON + (A,)); text_c(dl, (x, 470), a2, F_DATA, MAROON + (A,))
+            text_c(dl, (x, 560), a3, F_ITAL, (110, 60, 50, A))
+            if k == 1:
+                th = paint_view(0.5, 0.5, 1.0).resize((400, 225), Image.LANCZOS).convert("RGBA"); th.putalpha(A)
+                lay.paste(th, (int(x - 200), 610), th)
+            img.paste(lay, (0, 0), lay)
+        al = ease((p - 0.3) * 4)
+        if al > 0:
+            lay = Image.new("RGBA", (W, H)); dl = ImageDraw.Draw(lay); A = int(255 * al)
+            x0, x1 = W * 0.40, lerp(W * 0.40, W * 0.60, al)
+            dl.line([x0, 470, x1, 470], fill=MAROON + (A,), width=4)
+            dl.polygon([(x1, 456), (x1 + 26, 470), (x1, 484)], fill=MAROON + (A,))
+            text_c(dl, (W / 2, 420), "casi 80 años", F_SMALL, (110, 60, 50, A))
+            img.paste(lay, (0, 0), lay)
+        return img
+    if name == "card_chain":
+        if CARD is None: CARD = card_bg()
+        img = CARD.copy(); d = ImageDraw.Draw(img)
+        items = [("OVIDIO", "Metamorfosis", "siglo I"), ("DANTE", "Divina Comedia", "siglo XIV"),
+                 ("TIZIANO", "pintura", "siglo XVI"), ("RUBENS", "pintura", "siglo XVII")]
+        xs = [W * (0.14 + 0.24 * k) for k in range(4)]
+        for k, (a1, a2, a3) in enumerate(items):
+            al = ease((p - k * 0.2) * 5)
+            if al <= 0: continue
+            lay = Image.new("RGBA", (W, H)); dl = ImageDraw.Draw(lay); A = int(255 * al); x = xs[k]
+            dl.ellipse([x - 14, 520 - 14, x + 14, 520 + 14], fill=MAROON + (A,))
+            if k > 0:
+                dl.line([xs[k - 1] + 20, 520, lerp(xs[k - 1] + 20, x - 20, al), 520], fill=MAROON + (A,), width=3)
+            text_c(dl, (x, 420), a1, F_DATA, MAROON + (A,))
+            text_c(dl, (x, 600), a2, F_ITAL, (110, 60, 50, A)); text_c(dl, (x, 670), a3, F_SMALL, (110, 60, 50, A))
+            img.paste(lay, (0, 0), lay)
+        text_c(d, (W / 2, 200), "UN MITO QUE VIAJA", F_TITLE_S, MAROON)
+        return img
     if name in ("card_data", "end_card"):
         if CARD is None: CARD = card_bg()
         img = CARD.copy(); d = ImageDraw.Draw(img)
