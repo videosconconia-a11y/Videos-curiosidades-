@@ -1,0 +1,11 @@
+[
+  {"id": "gancho",    "voz": "¿Tu negocio en Melilla tiene cinco reseñas en Google... y el de enfrente, quinientas?", "sub": "¿Tu negocio en Melilla tiene 5 reseñas en Google… y el de enfrente, 500?"},
+  {"id": "peor",      "voz": "Y no es porque lo hagas peor.", "sub": "Y no es porque lo hagas peor."},
+  {"id": "olvido",    "voz": "Es que tus clientes salen contentos... y se olvidan de dejarte la reseña.", "sub": "Es que tus clientes salen contentos… y se olvidan de dejarte la reseña."},
+  {"id": "solucion",  "voz": "La solución: esta tarjeta NFC.", "sub": "La solución: esta tarjeta NFC."},
+  {"id": "toque",     "voz": "Tu cliente acerca el móvil, y se abre al momento tu ficha de Google para valorarte.", "sub": "Tu cliente acerca el móvil y se abre al momento tu ficha de Google para valorarte."},
+  {"id": "sin",       "voz": "Sin descargar apps. Sin buscar tu nombre. En segundos.", "sub": "Sin descargar apps. Sin buscar tu nombre. En segundos."},
+  {"id": "donde",     "voz": "Ponla en la barra, en la caja o en la mesa.", "sub": "Ponla en la barra, en la caja o en la mesa."},
+  {"id": "mas",       "voz": "Más reseñas. Más confianza. Más gente que te encuentra.", "sub": "Más reseñas. Más confianza. Más gente que te encuentra."},
+  {"id": "cta",       "voz": "¿Quieres la tuya? Llámanos al seis, cero, tres... once... cuarenta y cinco... veintiséis.", "sub": "¿Quieres la tuya? Llámanos: +34 603 11 45 26"}
+]

@@ -1,0 +1,98 @@
+{
+ "fps": 30,
+ "total": 970,
+ "escenas": [
+  {
+   "id": "gancho",
+   "from": 0,
+   "dur": 116
+  },
+  {
+   "id": "peor",
+   "from": 116,
+   "dur": 50
+  },
+  {
+   "id": "olvido",
+   "from": 166,
+   "dur": 101
+  },
+  {
+   "id": "solucion",
+   "from": 267,
+   "dur": 67
+  },
+  {
+   "id": "toque",
+   "from": 334,
+   "dur": 119
+  },
+  {
+   "id": "sin",
+   "from": 453,
+   "dur": 123
+  },
+  {
+   "id": "donde",
+   "from": 576,
+   "dur": 75
+  },
+  {
+   "id": "mas",
+   "from": 651,
+   "dur": 126
+  },
+  {
+   "id": "cta",
+   "from": 777,
+   "dur": 193
+  }
+ ],
+ "subs": [
+  {
+   "texto": "¿Tu negocio en Melilla tiene 5 reseñas en Google… y el de enfrente, 500?",
+   "from": 4,
+   "dur": 112
+  },
+  {
+   "texto": "Y no es porque lo hagas peor.",
+   "from": 119,
+   "dur": 46
+  },
+  {
+   "texto": "Es que tus clientes salen contentos… y se olvidan de dejarte la reseña.",
+   "from": 169,
+   "dur": 97
+  },
+  {
+   "texto": "La solución: esta tarjeta NFC.",
+   "from": 270,
+   "dur": 63
+  },
+  {
+   "texto": "Tu cliente acerca el móvil y se abre al momento tu ficha de Google para valorarte.",
+   "from": 337,
+   "dur": 116
+  },
+  {
+   "texto": "Sin descargar apps. Sin buscar tu nombre. En segundos.",
+   "from": 456,
+   "dur": 119
+  },
+  {
+   "texto": "Ponla en la barra, en la caja o en la mesa.",
+   "from": 578,
+   "dur": 72
+  },
+  {
+   "texto": "Más reseñas. Más confianza. Más gente que te encuentra.",
+   "from": 654,
+   "dur": 122
+  },
+  {
+   "texto": "¿Quieres la tuya? Llámanos: +34 603 11 45 26",
+   "from": 779,
+   "dur": 119
+  }
+ ]
+}

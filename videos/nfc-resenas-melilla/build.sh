@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# Genera el anuncio completo: voz (Piper es_ES) + música + efectos -> animación Remotion -> final_9x16.mp4
+set -euo pipefail
+cd "$(dirname "$0")"
+VOZ=voices/es_ES-davefx-medium
+if [ ! -f "$VOZ.onnx" ]; then
+  mkdir -p voices
+  U=https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/davefx/medium/es_ES-davefx-medium
+  curl -sL -o "$VOZ.onnx" "$U.onnx"; curl -sL -o "$VOZ.onnx.json" "$U.onnx.json"
+fi
+python3 -c "import piper, numpy, scipy" 2>/dev/null || pip install -q piper-tts numpy scipy
+[ -d node_modules ] || npm ci
+python3 audio/make_audio.py "$VOZ.onnx"
+BROWSER=""
+[ -x /opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell ] && \
+  BROWSER="--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell"
+npx remotion render AnuncioNFC final_9x16.mp4 --codec=h264 --crf=20 --audio-codec=aac $BROWSER
+echo "Listo: final_9x16.mp4 y subtitulos.srt"
