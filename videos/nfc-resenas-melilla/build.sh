@@ -22,6 +22,7 @@ if [ ! -f "$VOZ2.onnx" ]; then
   curl -sL -o "$VOZ2.onnx" "$U2.onnx"; curl -sL -o "$VOZ2.onnx.json" "$U2.onnx.json"
 fi
 python3 audio/make_audio_jardin.py "$VOZ2.onnx"
+python3 audio/make_audio_ranking.py "$VOZ2.onnx" "$VOZ.onnx"
 BROWSER=""
 [ -x /opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell ] && \
   BROWSER="--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell"
@@ -37,4 +38,5 @@ npx remotion render AQuienEligen a_quien_eligen_9x16.mp4 --gl=swangle --codec=h2
 npx remotion render CuentaLosPasos cuenta_los_pasos_9x16.mp4 --codec=h264 --crf=18 --audio-codec=aac --audio-bitrate=256k $BROWSER
 # «EL JARDÍN DE LAS RESEÑAS»
 npx remotion render JardinResenas jardin_resenas_9x16.mp4 --codec=h264 --crf=18 --audio-codec=aac --audio-bitrate=256k $BROWSER
-echo "Listo: final_9x16.mp4, final_9x16_v2.mp4, un_toque_9x16.mp4, a_quien_eligen_9x16.mp4, cuenta_los_pasos_9x16.mp4, jardin_resenas_9x16.mp4 y sus subtítulos"
+npx remotion render TresFormas tres_formas_9x16.mp4 --codec=h264 --crf=18 --audio-codec=aac --audio-bitrate=256k $BROWSER
+echo "Listo: final_9x16.mp4, final_9x16_v2.mp4, un_toque_9x16.mp4, a_quien_eligen_9x16.mp4, cuenta_los_pasos_9x16.mp4, jardin_resenas_9x16.mp4, tres_formas_9x16.mp4 y sus subtítulos"

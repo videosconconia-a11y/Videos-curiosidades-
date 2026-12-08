@@ -1,0 +1,13 @@
+{
+  "lineas": [
+    {"id": "gancho", "escena": "gancho", "pausa": 0.05, "extra": 0.12, "voz": "Tres formas de pedir reseñas en Google, de peor a mejor.", "eventos": [{"tipo": "punch", "t": 0.75, "desde_fin": true}]},
+    {"id": "n3a", "escena": "n3", "pausa": 0.05, "extra": 0.08, "voz": "Número tres: pedirla de palabra.", "eventos": [{"tipo": "rango", "t": 0.0}]},
+    {"id": "n3b", "escena": "n3", "pausa": 0.05, "extra": 0.1, "voz": "¡Sí, sí! Luego te la pongo.", "personaje": true, "eventos": [{"tipo": "burbuja", "t": 0.0}]},
+    {"id": "n3c", "escena": "n3", "pausa": 0.05, "extra": 0.2, "voz": "Spoiler: no la pone.", "eventos": [{"tipo": "error", "t": 0.62, "desde_fin": true}]},
+    {"id": "n2a", "escena": "n2", "pausa": 0.05, "extra": 0.08, "voz": "Número dos: mandarle el enlace por WhatsApp.", "eventos": [{"tipo": "rango", "t": 0.0}, {"tipo": "enlace", "t": 0.5, "desde_fin": true}]},
+    {"id": "n2b", "escena": "n2", "pausa": 0.05, "extra": 0.2, "voz": "Y se queda enterrado entre los audios del grupo de la familia.", "eventos": [{"tipo": "audio", "t": 0.2, "n": 9, "paso": 0.26}, {"tipo": "hundido", "t": 0.35, "desde_fin": true}]},
+    {"id": "n1a", "escena": "n1", "pausa": 0.05, "extra": 0.08, "voz": "Y número uno: la tarjeta NFC.", "eventos": [{"tipo": "rango", "t": 0.0}, {"tipo": "brillo", "t": 0.55, "desde_fin": true}]},
+    {"id": "n1b", "escena": "n1", "pausa": 0.05, "extra": 0.25, "voz": "Acercan el móvil, se abre tu ficha de Google, y te dejan la reseña en segundos.", "eventos": [{"tipo": "nfc", "t": 0.5}, {"tipo": "estrella", "t": 1.25, "desde_fin": true, "n": 5, "paso": 0.11}, {"tipo": "check", "t": 0.2, "desde_fin": true}]},
+    {"id": "cta", "escena": "cta", "pausa": 0.1, "extra": 2.4, "voz": "Pídela en NFC Melilla. Seis, cero, tres, once, cuarenta y cinco, veintiséis.", "eventos": [{"tipo": "golpe", "t": -0.05}]}
+  ]
+}

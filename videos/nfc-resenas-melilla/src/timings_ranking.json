@@ -1,0 +1,782 @@
+{
+ "fps": 60,
+ "total": 1681,
+ "escenas": [
+  {
+   "id": "gancho",
+   "from": 0,
+   "dur": 185
+  },
+  {
+   "id": "n3",
+   "from": 185,
+   "dur": 317
+  },
+  {
+   "id": "n2",
+   "from": 502,
+   "dur": 340
+  },
+  {
+   "id": "n1",
+   "from": 842,
+   "dur": 403
+  },
+  {
+   "id": "cta",
+   "from": 1245,
+   "dur": 436
+  }
+ ],
+ "eventos": [
+  {
+   "escena": "gancho",
+   "linea": "gancho",
+   "tipo": "punch",
+   "t": 2.2257291666666665,
+   "k": 0,
+   "f": 134
+  },
+  {
+   "escena": "n3",
+   "linea": "n3a",
+   "tipo": "rango",
+   "t": 3.1457291666666665,
+   "k": 0,
+   "f": 189
+  },
+  {
+   "escena": "n3",
+   "linea": "n3b",
+   "tipo": "burbuja",
+   "t": 4.982395833333333,
+   "k": 0,
+   "f": 299
+  },
+  {
+   "escena": "n3",
+   "linea": "n3c",
+   "tipo": "error",
+   "t": 7.560354166666667,
+   "k": 0,
+   "f": 454
+  },
+  {
+   "escena": "n2",
+   "linea": "n2a",
+   "tipo": "rango",
+   "t": 8.430354166666667,
+   "k": 0,
+   "f": 506
+  },
+  {
+   "escena": "n2",
+   "linea": "n2a",
+   "tipo": "enlace",
+   "t": 10.326791666666669,
+   "k": 0,
+   "f": 620
+  },
+  {
+   "escena": "n2",
+   "linea": "n2b",
+   "tipo": "audio",
+   "t": 11.156791666666667,
+   "k": 0,
+   "f": 669
+  },
+  {
+   "escena": "n2",
+   "linea": "n2b",
+   "tipo": "audio",
+   "t": 11.416791666666667,
+   "k": 1,
+   "f": 685
+  },
+  {
+   "escena": "n2",
+   "linea": "n2b",
+   "tipo": "audio",
+   "t": 11.676791666666666,
+   "k": 2,
+   "f": 701
+  },
+  {
+   "escena": "n2",
+   "linea": "n2b",
+   "tipo": "audio",
+   "t": 11.936791666666666,
+   "k": 3,
+   "f": 716
+  },
+  {
+   "escena": "n2",
+   "linea": "n2b",
+   "tipo": "audio",
+   "t": 12.196791666666666,
+   "k": 4,
+   "f": 732
+  },
+  {
+   "escena": "n2",
+   "linea": "n2b",
+   "tipo": "audio",
+   "t": 12.456791666666668,
+   "k": 5,
+   "f": 747
+  },
+  {
+   "escena": "n2",
+   "linea": "n2b",
+   "tipo": "audio",
+   "t": 12.716791666666667,
+   "k": 6,
+   "f": 763
+  },
+  {
+   "escena": "n2",
+   "linea": "n2b",
+   "tipo": "audio",
+   "t": 12.976791666666667,
+   "k": 7,
+   "f": 779
+  },
+  {
+   "escena": "n2",
+   "linea": "n2b",
+   "tipo": "audio",
+   "t": 13.236791666666667,
+   "k": 8,
+   "f": 794
+  },
+  {
+   "escena": "n2",
+   "linea": "n2b",
+   "tipo": "hundido",
+   "t": 13.492916666666668,
+   "k": 0,
+   "f": 810
+  },
+  {
+   "escena": "n1",
+   "linea": "n1a",
+   "tipo": "rango",
+   "t": 14.092916666666667,
+   "k": 0,
+   "f": 846
+  },
+  {
+   "escena": "n1",
+   "linea": "n1a",
+   "tipo": "brillo",
+   "t": 15.559291666666667,
+   "k": 0,
+   "f": 934
+  },
+  {
+   "escena": "n1",
+   "linea": "n1b",
+   "tipo": "nfc",
+   "t": 16.73929166666667,
+   "k": 0,
+   "f": 1004
+  },
+  {
+   "escena": "n1",
+   "linea": "n1b",
+   "tipo": "estrella",
+   "t": 19.20372916666667,
+   "k": 0,
+   "f": 1152
+  },
+  {
+   "escena": "n1",
+   "linea": "n1b",
+   "tipo": "estrella",
+   "t": 19.31372916666667,
+   "k": 1,
+   "f": 1159
+  },
+  {
+   "escena": "n1",
+   "linea": "n1b",
+   "tipo": "estrella",
+   "t": 19.423729166666668,
+   "k": 2,
+   "f": 1165
+  },
+  {
+   "escena": "n1",
+   "linea": "n1b",
+   "tipo": "estrella",
+   "t": 19.533729166666667,
+   "k": 3,
+   "f": 1172
+  },
+  {
+   "escena": "n1",
+   "linea": "n1b",
+   "tipo": "estrella",
+   "t": 19.64372916666667,
+   "k": 4,
+   "f": 1179
+  },
+  {
+   "escena": "n1",
+   "linea": "n1b",
+   "tipo": "check",
+   "t": 20.25372916666667,
+   "k": 0,
+   "f": 1215
+  },
+  {
+   "escena": "cta",
+   "linea": "cta",
+   "tipo": "golpe",
+   "t": 20.75372916666667,
+   "k": 0,
+   "f": 1245
+  }
+ ],
+ "lineas": [
+  {
+   "id": "gancho",
+   "escena": "gancho",
+   "from": 3,
+   "to": 179,
+   "personaje": false
+  },
+  {
+   "id": "n3a",
+   "escena": "n3",
+   "from": 189,
+   "to": 291,
+   "personaje": false
+  },
+  {
+   "id": "n3b",
+   "escena": "n3",
+   "from": 299,
+   "to": 406,
+   "personaje": true
+  },
+  {
+   "id": "n3c",
+   "escena": "n3",
+   "from": 415,
+   "to": 491,
+   "personaje": false
+  },
+  {
+   "id": "n2a",
+   "escena": "n2",
+   "from": 506,
+   "to": 650,
+   "personaje": false
+  },
+  {
+   "id": "n2b",
+   "escena": "n2",
+   "from": 657,
+   "to": 831,
+   "personaje": false
+  },
+  {
+   "id": "n1a",
+   "escena": "n1",
+   "from": 846,
+   "to": 967,
+   "personaje": false
+  },
+  {
+   "id": "n1b",
+   "escena": "n1",
+   "from": 974,
+   "to": 1227,
+   "personaje": false
+  },
+  {
+   "id": "cta",
+   "escena": "cta",
+   "from": 1248,
+   "to": 1537,
+   "personaje": false
+  }
+ ],
+ "palabras": [
+  {
+   "w": "Tres",
+   "from": 4,
+   "to": 13,
+   "linea": "gancho"
+  },
+  {
+   "w": "formas",
+   "from": 17,
+   "to": 36,
+   "linea": "gancho"
+  },
+  {
+   "w": "de",
+   "from": 39,
+   "to": 42,
+   "linea": "gancho"
+  },
+  {
+   "w": "pedir",
+   "from": 45,
+   "to": 59,
+   "linea": "gancho"
+  },
+  {
+   "w": "reseñas",
+   "from": 62,
+   "to": 89,
+   "linea": "gancho"
+  },
+  {
+   "w": "en",
+   "from": 93,
+   "to": 97,
+   "linea": "gancho"
+  },
+  {
+   "w": "Google,",
+   "from": 101,
+   "to": 117,
+   "linea": "gancho"
+  },
+  {
+   "w": "de",
+   "from": 128,
+   "to": 133,
+   "linea": "gancho"
+  },
+  {
+   "w": "peor",
+   "from": 137,
+   "to": 149,
+   "linea": "gancho"
+  },
+  {
+   "w": "a",
+   "from": 150,
+   "to": 151,
+   "linea": "gancho"
+  },
+  {
+   "w": "mejor.",
+   "from": 156,
+   "to": 176,
+   "linea": "gancho"
+  },
+  {
+   "w": "Número",
+   "from": 190,
+   "to": 206,
+   "linea": "n3a"
+  },
+  {
+   "w": "tres:",
+   "from": 210,
+   "to": 223,
+   "linea": "n3a"
+  },
+  {
+   "w": "pedirla",
+   "from": 229,
+   "to": 251,
+   "linea": "n3a"
+  },
+  {
+   "w": "de",
+   "from": 252,
+   "to": 257,
+   "linea": "n3a"
+  },
+  {
+   "w": "palabra.",
+   "from": 260,
+   "to": 285,
+   "linea": "n3a"
+  },
+  {
+   "w": "¡Sí,",
+   "from": 299,
+   "to": 310,
+   "linea": "n3b"
+  },
+  {
+   "w": "sí!",
+   "from": 314,
+   "to": 326,
+   "linea": "n3b"
+  },
+  {
+   "w": "Luego",
+   "from": 356,
+   "to": 372,
+   "linea": "n3b"
+  },
+  {
+   "w": "te",
+   "from": 374,
+   "to": 379,
+   "linea": "n3b"
+  },
+  {
+   "w": "la",
+   "from": 381,
+   "to": 385,
+   "linea": "n3b"
+  },
+  {
+   "w": "pongo.",
+   "from": 386,
+   "to": 405,
+   "linea": "n3b"
+  },
+  {
+   "w": "Spoiler:",
+   "from": 417,
+   "to": 443,
+   "linea": "n3c"
+  },
+  {
+   "w": "no",
+   "from": 452,
+   "to": 459,
+   "linea": "n3c"
+  },
+  {
+   "w": "la",
+   "from": 462,
+   "to": 467,
+   "linea": "n3c"
+  },
+  {
+   "w": "pone.",
+   "from": 471,
+   "to": 485,
+   "linea": "n3c"
+  },
+  {
+   "w": "Número",
+   "from": 508,
+   "to": 525,
+   "linea": "n2a"
+  },
+  {
+   "w": "dos:",
+   "from": 527,
+   "to": 537,
+   "linea": "n2a"
+  },
+  {
+   "w": "mandarle",
+   "from": 548,
+   "to": 575,
+   "linea": "n2a"
+  },
+  {
+   "w": "el",
+   "from": 578,
+   "to": 581,
+   "linea": "n2a"
+  },
+  {
+   "w": "enlace",
+   "from": 582,
+   "to": 601,
+   "linea": "n2a"
+  },
+  {
+   "w": "por",
+   "from": 605,
+   "to": 612,
+   "linea": "n2a"
+  },
+  {
+   "w": "WhatsApp.",
+   "from": 615,
+   "to": 628,
+   "linea": "n2a"
+  },
+  {
+   "w": "Y",
+   "from": 659,
+   "to": 661,
+   "linea": "n2b"
+  },
+  {
+   "w": "se",
+   "from": 664,
+   "to": 672,
+   "linea": "n2b"
+  },
+  {
+   "w": "queda",
+   "from": 675,
+   "to": 686,
+   "linea": "n2b"
+  },
+  {
+   "w": "enterrado",
+   "from": 687,
+   "to": 711,
+   "linea": "n2b"
+  },
+  {
+   "w": "entre",
+   "from": 713,
+   "to": 727,
+   "linea": "n2b"
+  },
+  {
+   "w": "los",
+   "from": 730,
+   "to": 740,
+   "linea": "n2b"
+  },
+  {
+   "w": "audios",
+   "from": 743,
+   "to": 757,
+   "linea": "n2b"
+  },
+  {
+   "w": "del",
+   "from": 759,
+   "to": 765,
+   "linea": "n2b"
+  },
+  {
+   "w": "grupo",
+   "from": 767,
+   "to": 783,
+   "linea": "n2b"
+  },
+  {
+   "w": "de",
+   "from": 785,
+   "to": 790,
+   "linea": "n2b"
+  },
+  {
+   "w": "la",
+   "from": 793,
+   "to": 796,
+   "linea": "n2b"
+  },
+  {
+   "w": "familia.",
+   "from": 801,
+   "to": 826,
+   "linea": "n2b"
+  },
+  {
+   "w": "Y",
+   "from": 847,
+   "to": 850,
+   "linea": "n1a"
+  },
+  {
+   "w": "número",
+   "from": 851,
+   "to": 868,
+   "linea": "n1a"
+  },
+  {
+   "w": "uno:",
+   "from": 871,
+   "to": 885,
+   "linea": "n1a"
+  },
+  {
+   "w": "la",
+   "from": 892,
+   "to": 898,
+   "linea": "n1a"
+  },
+  {
+   "w": "tarjeta",
+   "from": 900,
+   "to": 923,
+   "linea": "n1a"
+  },
+  {
+   "w": "NFC.",
+   "from": 926,
+   "to": 964,
+   "linea": "n1a"
+  },
+  {
+   "w": "Acercan",
+   "from": 977,
+   "to": 1002,
+   "linea": "n1b"
+  },
+  {
+   "w": "el",
+   "from": 1003,
+   "to": 1007,
+   "linea": "n1b"
+  },
+  {
+   "w": "móvil,",
+   "from": 1010,
+   "to": 1029,
+   "linea": "n1b"
+  },
+  {
+   "w": "se",
+   "from": 1037,
+   "to": 1044,
+   "linea": "n1b"
+  },
+  {
+   "w": "abre",
+   "from": 1045,
+   "to": 1057,
+   "linea": "n1b"
+  },
+  {
+   "w": "tu",
+   "from": 1059,
+   "to": 1062,
+   "linea": "n1b"
+  },
+  {
+   "w": "ficha",
+   "from": 1066,
+   "to": 1082,
+   "linea": "n1b"
+  },
+  {
+   "w": "de",
+   "from": 1084,
+   "to": 1087,
+   "linea": "n1b"
+  },
+  {
+   "w": "Google,",
+   "from": 1090,
+   "to": 1111,
+   "linea": "n1b"
+  },
+  {
+   "w": "y",
+   "from": 1121,
+   "to": 1123,
+   "linea": "n1b"
+  },
+  {
+   "w": "te",
+   "from": 1128,
+   "to": 1132,
+   "linea": "n1b"
+  },
+  {
+   "w": "dejan",
+   "from": 1133,
+   "to": 1150,
+   "linea": "n1b"
+  },
+  {
+   "w": "la",
+   "from": 1152,
+   "to": 1156,
+   "linea": "n1b"
+  },
+  {
+   "w": "reseña",
+   "from": 1158,
+   "to": 1181,
+   "linea": "n1b"
+  },
+  {
+   "w": "en",
+   "from": 1185,
+   "to": 1188,
+   "linea": "n1b"
+  },
+  {
+   "w": "segundos.",
+   "from": 1191,
+   "to": 1223,
+   "linea": "n1b"
+  },
+  {
+   "w": "Pídela",
+   "from": 1249,
+   "to": 1266,
+   "linea": "cta"
+  },
+  {
+   "w": "en",
+   "from": 1269,
+   "to": 1272,
+   "linea": "cta"
+  },
+  {
+   "w": "NFC",
+   "from": 1274,
+   "to": 1301,
+   "linea": "cta"
+  },
+  {
+   "w": "Melilla.",
+   "from": 1304,
+   "to": 1324,
+   "linea": "cta"
+  },
+  {
+   "w": "Seis,",
+   "from": 1333,
+   "to": 1350,
+   "linea": "cta"
+  },
+  {
+   "w": "cero,",
+   "from": 1357,
+   "to": 1372,
+   "linea": "cta"
+  },
+  {
+   "w": "tres,",
+   "from": 1379,
+   "to": 1393,
+   "linea": "cta"
+  },
+  {
+   "w": "once,",
+   "from": 1401,
+   "to": 1420,
+   "linea": "cta"
+  },
+  {
+   "w": "cuarenta",
+   "from": 1426,
+   "to": 1454,
+   "linea": "cta"
+  },
+  {
+   "w": "y",
+   "from": 1459,
+   "to": 1462,
+   "linea": "cta"
+  },
+  {
+   "w": "cinco,",
+   "from": 1464,
+   "to": 1487,
+   "linea": "cta"
+  },
+  {
+   "w": "veintiséis.",
+   "from": 1495,
+   "to": 1533,
+   "linea": "cta"
+  }
+ ]
+}

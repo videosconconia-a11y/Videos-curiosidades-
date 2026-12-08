@@ -180,3 +180,37 @@ Se descargaron y se leyeron antes de usarlas, pero no se instalaron.
 - La idea de que «quien te busca en Google lo ve» se apoya en la ayuda de Google Business Profile: el número de reseñas y las puntuaciones positivas pueden mejorar el posicionamiento local. https://support.google.com/business/answer/7091
 - El vídeo no muestra cifras. El jardín es una metáfora, no una estadística.
 - El móvil es genérico. El logo de Google solo aparece en la foto real de la tarjeta.
+
+---
+
+# Vídeo 7 · «3 FORMAS DE PEDIR RESEÑAS (de peor a mejor)» — `TresFormas`
+
+Ranking rápido de 28 s con cortes secos y mucho ritmo:
+- **#3 Pedirla de palabra:** «¡Sí, sí! Luego te la pongo». Spoiler: no la pone.
+- **#2 Mandar el enlace por WhatsApp:** se queda enterrado entre los audios del grupo de la familia.
+- **#1 La tarjeta NFC:** acercan el móvil, se abre la ficha y dejan la reseña en segundos.
+- **Cierre:** llamada a la acción con el teléfono.
+
+- **Voz:** Piper `es_ES-sharvard-medium` (voz femenina) a ritmo normal (`length_scale` 0.88). La frase del cliente la dice `es_ES-davefx-medium` con filtro de «voz de otra persona».
+- **Música:** house-pop a 124 bpm con sidechain, generada en Python. La música baja cuando habla la voz (ducking).
+- **SFX:** cada efecto va sincronizado con su evento del guion (subidón + impacto en cada número, zumbido de error, globitos de mensaje, campanitas y estrellas).
+- **Subtítulos karaoke palabra a palabra:** salen de los alineamientos de fonemas de Piper; se resalta la palabra activa.
+- **Archivos:** guion en `audio/guion_ranking.json`, audio en `audio/make_audio_ranking.py`, escenas en `src/ranking/Ranking.tsx`.
+
+## Skills consultadas para este vídeo
+Se leyeron como referencia; no se instalaron.
+- `iart-ai/tiktok-video-skills` → **short-form-video**:
+  - texto del gancho en pantalla desde el fotograma 1, sin fundido;
+  - interrupción de patrón cada 2–4 s (zoom de golpe, sacudida, pegatinas);
+  - una sola petición al final;
+  - zonas seguras de TikTok.
+- `iart-ai/tiktok-video-skills` → **caption-animation**:
+  - subtítulos de 1–3 palabras por página, con la palabra activa resaltada;
+  - letra gruesa con contorno negro, a ~65 % de la altura.
+- `thecraighewitt/skills` → **youtube/retention-editing**: formato ranking de peor a mejor (bucle abierto: el espectador se queda hasta el #1).
+
+## Datos y fuentes
+El vídeo no usa estadísticas, solo describe cómo funciona:
+- **NFC:** comunicación inalámbrica de corto alcance, a unos pocos centímetros; los móviles actuales leen etiquetas NFC sin app. NFC Forum: https://nfc-forum.org/learn/nfc-technology/
+- **Lectura en iPhone:** desde el iPhone XS lee etiquetas NFC en segundo plano. Soporte de Apple: https://support.apple.com/es-es/guide/iphone/iph5f7e2f9e2/ios
+- **Enlace de reseñas:** Google ofrece a los negocios un enlace directo para pedir reseñas. Ayuda de Google Business Profile: https://support.google.com/business/answer/3474122
