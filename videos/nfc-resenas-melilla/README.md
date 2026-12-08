@@ -385,3 +385,51 @@ Los dos datos técnicos ya están verificados en el vídeo 10:
 - **Se lee sin aplicación en iPhone (desde 2018) y en la mayoría de Android con NFC:** Apple Developer, *Background Tag Reading*.
 
 El mes de la «última reseña», el gráfico y las estrellas son ilustrativos.
+
+---
+
+# Vídeo 12 · LA OBRA (tragicomedia en cinco actos)
+
+`npx remotion render LaObra la_obra_9x16.mp4` · 44,4 s · 60 fps · subtítulos en `subtitulos_teatro.srt`.
+
+**Idea de dirección:**
+- La historia de un negocio perfecto sin reseñas, contada como una obra de teatro.
+- Cada acto es un género de cine distinto, con su propia luz, paleta, tipografía, música, tratamiento de voz, movimiento de cámara y transición de salida.
+- La misma foto de Melilla la Vieja hace de **decorado** en todos los actos. Como en un teatro, la iluminación la transforma: cálida, blanco y negro, sepia, contraluz, neón y oro.
+- Voz y ritmo iguales que en «7 señales»: Kokoro `em_alex` a 1,16.
+
+| Acto | Luz y paleta | Tipografía | Cámara / perspectiva | Música | Voz | Transición de entrada |
+|---|---|---|---|---|---|---|
+| Telón | Terciopelo rojo, foco cálido, candilejas | Playfair Display cursiva, IM Fell | Empuje lento, público en silueta | Redoble de timbal y acorde orquestal | Sala de teatro | — |
+| I · Cine negro | Blanco y negro, sombras de persiana, lluvia | Special Elite (máquina de escribir) | Plano holandés y contrapicado | Jazz con contrabajo y trompeta con sordina | Reverb larga | Fundido a negro |
+| II · Cine mudo | Sepia, parpadeo, rayas, polvo, perforaciones | IM Fell English (rótulos intercalados) | Cámara acelerada (15 imágenes/s) y vaivén | Ragtime de piano «enlatado» con proyector | Gramófono | Iris |
+| III · Western | Atardecer naranja, contraluz | Rye | Zum de golpe y duelo de miradas en franjas | Silbido, guitarra con eco, trote | Eco de cañón | Película quemada |
+| Entreacto | Años 50 en crema, turquesa y coral | Playfair + Abril Fatface | Isométrico | Bossa de ascensor | Megafonía | Telón |
+| IV · Ciencia ficción | Synthwave neón, sol de rayas, rejilla 3D | Monoton + Orbitron | Órbita 3D | Synthwave con arpegio | Coro con barrido | Apagado de tele antigua |
+| V · Musical | Focos de colores, marquesina de bombillas | Limelight | Grúa que baja | Big band con metales | Sala | Destello dorado |
+| Fin | Telón que se cierra, rosas | UnifrakturMaguntia + Abril Fatface | — | Acorde final y aplausos | Sala | Telón |
+| Like | Foco y entradas de teatro selladas | Abril Fatface + IM Fell | Público aplaudiendo | Aplausos | Sala | Telón |
+
+**Técnicas y skills:**
+- `remotion-best-practices`: secuencias y transiciones a medida, una por cambio de acto.
+- Fuentes locales con `FontFace` y `delayRender`.
+- Grano de película con `feTurbulence`.
+- Perspectiva CSS 3D: rejilla, órbita, isométrico y contrapicado.
+- `random()` determinista para la lluvia, el polvo y el confeti.
+- Muelles físicos.
+- Síntesis de instrumentos en numpy: cuerda Karplus-Strong para el piano, la guitarra y el contrabajo; metales, timbales y aplausos granulares.
+
+## Créditos
+**Foto del decorado:**
+- «Melilla La Vieja 7», de **MONUMENTA**, licencia **CC BY-SA 4.0** ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Melilla_La_Vieja_7.jpg)).
+- Se usa recortada y con filtros de color. El crédito aparece en pantalla en la escena final.
+- Wikimedia limitó las descargas (error 429), así que solo se usó esta foto.
+
+**Tipografías:** Google Fonts, licencia SIL OFL (Playfair Display, Special Elite, IM Fell English, Rye, Monoton, Orbitron, Limelight, Abril Fatface y UnifrakturMaguntia).
+
+## Datos
+- **Sin pilas y sin aplicaciones:** verificado en el vídeo 10 (NXP, STMicroelectronics, Apple Developer).
+- **Pagar con el móvil usa NFC:** Apple Pay y Google Pay funcionan por NFC en los datáfonos *contactless*.
+  - Apple, «Apple Pay security and privacy overview».
+  - Google, «Google Wallet: pagar sin contacto».
+- **Lo ilustrativo:** el cliente, el dueño, la competencia y las estrellas son ficción, parte de la obra.

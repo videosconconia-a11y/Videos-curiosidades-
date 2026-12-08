@@ -14,6 +14,8 @@ import { Jardin } from "./jardin/Jardin";
 import { Bar } from "./bar/Bar";
 import { Quiz } from "./quiz/Quiz";
 import { Rapido } from "./rapido/Rapido";
+import { Teatro } from "./teatro/Teatro";
+import timingsTeatro from "./timings_teatro.json";
 import timingsRapido from "./timings_rapido.json";
 import timingsQuiz from "./timings_quiz.json";
 import timingsBar from "./timings_bar.json";
@@ -53,6 +55,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="UnDiaEnUnBar" component={Bar} durationInFrames={timingsBar.total} fps={timingsBar.fps} width={1080} height={1920} />
       <Composition id="VerdaderoOFalso" component={Quiz} durationInFrames={timingsQuiz.total} fps={timingsQuiz.fps} width={1080} height={1920} />
       <Composition id="SieteSenales" component={Rapido} durationInFrames={timingsRapido.total} fps={timingsRapido.fps} width={1080} height={1920} />
+      <Composition id="LaObra" component={Teatro} durationInFrames={timingsTeatro.total} fps={timingsTeatro.fps} width={1080} height={1920} />
     </>
   );
 };

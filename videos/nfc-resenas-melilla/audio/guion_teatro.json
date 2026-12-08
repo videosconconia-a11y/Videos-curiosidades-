@@ -1,0 +1,236 @@
+{
+"lineas": [
+{
+"id": "l0",
+"escena": "telon",
+"pausa": 0.05,
+"extra": 0.35,
+"voz": "Esta es la tragedia de un negocio perfecto… ¡sin una sola reseña! Arriba el telón.",
+"eventos": [
+{
+"tipo": "golpe",
+"t": 0
+},
+{
+"tipo": "tragedia",
+"palabra": 3
+},
+{
+"tipo": "abre",
+"palabra": 12
+}
+]
+},
+{
+"id": "l1",
+"escena": "noir",
+"pausa": 0.1,
+"extra": 0.15,
+"voz": "Acto uno. Cine negro. Un cliente cena de cine… y desaparece sin dejar rastro.",
+"eventos": [
+{
+"tipo": "acto",
+"t": 0
+},
+{
+"tipo": "genero",
+"palabra": 2
+},
+{
+"tipo": "cliente",
+"palabra": 5
+},
+{
+"tipo": "desaparece",
+"palabra": 10
+}
+]
+},
+{
+"id": "l2",
+"escena": "mudo",
+"pausa": 0.1,
+"extra": 0.15,
+"voz": "Acto dos. Cine mudo. El dueño suplica: ¡una reseña, por favor! Pero nadie la escribe.",
+"eventos": [
+{
+"tipo": "acto",
+"t": 0
+},
+{
+"tipo": "genero",
+"palabra": 2
+},
+{
+"tipo": "suplica",
+"palabra": 7
+},
+{
+"tipo": "nadie",
+"palabra": 11
+}
+]
+},
+{
+"id": "l3",
+"escena": "oeste",
+"pausa": 0.1,
+"extra": 0.15,
+"voz": "Acto tres. Duelo al sol. Enfrente, la competencia… cargada de estrellas.",
+"eventos": [
+{
+"tipo": "acto",
+"t": 0
+},
+{
+"tipo": "genero",
+"palabra": 2
+},
+{
+"tipo": "rival",
+"palabra": 5
+},
+{
+"tipo": "estrellas",
+"palabra": 10
+}
+]
+},
+{
+"id": "lE",
+"escena": "entreacto",
+"pausa": 0.1,
+"extra": 0.15,
+"voz": "Entreacto. El dueño piensa: ¿y si pedir una reseña fuera tan fácil como pagar con el móvil?",
+"eventos": [
+{
+"tipo": "acto",
+"t": 0
+},
+{
+"tipo": "idea",
+"palabra": 3
+},
+{
+"tipo": "pagar",
+"palabra": 13
+}
+]
+},
+{
+"id": "l4",
+"escena": "futuro",
+"pausa": 0.1,
+"extra": 0.08,
+"voz": "Acto cuatro. Ciencia ficción. Del futuro llega una tarjeta NFC: sin pilas, sin aplicaciones.",
+"eventos": [
+{
+"tipo": "acto",
+"t": 0
+},
+{
+"tipo": "genero",
+"palabra": 2
+},
+{
+"tipo": "tarjeta",
+"palabra": 8
+},
+{
+"tipo": "chip",
+"palabra": 10
+},
+{
+"tipo": "chip",
+"palabra": 12
+}
+]
+},
+{
+"id": "l5",
+"escena": "futuro",
+"pausa": 0.05,
+"extra": 0.15,
+"voz": "Un toque con el móvil… y la reseña se abre sola.",
+"eventos": [
+{
+"tipo": "toque",
+"palabra": 1
+},
+{
+"tipo": "resena",
+"palabra": 9
+}
+]
+},
+{
+"id": "l6",
+"escena": "musical",
+"pausa": 0.1,
+"extra": 0.2,
+"voz": "Acto cinco. ¡El gran musical! Llueven las estrellas… y el negocio, por fin, brilla.",
+"eventos": [
+{
+"tipo": "acto",
+"t": 0
+},
+{
+"tipo": "genero",
+"palabra": 2
+},
+{
+"tipo": "estrella",
+"palabra": 5,
+"n": 5,
+"paso": 0.12
+},
+{
+"tipo": "brilla",
+"palabra": 13
+}
+]
+},
+{
+"id": "l7",
+"escena": "fin",
+"pausa": 0.1,
+"extra": 0.3,
+"voz": "Fin. Pide tu tarjeta en NFC Melilla: el número, en pantalla.",
+"eventos": [
+{
+"tipo": "fin",
+"t": 0
+},
+{
+"tipo": "marca",
+"palabra": 5
+},
+{
+"tipo": "telefono",
+"palabra": 8
+}
+]
+},
+{
+"id": "l8",
+"escena": "like",
+"pausa": 0.1,
+"extra": 1.8,
+"voz": "Y si te ha gustado la función… ¡dale like y síguenos! ¡Aplausos!",
+"eventos": [
+{
+"tipo": "like",
+"palabra": 8
+},
+{
+"tipo": "sigue",
+"palabra": 10
+},
+{
+"tipo": "aplausos",
+"palabra": 11
+}
+]
+}
+]
+}

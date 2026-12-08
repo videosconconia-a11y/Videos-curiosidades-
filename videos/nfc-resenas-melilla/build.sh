@@ -33,6 +33,7 @@ done
 python3 audio/make_audio_bar.py voices/kokoro "$VOZ.onnx"
 python3 audio/make_audio_quiz.py voices/kokoro "$VOZ.onnx"
 python3 audio/make_audio_rapido.py voices/kokoro "$VOZ.onnx"
+python3 audio/make_audio_teatro.py voices/kokoro "$VOZ.onnx"
 BROWSER=""
 [ -x /opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell ] && \
   BROWSER="--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell"
@@ -53,4 +54,5 @@ npx remotion render TresCosasMelilla tres_cosas_melilla_9x16.mp4 --codec=h264 --
 npx remotion render UnDiaEnUnBar un_dia_en_un_bar_9x16.mp4 --codec=h264 --crf=18 --audio-codec=aac --audio-bitrate=256k $BROWSER
 npx remotion render VerdaderoOFalso verdadero_o_falso_9x16.mp4 --codec=h264 --crf=18 --audio-codec=aac --audio-bitrate=256k $BROWSER
 npx remotion render SieteSenales siete_senales_9x16.mp4 --codec=h264 --crf=18 --audio-codec=aac --audio-bitrate=256k $BROWSER
-echo "Listo: final_9x16.mp4, final_9x16_v2.mp4, un_toque_9x16.mp4, a_quien_eligen_9x16.mp4, cuenta_los_pasos_9x16.mp4, jardin_resenas_9x16.mp4, tres_formas_9x16.mp4, tres_cosas_melilla_9x16.mp4, un_dia_en_un_bar_9x16.mp4, verdadero_o_falso_9x16.mp4, siete_senales_9x16.mp4 y sus subtítulos"
+npx remotion render LaObra la_obra_9x16.mp4 --codec=h264 --crf=18 --audio-codec=aac --audio-bitrate=256k $BROWSER
+echo "Listo: final_9x16.mp4, final_9x16_v2.mp4, un_toque_9x16.mp4, a_quien_eligen_9x16.mp4, cuenta_los_pasos_9x16.mp4, jardin_resenas_9x16.mp4, tres_formas_9x16.mp4, tres_cosas_melilla_9x16.mp4, un_dia_en_un_bar_9x16.mp4, verdadero_o_falso_9x16.mp4, siete_senales_9x16.mp4, la_obra_9x16.mp4 y sus subtítulos"

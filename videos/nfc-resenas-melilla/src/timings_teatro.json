@@ -1,0 +1,1272 @@
+{
+ "fps": 60,
+ "total": 2661,
+ "escenas": [
+  {
+   "id": "telon",
+   "from": 0,
+   "dur": 277
+  },
+  {
+   "id": "noir",
+   "from": 277,
+   "dur": 266
+  },
+  {
+   "id": "mudo",
+   "from": 543,
+   "dur": 277
+  },
+  {
+   "id": "oeste",
+   "from": 820,
+   "dur": 240
+  },
+  {
+   "id": "entreacto",
+   "from": 1060,
+   "dur": 313
+  },
+  {
+   "id": "futuro",
+   "from": 1373,
+   "dur": 484
+  },
+  {
+   "id": "musical",
+   "from": 1857,
+   "dur": 269
+  },
+  {
+   "id": "fin",
+   "from": 2126,
+   "dur": 230
+  },
+  {
+   "id": "like",
+   "from": 2356,
+   "dur": 305
+  }
+ ],
+ "eventos": [
+  {
+   "escena": "telon",
+   "linea": "l0",
+   "tipo": "golpe",
+   "t": 0.05,
+   "k": 0,
+   "valor": "",
+   "f": 3
+  },
+  {
+   "escena": "telon",
+   "linea": "l0",
+   "tipo": "tragedia",
+   "t": 0.42743764172335597,
+   "k": 0,
+   "valor": "",
+   "f": 26
+  },
+  {
+   "escena": "telon",
+   "linea": "l0",
+   "tipo": "abre",
+   "t": 3.6914512471655327,
+   "k": 0,
+   "valor": "",
+   "f": 221
+  },
+  {
+   "escena": "noir",
+   "linea": "l1",
+   "tipo": "acto",
+   "t": 4.720249999999999,
+   "k": 0,
+   "valor": "",
+   "f": 283
+  },
+  {
+   "escena": "noir",
+   "linea": "l1",
+   "tipo": "genero",
+   "t": 5.220249999999999,
+   "k": 0,
+   "valor": "",
+   "f": 313
+  },
+  {
+   "escena": "noir",
+   "linea": "l1",
+   "tipo": "cliente",
+   "t": 6.13480782312925,
+   "k": 0,
+   "valor": "",
+   "f": 368
+  },
+  {
+   "escena": "noir",
+   "linea": "l1",
+   "tipo": "desaparece",
+   "t": 7.915374716553288,
+   "k": 0,
+   "valor": "",
+   "f": 475
+  },
+  {
+   "escena": "mudo",
+   "linea": "l2",
+   "tipo": "acto",
+   "t": 9.148708333333333,
+   "k": 0,
+   "valor": "",
+   "f": 549
+  },
+  {
+   "escena": "mudo",
+   "linea": "l2",
+   "tipo": "genero",
+   "t": 9.661225340136054,
+   "k": 0,
+   "valor": "",
+   "f": 580
+  },
+  {
+   "escena": "mudo",
+   "linea": "l2",
+   "tipo": "suplica",
+   "t": 11.367370464852609,
+   "k": 0,
+   "valor": "",
+   "f": 682
+  },
+  {
+   "escena": "mudo",
+   "linea": "l2",
+   "tipo": "nadie",
+   "t": 12.528708333333334,
+   "k": 0,
+   "valor": "",
+   "f": 752
+  },
+  {
+   "escena": "oeste",
+   "linea": "l3",
+   "tipo": "acto",
+   "t": 13.768958333333334,
+   "k": 0,
+   "valor": "",
+   "f": 826
+  },
+  {
+   "escena": "oeste",
+   "linea": "l3",
+   "tipo": "genero",
+   "t": 14.352767857142858,
+   "k": 0,
+   "valor": "",
+   "f": 861
+  },
+  {
+   "escena": "oeste",
+   "linea": "l3",
+   "tipo": "rival",
+   "t": 15.201475340136055,
+   "k": 0,
+   "valor": "",
+   "f": 912
+  },
+  {
+   "escena": "oeste",
+   "linea": "l3",
+   "tipo": "estrellas",
+   "t": 17.478958333333335,
+   "k": 0,
+   "valor": "",
+   "f": 1049
+  },
+  {
+   "escena": "entreacto",
+   "linea": "lE",
+   "tipo": "acto",
+   "t": 17.770750000000003,
+   "k": 0,
+   "valor": "",
+   "f": 1066
+  },
+  {
+   "escena": "entreacto",
+   "linea": "lE",
+   "tipo": "idea",
+   "t": 18.75256405895692,
+   "k": 0,
+   "valor": "",
+   "f": 1125
+  },
+  {
+   "escena": "entreacto",
+   "linea": "lE",
+   "tipo": "pagar",
+   "t": 21.753108276643996,
+   "k": 0,
+   "valor": "",
+   "f": 1305
+  },
+  {
+   "escena": "futuro",
+   "linea": "l4",
+   "tipo": "acto",
+   "t": 22.98520833333334,
+   "k": 0,
+   "valor": "",
+   "f": 1379
+  },
+  {
+   "escena": "futuro",
+   "linea": "l4",
+   "tipo": "genero",
+   "t": 23.51520833333334,
+   "k": 0,
+   "valor": "",
+   "f": 1411
+  },
+  {
+   "escena": "futuro",
+   "linea": "l4",
+   "tipo": "tarjeta",
+   "t": 25.53738520408164,
+   "k": 0,
+   "valor": "",
+   "f": 1532
+  },
+  {
+   "escena": "futuro",
+   "linea": "l4",
+   "tipo": "chip",
+   "t": 26.673212868480732,
+   "k": 0,
+   "valor": "",
+   "f": 1600
+  },
+  {
+   "escena": "futuro",
+   "linea": "l4",
+   "tipo": "chip",
+   "t": 27.214641439909304,
+   "k": 0,
+   "valor": "",
+   "f": 1633
+  },
+  {
+   "escena": "futuro",
+   "linea": "l5",
+   "tipo": "toque",
+   "t": 28.463668650793657,
+   "k": 0,
+   "valor": "",
+   "f": 1708
+  },
+  {
+   "escena": "futuro",
+   "linea": "l5",
+   "tipo": "resena",
+   "t": 30.45355527210885,
+   "k": 0,
+   "valor": "",
+   "f": 1827
+  },
+  {
+   "escena": "musical",
+   "linea": "l6",
+   "tipo": "acto",
+   "t": 31.053541666666675,
+   "k": 0,
+   "valor": "",
+   "f": 1863
+  },
+  {
+   "escena": "musical",
+   "linea": "l6",
+   "tipo": "genero",
+   "t": 31.58785005668935,
+   "k": 0,
+   "valor": "",
+   "f": 1895
+  },
+  {
+   "escena": "musical",
+   "linea": "l6",
+   "tipo": "estrella",
+   "t": 32.773541666666674,
+   "k": 0,
+   "valor": "",
+   "f": 1966
+  },
+  {
+   "escena": "musical",
+   "linea": "l6",
+   "tipo": "estrella",
+   "t": 32.89354166666667,
+   "k": 1,
+   "valor": "",
+   "f": 1974
+  },
+  {
+   "escena": "musical",
+   "linea": "l6",
+   "tipo": "estrella",
+   "t": 33.013541666666676,
+   "k": 2,
+   "valor": "",
+   "f": 1981
+  },
+  {
+   "escena": "musical",
+   "linea": "l6",
+   "tipo": "estrella",
+   "t": 33.13354166666667,
+   "k": 3,
+   "valor": "",
+   "f": 1988
+  },
+  {
+   "escena": "musical",
+   "linea": "l6",
+   "tipo": "estrella",
+   "t": 33.25354166666667,
+   "k": 4,
+   "valor": "",
+   "f": 1995
+  },
+  {
+   "escena": "musical",
+   "linea": "l6",
+   "tipo": "brilla",
+   "t": 35.15821286848073,
+   "k": 0,
+   "valor": "",
+   "f": 2109
+  },
+  {
+   "escena": "fin",
+   "linea": "l7",
+   "tipo": "fin",
+   "t": 35.53208333333334,
+   "k": 0,
+   "valor": "",
+   "f": 2132
+  },
+  {
+   "escena": "fin",
+   "linea": "l7",
+   "tipo": "marca",
+   "t": 36.73691326530613,
+   "k": 0,
+   "valor": "",
+   "f": 2204
+  },
+  {
+   "escena": "fin",
+   "linea": "l7",
+   "tipo": "telefono",
+   "t": 37.92079081632654,
+   "k": 0,
+   "valor": "",
+   "f": 2275
+  },
+  {
+   "escena": "like",
+   "linea": "l8",
+   "tipo": "like",
+   "t": 41.293069727891165,
+   "k": 0,
+   "valor": "",
+   "f": 2478
+  },
+  {
+   "escena": "like",
+   "linea": "l8",
+   "tipo": "sigue",
+   "t": 42.09567743764173,
+   "k": 0,
+   "valor": "",
+   "f": 2526
+  },
+  {
+   "escena": "like",
+   "linea": "l8",
+   "tipo": "aplausos",
+   "t": 42.47041666666667,
+   "k": 0,
+   "valor": "",
+   "f": 2548
+  }
+ ],
+ "lineas": [
+  {
+   "id": "l0",
+   "escena": "telon",
+   "from": 3,
+   "to": 256
+  },
+  {
+   "id": "l1",
+   "escena": "noir",
+   "from": 283,
+   "to": 534
+  },
+  {
+   "id": "l2",
+   "escena": "mudo",
+   "from": 549,
+   "to": 811
+  },
+  {
+   "id": "l3",
+   "escena": "oeste",
+   "from": 826,
+   "to": 1051
+  },
+  {
+   "id": "lE",
+   "escena": "entreacto",
+   "from": 1066,
+   "to": 1364
+  },
+  {
+   "id": "l4",
+   "escena": "futuro",
+   "from": 1379,
+   "to": 1693
+  },
+  {
+   "id": "l5",
+   "escena": "futuro",
+   "from": 1701,
+   "to": 1848
+  },
+  {
+   "id": "l6",
+   "escena": "musical",
+   "from": 1863,
+   "to": 2114
+  },
+  {
+   "id": "l7",
+   "escena": "fin",
+   "from": 2132,
+   "to": 2338
+  },
+  {
+   "id": "l8",
+   "escena": "like",
+   "from": 2362,
+   "to": 2553
+  }
+ ],
+ "palabras": [
+  {
+   "w": "Esta",
+   "from": 3,
+   "to": 11,
+   "linea": "l0"
+  },
+  {
+   "w": "es",
+   "from": 12,
+   "to": 17,
+   "linea": "l0"
+  },
+  {
+   "w": "la",
+   "from": 19,
+   "to": 24,
+   "linea": "l0"
+  },
+  {
+   "w": "tragedia",
+   "from": 26,
+   "to": 51,
+   "linea": "l0"
+  },
+  {
+   "w": "de",
+   "from": 52,
+   "to": 57,
+   "linea": "l0"
+  },
+  {
+   "w": "un",
+   "from": 59,
+   "to": 63,
+   "linea": "l0"
+  },
+  {
+   "w": "negocio",
+   "from": 64,
+   "to": 84,
+   "linea": "l0"
+  },
+  {
+   "w": "perfecto…",
+   "from": 87,
+   "to": 136,
+   "linea": "l0"
+  },
+  {
+   "w": "¡sin",
+   "from": 138,
+   "to": 145,
+   "linea": "l0"
+  },
+  {
+   "w": "una",
+   "from": 147,
+   "to": 162,
+   "linea": "l0"
+  },
+  {
+   "w": "sola",
+   "from": 164,
+   "to": 194,
+   "linea": "l0"
+  },
+  {
+   "w": "reseña!",
+   "from": 200,
+   "to": 221,
+   "linea": "l0"
+  },
+  {
+   "w": "Arriba",
+   "from": 221,
+   "to": 226,
+   "linea": "l0"
+  },
+  {
+   "w": "el",
+   "from": 229,
+   "to": 251,
+   "linea": "l0"
+  },
+  {
+   "w": "telón.",
+   "from": 251,
+   "to": 256,
+   "linea": "l0"
+  },
+  {
+   "w": "Acto",
+   "from": 283,
+   "to": 293,
+   "linea": "l1"
+  },
+  {
+   "w": "uno.",
+   "from": 296,
+   "to": 308,
+   "linea": "l1"
+  },
+  {
+   "w": "Cine",
+   "from": 313,
+   "to": 326,
+   "linea": "l1"
+  },
+  {
+   "w": "negro.",
+   "from": 327,
+   "to": 343,
+   "linea": "l1"
+  },
+  {
+   "w": "Un",
+   "from": 361,
+   "to": 367,
+   "linea": "l1"
+  },
+  {
+   "w": "cliente",
+   "from": 368,
+   "to": 389,
+   "linea": "l1"
+  },
+  {
+   "w": "cena",
+   "from": 391,
+   "to": 405,
+   "linea": "l1"
+  },
+  {
+   "w": "de",
+   "from": 407,
+   "to": 411,
+   "linea": "l1"
+  },
+  {
+   "w": "cine…",
+   "from": 414,
+   "to": 434,
+   "linea": "l1"
+  },
+  {
+   "w": "y",
+   "from": 439,
+   "to": 473,
+   "linea": "l1"
+  },
+  {
+   "w": "desaparece",
+   "from": 475,
+   "to": 485,
+   "linea": "l1"
+  },
+  {
+   "w": "sin",
+   "from": 488,
+   "to": 506,
+   "linea": "l1"
+  },
+  {
+   "w": "dejar",
+   "from": 508,
+   "to": 529,
+   "linea": "l1"
+  },
+  {
+   "w": "rastro.",
+   "from": 529,
+   "to": 533,
+   "linea": "l1"
+  },
+  {
+   "w": "Acto",
+   "from": 549,
+   "to": 560,
+   "linea": "l2"
+  },
+  {
+   "w": "dos.",
+   "from": 562,
+   "to": 572,
+   "linea": "l2"
+  },
+  {
+   "w": "Cine",
+   "from": 580,
+   "to": 594,
+   "linea": "l2"
+  },
+  {
+   "w": "mudo.",
+   "from": 596,
+   "to": 615,
+   "linea": "l2"
+  },
+  {
+   "w": "El",
+   "from": 626,
+   "to": 631,
+   "linea": "l2"
+  },
+  {
+   "w": "dueño",
+   "from": 635,
+   "to": 647,
+   "linea": "l2"
+  },
+  {
+   "w": "suplica:",
+   "from": 649,
+   "to": 677,
+   "linea": "l2"
+  },
+  {
+   "w": "¡una",
+   "from": 682,
+   "to": 691,
+   "linea": "l2"
+  },
+  {
+   "w": "reseña,",
+   "from": 694,
+   "to": 714,
+   "linea": "l2"
+  },
+  {
+   "w": "por",
+   "from": 718,
+   "to": 722,
+   "linea": "l2"
+  },
+  {
+   "w": "favor!",
+   "from": 725,
+   "to": 747,
+   "linea": "l2"
+  },
+  {
+   "w": "Pero",
+   "from": 752,
+   "to": 757,
+   "linea": "l2"
+  },
+  {
+   "w": "nadie",
+   "from": 761,
+   "to": 776,
+   "linea": "l2"
+  },
+  {
+   "w": "la",
+   "from": 778,
+   "to": 781,
+   "linea": "l2"
+  },
+  {
+   "w": "escribe.",
+   "from": 783,
+   "to": 807,
+   "linea": "l2"
+  },
+  {
+   "w": "Acto",
+   "from": 826,
+   "to": 835,
+   "linea": "l3"
+  },
+  {
+   "w": "tres.",
+   "from": 838,
+   "to": 859,
+   "linea": "l3"
+  },
+  {
+   "w": "Duelo",
+   "from": 861,
+   "to": 874,
+   "linea": "l3"
+  },
+  {
+   "w": "al",
+   "from": 877,
+   "to": 881,
+   "linea": "l3"
+  },
+  {
+   "w": "sol.",
+   "from": 884,
+   "to": 902,
+   "linea": "l3"
+  },
+  {
+   "w": "Enfrente,",
+   "from": 912,
+   "to": 941,
+   "linea": "l3"
+  },
+  {
+   "w": "la",
+   "from": 944,
+   "to": 948,
+   "linea": "l3"
+  },
+  {
+   "w": "competencia…",
+   "from": 949,
+   "to": 1009,
+   "linea": "l3"
+  },
+  {
+   "w": "cargada",
+   "from": 1011,
+   "to": 1015,
+   "linea": "l3"
+  },
+  {
+   "w": "de",
+   "from": 1016,
+   "to": 1049,
+   "linea": "l3"
+  },
+  {
+   "w": "estrellas.",
+   "from": 1049,
+   "to": 1051,
+   "linea": "l3"
+  },
+  {
+   "w": "Entreacto.",
+   "from": 1066,
+   "to": 1087,
+   "linea": "lE"
+  },
+  {
+   "w": "El",
+   "from": 1093,
+   "to": 1104,
+   "linea": "lE"
+  },
+  {
+   "w": "dueño",
+   "from": 1107,
+   "to": 1123,
+   "linea": "lE"
+  },
+  {
+   "w": "piensa:",
+   "from": 1125,
+   "to": 1156,
+   "linea": "lE"
+  },
+  {
+   "w": "¿y",
+   "from": 1172,
+   "to": 1176,
+   "linea": "lE"
+  },
+  {
+   "w": "si",
+   "from": 1178,
+   "to": 1185,
+   "linea": "lE"
+  },
+  {
+   "w": "pedir",
+   "from": 1188,
+   "to": 1203,
+   "linea": "lE"
+  },
+  {
+   "w": "una",
+   "from": 1204,
+   "to": 1211,
+   "linea": "lE"
+  },
+  {
+   "w": "reseña",
+   "from": 1214,
+   "to": 1234,
+   "linea": "lE"
+  },
+  {
+   "w": "fuera",
+   "from": 1237,
+   "to": 1249,
+   "linea": "lE"
+  },
+  {
+   "w": "tan",
+   "from": 1253,
+   "to": 1266,
+   "linea": "lE"
+  },
+  {
+   "w": "fácil",
+   "from": 1267,
+   "to": 1290,
+   "linea": "lE"
+  },
+  {
+   "w": "como",
+   "from": 1292,
+   "to": 1303,
+   "linea": "lE"
+  },
+  {
+   "w": "pagar",
+   "from": 1305,
+   "to": 1322,
+   "linea": "lE"
+  },
+  {
+   "w": "con",
+   "from": 1324,
+   "to": 1331,
+   "linea": "lE"
+  },
+  {
+   "w": "el",
+   "from": 1333,
+   "to": 1339,
+   "linea": "lE"
+  },
+  {
+   "w": "móvil?",
+   "from": 1342,
+   "to": 1359,
+   "linea": "lE"
+  },
+  {
+   "w": "Acto",
+   "from": 1379,
+   "to": 1391,
+   "linea": "l4"
+  },
+  {
+   "w": "cuatro.",
+   "from": 1392,
+   "to": 1407,
+   "linea": "l4"
+  },
+  {
+   "w": "Ciencia",
+   "from": 1411,
+   "to": 1431,
+   "linea": "l4"
+  },
+  {
+   "w": "ficción.",
+   "from": 1434,
+   "to": 1461,
+   "linea": "l4"
+  },
+  {
+   "w": "Del",
+   "from": 1471,
+   "to": 1479,
+   "linea": "l4"
+  },
+  {
+   "w": "futuro",
+   "from": 1483,
+   "to": 1505,
+   "linea": "l4"
+  },
+  {
+   "w": "llega",
+   "from": 1505,
+   "to": 1520,
+   "linea": "l4"
+  },
+  {
+   "w": "una",
+   "from": 1523,
+   "to": 1531,
+   "linea": "l4"
+  },
+  {
+   "w": "tarjeta",
+   "from": 1532,
+   "to": 1559,
+   "linea": "l4"
+  },
+  {
+   "w": "NFC:",
+   "from": 1561,
+   "to": 1590,
+   "linea": "l4"
+  },
+  {
+   "w": "sin",
+   "from": 1600,
+   "to": 1609,
+   "linea": "l4"
+  },
+  {
+   "w": "pilas,",
+   "from": 1611,
+   "to": 1631,
+   "linea": "l4"
+  },
+  {
+   "w": "sin",
+   "from": 1633,
+   "to": 1643,
+   "linea": "l4"
+  },
+  {
+   "w": "aplicaciones.",
+   "from": 1645,
+   "to": 1689,
+   "linea": "l4"
+  },
+  {
+   "w": "Un",
+   "from": 1701,
+   "to": 1705,
+   "linea": "l5"
+  },
+  {
+   "w": "toque",
+   "from": 1708,
+   "to": 1722,
+   "linea": "l5"
+  },
+  {
+   "w": "con",
+   "from": 1724,
+   "to": 1731,
+   "linea": "l5"
+  },
+  {
+   "w": "el",
+   "from": 1734,
+   "to": 1739,
+   "linea": "l5"
+  },
+  {
+   "w": "móvil…",
+   "from": 1741,
+   "to": 1757,
+   "linea": "l5"
+  },
+  {
+   "w": "y",
+   "from": 1772,
+   "to": 1778,
+   "linea": "l5"
+  },
+  {
+   "w": "la",
+   "from": 1780,
+   "to": 1803,
+   "linea": "l5"
+  },
+  {
+   "w": "reseña",
+   "from": 1805,
+   "to": 1811,
+   "linea": "l5"
+  },
+  {
+   "w": "se",
+   "from": 1814,
+   "to": 1825,
+   "linea": "l5"
+  },
+  {
+   "w": "abre",
+   "from": 1827,
+   "to": 1845,
+   "linea": "l5"
+  },
+  {
+   "w": "sola.",
+   "from": 1845,
+   "to": 1848,
+   "linea": "l5"
+  },
+  {
+   "w": "Acto",
+   "from": 1863,
+   "to": 1873,
+   "linea": "l6"
+  },
+  {
+   "w": "cinco.",
+   "from": 1874,
+   "to": 1890,
+   "linea": "l6"
+  },
+  {
+   "w": "¡El",
+   "from": 1895,
+   "to": 1907,
+   "linea": "l6"
+  },
+  {
+   "w": "gran",
+   "from": 1910,
+   "to": 1920,
+   "linea": "l6"
+  },
+  {
+   "w": "musical!",
+   "from": 1923,
+   "to": 1957,
+   "linea": "l6"
+  },
+  {
+   "w": "Llueven",
+   "from": 1966,
+   "to": 1983,
+   "linea": "l6"
+  },
+  {
+   "w": "las",
+   "from": 1987,
+   "to": 1994,
+   "linea": "l6"
+  },
+  {
+   "w": "estrellas…",
+   "from": 1997,
+   "to": 2029,
+   "linea": "l6"
+  },
+  {
+   "w": "y",
+   "from": 2030,
+   "to": 2034,
+   "linea": "l6"
+  },
+  {
+   "w": "el",
+   "from": 2036,
+   "to": 2059,
+   "linea": "l6"
+  },
+  {
+   "w": "negocio,",
+   "from": 2063,
+   "to": 2070,
+   "linea": "l6"
+  },
+  {
+   "w": "por",
+   "from": 2074,
+   "to": 2087,
+   "linea": "l6"
+  },
+  {
+   "w": "fin,",
+   "from": 2090,
+   "to": 2109,
+   "linea": "l6"
+  },
+  {
+   "w": "brilla.",
+   "from": 2109,
+   "to": 2113,
+   "linea": "l6"
+  },
+  {
+   "w": "Fin.",
+   "from": 2132,
+   "to": 2144,
+   "linea": "l7"
+  },
+  {
+   "w": "Pide",
+   "from": 2150,
+   "to": 2161,
+   "linea": "l7"
+  },
+  {
+   "w": "tu",
+   "from": 2163,
+   "to": 2169,
+   "linea": "l7"
+  },
+  {
+   "w": "tarjeta",
+   "from": 2171,
+   "to": 2197,
+   "linea": "l7"
+  },
+  {
+   "w": "en",
+   "from": 2198,
+   "to": 2203,
+   "linea": "l7"
+  },
+  {
+   "w": "NFC",
+   "from": 2204,
+   "to": 2229,
+   "linea": "l7"
+  },
+  {
+   "w": "Melilla:",
+   "from": 2231,
+   "to": 2256,
+   "linea": "l7"
+  },
+  {
+   "w": "el",
+   "from": 2268,
+   "to": 2273,
+   "linea": "l7"
+  },
+  {
+   "w": "número,",
+   "from": 2275,
+   "to": 2296,
+   "linea": "l7"
+  },
+  {
+   "w": "en",
+   "from": 2298,
+   "to": 2301,
+   "linea": "l7"
+  },
+  {
+   "w": "pantalla.",
+   "from": 2304,
+   "to": 2335,
+   "linea": "l7"
+  },
+  {
+   "w": "Y",
+   "from": 2362,
+   "to": 2365,
+   "linea": "l8"
+  },
+  {
+   "w": "si",
+   "from": 2364,
+   "to": 2371,
+   "linea": "l8"
+  },
+  {
+   "w": "te",
+   "from": 2373,
+   "to": 2376,
+   "linea": "l8"
+  },
+  {
+   "w": "ha",
+   "from": 2377,
+   "to": 2381,
+   "linea": "l8"
+  },
+  {
+   "w": "gustado",
+   "from": 2383,
+   "to": 2403,
+   "linea": "l8"
+  },
+  {
+   "w": "la",
+   "from": 2405,
+   "to": 2411,
+   "linea": "l8"
+  },
+  {
+   "w": "función…",
+   "from": 2413,
+   "to": 2458,
+   "linea": "l8"
+  },
+  {
+   "w": "¡dale",
+   "from": 2461,
+   "to": 2475,
+   "linea": "l8"
+  },
+  {
+   "w": "like",
+   "from": 2478,
+   "to": 2481,
+   "linea": "l8"
+  },
+  {
+   "w": "y",
+   "from": 2480,
+   "to": 2508,
+   "linea": "l8"
+  },
+  {
+   "w": "síguenos!",
+   "from": 2526,
+   "to": 2548,
+   "linea": "l8"
+  },
+  {
+   "w": "¡Aplausos!",
+   "from": 2548,
+   "to": 2553,
+   "linea": "l8"
+  }
+ ]
+}
