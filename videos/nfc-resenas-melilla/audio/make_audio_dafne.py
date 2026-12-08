@@ -230,7 +230,8 @@ mus *= fin * ini
 
 # ------------------------------------------------------------ 3. efectos: campanillas discretas en los momentos clave
 NOTA = {"dedos": 86, "corteza": 74, "alcanza": 81, "siglos": 77, "laura": 88, "cancionero": 84, "poemas": 81, "lauro": 91, "brisa": 93, "oro": 96,
-        "simbolo": 89, "transforma": 86, "dafne": 84, "poesia": 89, "capitolio": 79, "corona": 91, "gloria": 96, "eterno": 86}
+        "simbolo": 89, "transforma": 86, "dafne": 84, "poesia": 89, "capitolio": 79, "corona": 91, "gloria": 96, "eterno": 86,
+        "veintitres": 81, "metros": 77, "barberini": 84, "amargas": 74, "espana": 79, "garcilaso": 84, "verso": 88, "llorar": 81}
 for e in eventos:
     m = NOTA.get(e["tipo"])
     if m:

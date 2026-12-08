@@ -5,9 +5,9 @@ import { AbsoluteFill, Easing, continueRender, delayRender, interpolate, random,
 import timings from "../timings_dafne.json";
 
 /**
- * «APOLO Y DAFNE: DEL LAUREL AL MÁRMOL» — recurso audiovisual (16:9, 1:29) para una exposición oral de Literatura Universal.
+ * «APOLO Y DAFNE: DEL LAUREL AL MÁRMOL» — recurso audiovisual (16:9, 1:59) para una exposición oral de Literatura Universal.
  * Hilo conductor: Bernini (Apolo y Dafne, 1622–1625) ↔ Petrarca (Cancionero): el amor imposible que se convierte en laurel,
- * y el laurel que se convierte en símbolo de gloria poética. Estética de sala de museo, texto mínimo en pantalla.
+ * y el laurel que se convierte en símbolo de gloria poética (y que llega a España con el soneto XIII de Garcilaso). Estética de sala de museo, texto mínimo en pantalla.
  */
 
 const CINZEL = "Dafne Cinzel";
@@ -286,6 +286,68 @@ const ERoma: React.FC = () => {
   );
 };
 
+const LATIN = ["QVISQVIS AMANS SEQVITVR", "FVGITIVAE GAVDIA FORMAE"];
+const ETaller: React.FC = () => {
+  const frame = useCurrentFrame();
+  const v23 = ev("veintitres", "taller");
+  const met = ev("metros", "taller");
+  const bar = ev("barberini", "taller");
+  const amar = ev("amargas", "taller");
+  const d = durL("taller");
+  const acerca = interpolate(frame, [0, bar - 20], [1.07, 1.22], { ...clamp, easing: suave });
+  const placa = ip(frame, [bar - 16, bar + 20], [0, 1]);
+  const regla = ip(frame, [met - 6, met + 40], [0, 1], salida);
+  return (
+    <AbsoluteFill style={{ background: "#000" }}>
+      <Sala tono="#1E150C" />
+      <div style={{ position: "absolute", inset: 0, scale: String(acerca), transformOrigin: "50% 40%", opacity: 1 - 0.7 * placa, filter: `blur(${placa * 6}px)` }}>
+        <Pedestal left={700} />
+        <div style={{ position: "absolute", left: 702, top: 80, width: 516, height: 860 }}>
+          <DafneFigura id="t" ramas={1} corteza={0.55} brillo={1.05} />
+        </div>
+        {/* regla dorada: casi dos metros y medio */}
+        <div style={{ position: "absolute", left: 1290, top: 80, width: 2, height: 850 * regla, background: ORO }} />
+        {Array.from({ length: 11 }).map((_, i) => (
+          <div key={i} style={{ position: "absolute", left: 1282, top: 80 + i * 85, width: 18, height: 2, background: ORO, opacity: regla > i / 10 ? 1 : 0 }} />
+        ))}
+        <div style={{ position: "absolute", left: 1320, top: 470, fontFamily: CINZEL, fontWeight: 700, fontSize: 52, color: ORO_CLARO, letterSpacing: 4, opacity: regla, whiteSpace: "nowrap" }}>2,43 m</div>
+      </div>
+      {/* polvo de mármol del cincel */}
+      {Array.from({ length: 26 }).map((_, i) => {
+        const t = ((frame + i * 17) % 90) / 90;
+        return <div key={i} style={{ position: "absolute", left: 820 + random(`pt${i}`) * 300 + t * 60 * (random(`pd${i}`) - 0.5) * 4, top: 260 + random(`py${i}`) * 300 + t * t * 220, width: 5, height: 5, borderRadius: 3, background: "#F4EEE2", opacity: (1 - t) * 0.6 * (1 - placa) * ip(frame, [met, met + 20], [0, 1]) }} />;
+      })}
+      {/* 23 años */}
+      <div style={{ position: "absolute", left: 170, top: 300, textAlign: "center", opacity: ip(frame, [v23 - 8, v23 + 16], [0, 1]) * ip(frame, [bar - 30, bar - 10], [1, 0]), scale: String(ip(frame, [v23 - 8, v23 + 30], [0.85, 1], salida)) }}>
+        <div style={{ fontFamily: CINZEL, fontWeight: 700, fontSize: 260, lineHeight: 1, color: ORO_CLARO, textShadow: `0 0 40px rgba(217,180,90,0.45)` }}>23</div>
+        <div style={{ fontFamily: CINZEL, fontSize: 40, letterSpacing: 18, color: ORO, marginTop: 10 }}>AÑOS</div>
+      </div>
+      {/* la cartela de Barberini, en primer plano */}
+      <div style={{ position: "absolute", left: 360, right: 360, top: 330, height: 360, opacity: placa, translate: `0 ${(1 - placa) * 60}px` }}>
+        <div style={{ position: "absolute", inset: 0, borderRadius: 30, background: "linear-gradient(160deg, #F3EEE4, #CFC6B6 60%, #B5AB99)", boxShadow: "0 40px 80px rgba(0,0,0,0.6), inset 0 0 40px rgba(90,70,40,0.35)" }} />
+        <div style={{ position: "absolute", inset: 22, borderRadius: 20, border: "3px solid rgba(110,90,60,0.5)" }} />
+        <div style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 18 }}>
+          {LATIN.map((l, i) => (
+            <div key={i} style={{ fontFamily: CINZEL, fontWeight: 700, fontSize: 58, letterSpacing: 10, color: "#5A4A33", textShadow: "1px 1px 0 rgba(255,255,255,0.7), -1px -1px 0 rgba(60,40,20,0.35)", clipPath: `inset(0 ${100 - 100 * ip(frame, [bar + i * 25, bar + 45 + i * 25], [0, 1], (t) => t)}% 0 0)` }}>{l}</div>
+          ))}
+          <div style={{ fontFamily: CINZEL, fontSize: 24, letterSpacing: 6, color: "rgba(90,74,51,0.7)", marginTop: 6 }}>MAFFEO BARBERINI</div>
+        </div>
+      </div>
+      {/* hojas y bayas amargas */}
+      <svg width={1920} height={1080} style={{ position: "absolute", inset: 0, overflow: "visible", opacity: ip(frame, [amar - 30, amar], [0, 1]) }}>
+        <Rama x={560} y={760} ang={-6} largo={800} p={ip(frame, [amar - 40, amar + 30], [0, 1], (t) => t)} semilla="b" curva={0.06} escala={1} />
+        {Array.from({ length: 7 }).map((_, i) => {
+          const ap = ip(frame, [amar - 5 + i * 4, amar + 15 + i * 4], [0, 1], Easing.out(Easing.back(2)));
+          return <circle key={i} cx={640 + i * 105} cy={775 + (i % 2) * 18} r={14 * ap} fill="#2B1A3A" stroke="#5C3B70" strokeWidth={3} />;
+        })}
+      </svg>
+      <Etiqueta texto="GALLERIA BORGHESE" en={14} hasta={bar - 20} />
+      <Vineta f={0.85} />
+      <AbsoluteFill style={{ background: "#000", opacity: ip(frame, [d - 10, d], [0, 0.2]) }} />
+    </AbsoluteFill>
+  );
+};
+
 const EApolo: React.FC = () => {
   const frame = useCurrentFrame();
   const alcanza = ev("alcanza", "apolo");
@@ -528,6 +590,57 @@ const ECorona: React.FC = () => {
   );
 };
 
+const SONETO = ["A Dafne ya los brazos le crecían", "y en luengos ramos vueltos se mostraban;", "en verdes hojas vi que se tornaban", "los cabellos qu'el oro escurecían…"];
+const EGarcilaso: React.FC = () => {
+  const frame = useCurrentFrame();
+  const esp = ev("espana", "garcilaso");
+  const gar = ev("garcilaso", "garcilaso");
+  const verso = ev("verso", "garcilaso");
+  const llorar = ev("llorar", "garcilaso");
+  const d = durL("garcilaso");
+  const libro = ip(frame, [gar - 20, gar + 20], [0, 1]);
+  const crece = ip(frame, [llorar - 30, d - 10], [0, 1], (t) => t);
+  return (
+    <AbsoluteFill style={{ background: "#000" }}>
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 40% 45%, #3A0D12, #120305 75%)" }} />
+      {/* el laurel viaja: una rama dorada cruza la pantalla de Italia a España */}
+      <svg width={1920} height={1080} style={{ position: "absolute", inset: 0, overflow: "visible", opacity: ip(frame, [gar, gar + 30], [1, 0.25]) }}>
+        <Rama x={1820} y={240} ang={176} largo={1500} p={ip(frame, [0, esp + 10], [0, 1], (t) => t)} semilla="viaje" curva={0.12} escala={0.9} color={ORO} />
+      </svg>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 380, textAlign: "center", fontFamily: CINZEL, fontWeight: 700, fontSize: 150, letterSpacing: 30, color: ORO_CLARO, opacity: ip(frame, [esp - 10, esp + 15], [0, 1]) * ip(frame, [gar - 20, gar], [1, 0]), textShadow: "0 0 40px rgba(217,180,90,0.4)" }}>ESPAÑA</div>
+      {/* página impresa del soneto XIII */}
+      <div style={{ position: "absolute", left: 220, top: 110, width: 820, height: 860, opacity: libro, translate: `0 ${(1 - libro) * 50}px`, rotate: "-1.5deg", background: "linear-gradient(#F4E8CC, #E2CDA0)", boxShadow: "0 40px 80px rgba(0,0,0,0.6)", padding: "80px 80px" }}>
+        <div style={{ position: "absolute", inset: 24, border: "2px solid rgba(60,30,20,0.4)" }} />
+        <div style={{ textAlign: "center", fontFamily: CINZEL, fontWeight: 700, fontSize: 40, letterSpacing: 8, color: "#7A1E1E" }}>SONETO XIII</div>
+        <div style={{ textAlign: "center", fontFamily: CINZEL, fontSize: 24, letterSpacing: 5, color: "#4A3215", marginTop: 8 }}>GARCILASO DE LA VEGA · SIGLO XVI</div>
+        <div style={{ width: 160, height: 2, background: "#7A1E1E", margin: "40px auto 60px" }} />
+        <div style={{ fontFamily: CORM, fontWeight: 500, fontSize: 47, lineHeight: 1.7, color: "#2E1D0E", whiteSpace: "nowrap" }}>
+          {SONETO.map((v, i) => (
+            <div key={i} style={{ opacity: ip(frame, [verso - 6 + i * 14, verso + 14 + i * 14], [0, 1]), translate: `${ip(frame, [verso - 6 + i * 14, verso + 24 + i * 14], [-20, 0], salida)}px 0` }}>
+              {i === 0 ? <span style={{ fontFamily: CINZEL, fontWeight: 700, fontSize: 84, color: "#7A1E1E", marginRight: 4 }}>A</span> : null}
+              {i === 0 ? v.slice(1) : v}
+            </div>
+          ))}
+        </div>
+      </div>
+      {/* Apolo llora y riega el laurel */}
+      <svg width={1920} height={1080} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+        <ellipse cx={1450} cy={930} rx={220} ry={26} fill="rgba(60,30,15,0.8)" opacity={ip(frame, [llorar - 40, llorar - 10], [0, 1])} />
+        <Rama x={1450} y={925} ang={-90} largo={560} p={crece} semilla="g1" curva={0.12} escala={1.1} />
+        <Rama x={1450} y={780} ang={-135} largo={240} p={ip(crece, [0.3, 1], [0, 1])} semilla="g2" curva={0.2} />
+        <Rama x={1450} y={700} ang={-45} largo={240} p={ip(crece, [0.4, 1], [0, 1])} semilla="g3" curva={-0.2} />
+      </svg>
+      {frame > llorar - 40
+        ? Array.from({ length: 12 }).map((_, i) => {
+            const t = ((frame - llorar + 40 + i * 11) % 60) / 60;
+            return <div key={i} style={{ position: "absolute", left: 1380 + random(`lg${i}`) * 140, top: 90 + t * 780, width: 10, height: 18, borderRadius: "50% 50% 50% 50% / 65% 65% 35% 35%", background: "linear-gradient(#E6F2FF, #8FB6D9)", opacity: 0.75 * (1 - t * 0.5) * ip(frame, [llorar - 40, llorar - 20], [0, 1]) }} />;
+          })
+        : null}
+      <Vineta f={0.75} />
+    </AbsoluteFill>
+  );
+};
+
 const ECierre: React.FC = () => {
   const frame = useCurrentFrame();
   const sim = ev("simbolo", "cierre");
@@ -553,20 +666,20 @@ const ECierre: React.FC = () => {
           </svg>
         );
       })}
-      <div style={{ position: "absolute", left: 120, width: 520, top: 430, textAlign: "left", lineHeight: 1.25, fontFamily: CORM, fontStyle: "italic", fontSize: 58, color: ORO_CLARO, opacity: ip(frame, [eterno - 40, eterno], [0, 1]) * ip(frame, [d - 40, d - 10], [1, 0]), letterSpacing: 1 }}>
+      <div style={{ position: "absolute", left: 120, width: 520, top: 430, textAlign: "left", lineHeight: 1.25, fontFamily: CORM, fontStyle: "italic", fontSize: 58, color: ORO_CLARO, opacity: ip(frame, [eterno - 40, eterno], [0, 1]) * ip(frame, [d - 52, d - 34], [1, 0]), letterSpacing: 1 }}>
         Lo que no se puede alcanzar… se vuelve eterno.
       </div>
       {/* cartela final */}
-      <div style={{ position: "absolute", left: 0, right: 0, top: 500, textAlign: "center", opacity: ip(frame, [d - 30, d - 15], [0, 1]) }}>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 500, textAlign: "center", opacity: ip(frame, [d - 30, d - 16], [0, 1]) }}>
         <div style={{ fontFamily: CINZEL, fontSize: 30, letterSpacing: 8, color: ORO }}>APOLO Y DAFNE · G. L. BERNINI · 1622–1625</div>
-        <div style={{ fontFamily: CORM, fontStyle: "italic", fontSize: 32, color: "rgba(243,223,162,0.75)", marginTop: 14 }}>Francesco Petrarca, Cancionero</div>
+        <div style={{ fontFamily: CORM, fontStyle: "italic", fontSize: 32, color: "rgba(243,223,162,0.75)", marginTop: 14 }}>Francesco Petrarca, Cancionero · Garcilaso de la Vega, Soneto XIII</div>
       </div>
       <Vineta f={0.85} />
     </AbsoluteFill>
   );
 };
 
-const ESCENAS: Record<string, React.FC> = { roma: ERoma, apolo: EApolo, avinon: EAvinon, clave: EClave, metamorfosis: EMetamorfosis, corona: ECorona, cierre: ECierre };
+const ESCENAS: Record<string, React.FC> = { roma: ERoma, taller: ETaller, apolo: EApolo, avinon: EAvinon, clave: EClave, metamorfosis: EMetamorfosis, corona: ECorona, garcilaso: EGarcilaso, cierre: ECierre };
 
 /** Fundido encadenado: cada escena entra y sale en 2·CRUCE fotogramas solapados. */
 const Fundido: React.FC<{ dur: number; primera: boolean; ultima: boolean; children: React.ReactNode }> = ({ dur, primera, ultima, children }) => {

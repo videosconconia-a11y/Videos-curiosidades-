@@ -438,9 +438,13 @@ El mes de la «última reseña», el gráfico y las estrellas son ilustrativos.
 
 # Extra · APOLO Y DAFNE: DEL LAUREL AL MÁRMOL (proyecto de clase, 16:9)
 
-`npx remotion render ApoloYDafne apolo_y_dafne_16x9.mp4` · 1:29 · 1920×1080 · 30 fps · subtítulos aparte en `subtitulos_dafne.srt` (no van incrustados, para dejar la imagen limpia).
+`npx remotion render ApoloYDafne apolo_y_dafne_16x9.mp4` · 1:59 · 1920×1080 · 30 fps · subtítulos aparte en `subtitulos_dafne.srt` (no van incrustados, para dejar la imagen limpia).
 
-Es un recurso audiovisual para una exposición oral de Literatura Universal, proyectado en la pizarra digital. Relaciona *Apolo y Dafne* de Bernini con el *Cancionero* de Petrarca.
+Es un recurso audiovisual para una exposición oral de Literatura Universal, proyectado en la pizarra digital. Relaciona *Apolo y Dafne* de Bernini con el *Cancionero* de Petrarca y con el soneto XIII de Garcilaso de la Vega.
+
+**Ampliación a 1:59:** se añaden dos escenas.
+- **«El taller»:** Bernini tenía 23 años; la escultura mide 2,43 m; y en la base está la cartela latina de Barberini («Quisquis amans sequitur fugitivae gaudia formae…»): quien persigue la belleza que huye se queda con hojas o bayas amargas.
+- **«España»:** el laurel de Petrarca llega a Garcilaso, que en su soneto XIII («A Dafne ya los brazos le crecían») hace que Apolo, a fuerza de llorar, riegue el árbol que le hace llorar.
 
 - **Hilo conductor:** el amor imposible que se convierte en laurel, y el laurel convertido en símbolo de la gloria poética.
 - **Estructura encuadrada:** empieza y termina en la escultura.
@@ -466,6 +470,15 @@ Es un recurso audiovisual para una exposición oral de Literatura Universal, pro
 - **Canción 23, la «canción de las metamorfosis»:**
   - El poeta se transforma en laurel: «facendomi d'uom vivo un lauro verde».
   - [ICI Berlin, «Shape of desire»](https://press.ici-berlin.org/doi/10.37050/ci-18/shape-of-desire.html) (cita el verso) · [Manifold, *The Complete Canzoniere*](https://cuny.manifoldapp.org/read/the-complete-canzoniere/section/19896f8f-7f69-433a-88cf-2b09be0db631) · [Wikisource, traducción española](https://es.wikisource.org/wiki/Cancionero_(Petrarca)/Al_dulce_tiempo_de_la_edad_primera)
+- **Bernini (ampliación):**
+  - Empezó la obra hacia los 23 años (nació en 1598). Es de mármol de Carrara y mide 243 cm.
+  - La cartela de la base lleva el dístico de Maffeo Barberini, el futuro Urbano VIII. Solo se muestra el primer verso, porque la grafía del segundo varía entre fuentes.
+  - [Galleria Borghese](https://www.collezionegalleriaborghese.it/en/opere/apollo-and-daphne) · [Wikipedia](https://en.wikipedia.org/wiki/Apollo_and_Daphne_(Bernini)) · [Finestre sull'Arte](https://www.finestresullarte.info/en/works-and-artists/gian-lorenzo-bernini-s-apollo-and-daphne-the-most-spectacular-of-the-bourgeois-groups)
+- **Garcilaso de la Vega, soneto XIII:**
+  - Es uno de sus sonetos más petrarquistas y recrea la metamorfosis de Ovidio.
+  - En los tercetos, Apolo hace crecer con sus lágrimas el árbol por el que llora.
+  - Texto en dominio público. La grafía «qu'el oro» varía según la edición.
+  - [UCM, Didáctica (Lengua y Literatura)](https://revistas.ucm.es/index.php/DIDA/article/download/DIDA9292110267A/20272/21215) · [Cultura Genial](https://www.culturagenial.com/es/garcilaso-de-la-vega/) · [Tesis, Università di Padova](https://thesis.unipd.it/retrieve/132dc262-8963-409e-87d6-32e6e77e93d6/TESI%20BERALDO%201222940.pdf)
 - **El manuscrito de la escena 3** muestra los primeros versos reales de la canción 23 (dominio público).
 
 **Tipografías:** Cinzel y Cormorant Garamond (Google Fonts, licencia SIL OFL).

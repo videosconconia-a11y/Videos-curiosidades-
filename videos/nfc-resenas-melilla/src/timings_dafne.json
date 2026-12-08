@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "total": 2665,
+ "total": 3559,
  "escenas": [
   {
    "id": "roma",
@@ -8,33 +8,43 @@
    "dur": 338
   },
   {
-   "id": "apolo",
+   "id": "taller",
    "from": 338,
+   "dur": 487
+  },
+  {
+   "id": "apolo",
+   "from": 825,
    "dur": 326
   },
   {
    "id": "avinon",
-   "from": 664,
+   "from": 1151,
    "dur": 465
   },
   {
    "id": "clave",
-   "from": 1129,
+   "from": 1616,
    "dur": 477
   },
   {
    "id": "metamorfosis",
-   "from": 1606,
+   "from": 2093,
    "dur": 374
   },
   {
    "id": "corona",
-   "from": 1980,
-   "dur": 337
+   "from": 2467,
+   "dur": 334
+  },
+  {
+   "id": "garcilaso",
+   "from": 2801,
+   "dur": 410
   },
   {
    "id": "cierre",
-   "from": 2317,
+   "from": 3211,
    "dur": 348
   }
  ],
@@ -43,7 +53,7 @@
    "escena": "roma",
    "linea": "d1",
    "tipo": "dedos",
-   "t": 6.259637188208617,
+   "t": 6.262857142857144,
    "k": 0,
    "valor": "",
    "f": 188
@@ -52,172 +62,244 @@
    "escena": "roma",
    "linea": "d1",
    "tipo": "corteza",
-   "t": 9.67408163265306,
+   "t": 9.660521541950114,
    "k": 0,
    "valor": "",
    "f": 290
   },
   {
+   "escena": "taller",
+   "linea": "d1b",
+   "tipo": "veintitres",
+   "t": 12.47874886621315,
+   "k": 0,
+   "valor": "",
+   "f": 374
+  },
+  {
+   "escena": "taller",
+   "linea": "d1b",
+   "tipo": "metros",
+   "t": 14.518884920634918,
+   "k": 0,
+   "valor": "",
+   "f": 436
+  },
+  {
+   "escena": "taller",
+   "linea": "d1b",
+   "tipo": "barberini",
+   "t": 20.00353344671202,
+   "k": 0,
+   "valor": "",
+   "f": 600
+  },
+  {
+   "escena": "taller",
+   "linea": "d1b",
+   "tipo": "amargas",
+   "t": 26.441583333333334,
+   "k": 0,
+   "valor": "",
+   "f": 793
+  },
+  {
    "escena": "apolo",
    "linea": "d2",
    "tipo": "alcanza",
-   "t": 12.777547052154194,
+   "t": 29.071496031746026,
    "k": 0,
    "valor": "",
-   "f": 383
+   "f": 872
   },
   {
    "escena": "apolo",
    "linea": "d2",
    "tipo": "siglos",
-   "t": 19.498975623582766,
+   "t": 35.73936451247165,
    "k": 0,
    "valor": "",
-   "f": 585
+   "f": 1072
   },
   {
    "escena": "avinon",
    "linea": "d3",
    "tipo": "laura",
-   "t": 27.789995181405892,
+   "t": 44.008025793650795,
    "k": 0,
    "valor": "",
-   "f": 834
+   "f": 1320
   },
   {
    "escena": "avinon",
    "linea": "d3",
    "tipo": "cancionero",
-   "t": 32.32212670068027,
+   "t": 48.5533772675737,
    "k": 0,
    "valor": "",
-   "f": 970
+   "f": 1457
   },
   {
    "escena": "avinon",
    "linea": "d3",
    "tipo": "poemas",
-   "t": 34.71471173469388,
+   "t": 50.94791241496599,
    "k": 0,
    "valor": "",
-   "f": 1041
+   "f": 1528
   },
   {
    "escena": "clave",
    "linea": "d4",
    "tipo": "laura",
-   "t": 39.07577097505669,
+   "t": 55.31869954648527,
    "k": 0,
    "valor": "",
-   "f": 1172
+   "f": 1660
   },
   {
    "escena": "clave",
    "linea": "d4",
    "tipo": "lauro",
-   "t": 40.07168934240363,
+   "t": 56.319447845805,
    "k": 0,
    "valor": "",
-   "f": 1202
+   "f": 1690
   },
   {
    "escena": "clave",
    "linea": "d4",
    "tipo": "brisa",
-   "t": 45.76497732426304,
+   "t": 61.99307596371883,
    "k": 0,
    "valor": "",
-   "f": 1373
+   "f": 1860
   },
   {
    "escena": "clave",
    "linea": "d4",
    "tipo": "oro",
-   "t": 47.00207482993197,
+   "t": 63.233393424036294,
    "k": 0,
    "valor": "",
-   "f": 1410
+   "f": 1897
   },
   {
    "escena": "clave",
    "linea": "d4",
    "tipo": "simbolo",
-   "t": 52.47166666666667,
+   "t": 68.7065,
    "k": 0,
    "valor": "",
-   "f": 1574
+   "f": 2061
   },
   {
    "escena": "metamorfosis",
    "linea": "d5",
    "tipo": "transforma",
-   "t": 56.91488577097506,
+   "t": 73.16230413832201,
    "k": 0,
    "valor": "",
-   "f": 1707
+   "f": 2195
   },
   {
    "escena": "metamorfosis",
    "linea": "d5",
    "tipo": "dafne",
-   "t": 60.94778826530613,
+   "t": 77.19808645124718,
    "k": 0,
    "valor": "",
-   "f": 1828
+   "f": 2316
   },
   {
    "escena": "metamorfosis",
    "linea": "d5",
    "tipo": "poesia",
-   "t": 64.42595153061225,
+   "t": 80.65853996598642,
    "k": 0,
    "valor": "",
-   "f": 1933
+   "f": 2420
   },
   {
    "escena": "corona",
    "linea": "d6",
    "tipo": "capitolio",
-   "t": 69.21131575963719,
+   "t": 85.42281575963722,
    "k": 0,
    "valor": "",
-   "f": 2076
+   "f": 2563
   },
   {
    "escena": "corona",
    "linea": "d6",
    "tipo": "corona",
-   "t": 71.16052210884354,
+   "t": 87.40168197278913,
    "k": 0,
    "valor": "",
-   "f": 2135
+   "f": 2622
   },
   {
    "escena": "corona",
    "linea": "d6",
    "tipo": "gloria",
-   "t": 75.51025,
+   "t": 91.74508333333335,
    "k": 0,
    "valor": "",
-   "f": 2265
+   "f": 2752
+  },
+  {
+   "escena": "garcilaso",
+   "linea": "d6b",
+   "tipo": "espana",
+   "t": 95.57580725623586,
+   "k": 0,
+   "valor": "",
+   "f": 2867
+  },
+  {
+   "escena": "garcilaso",
+   "linea": "d6b",
+   "tipo": "garcilaso",
+   "t": 96.50433333333336,
+   "k": 0,
+   "valor": "",
+   "f": 2895
+  },
+  {
+   "escena": "garcilaso",
+   "linea": "d6b",
+   "tipo": "verso",
+   "t": 100.13428798185944,
+   "k": 0,
+   "valor": "",
+   "f": 3004
+  },
+  {
+   "escena": "garcilaso",
+   "linea": "d6b",
+   "tipo": "llorar",
+   "t": 104.21753061224493,
+   "k": 0,
+   "valor": "",
+   "f": 3127
   },
   {
    "escena": "cierre",
    "linea": "d7",
    "tipo": "simbolo",
-   "t": 82.7199081632653,
+   "t": 112.52477154195014,
    "k": 0,
    "valor": "",
-   "f": 2482
+   "f": 3376
   },
   {
    "escena": "cierre",
    "linea": "d7",
    "tipo": "eterno",
-   "t": 86.1613820861678,
+   "t": 115.99107539682542,
    "k": 0,
    "valor": "",
-   "f": 2585
+   "f": 3480
   }
  ],
  "lineas": [
@@ -228,82 +310,94 @@
    "to": 308
   },
   {
+   "id": "d1b",
+   "escena": "taller",
+   "from": 341,
+   "to": 795
+  },
+  {
    "id": "d2",
    "escena": "apolo",
-   "from": 341,
-   "to": 634
+   "from": 828,
+   "to": 1121
   },
   {
    "id": "d3",
    "escena": "avinon",
-   "from": 667,
-   "to": 1099
+   "from": 1154,
+   "to": 1586
   },
   {
    "id": "d4",
    "escena": "clave",
-   "from": 1132,
-   "to": 1576
+   "from": 1619,
+   "to": 2063
   },
   {
    "id": "d5",
    "escena": "metamorfosis",
-   "from": 1609,
-   "to": 1950
+   "from": 2096,
+   "to": 2437
   },
   {
    "id": "d6",
    "escena": "corona",
-   "from": 1983,
-   "to": 2284
+   "from": 2470,
+   "to": 2771
+  },
+  {
+   "id": "d6b",
+   "escena": "garcilaso",
+   "from": 2804,
+   "to": 3178
   },
   {
    "id": "d7",
    "escena": "cierre",
-   "from": 2320,
-   "to": 2587
+   "from": 3214,
+   "to": 3481
   }
  ],
  "palabras": [
   {
    "w": "Roma,",
    "from": 36,
-   "to": 45,
+   "to": 44,
    "linea": "d1"
   },
   {
    "w": "mil",
    "from": 47,
-   "to": 54,
+   "to": 53,
    "linea": "d1"
   },
   {
    "w": "seiscientos",
-   "from": 55,
-   "to": 73,
+   "from": 54,
+   "to": 72,
    "linea": "d1"
   },
   {
    "w": "veinticinco.",
-   "from": 74,
+   "from": 73,
    "to": 97,
    "linea": "d1"
   },
   {
    "w": "Bernini",
    "from": 108,
-   "to": 121,
+   "to": 122,
    "linea": "d1"
   },
   {
    "w": "termina",
-   "from": 122,
+   "from": 123,
    "to": 136,
    "linea": "d1"
   },
   {
    "w": "un",
-   "from": 138,
+   "from": 136,
    "to": 141,
    "linea": "d1"
   },
@@ -315,14 +409,14 @@
   },
   {
    "w": "de",
-   "from": 154,
+   "from": 153,
    "to": 156,
    "linea": "d1"
   },
   {
    "w": "mármol:",
    "from": 157,
-   "to": 171,
+   "to": 170,
    "linea": "d1"
   },
   {
@@ -339,20 +433,20 @@
   },
   {
    "w": "que",
-   "from": 200,
+   "from": 199,
    "to": 202,
    "linea": "d1"
   },
   {
    "w": "se",
    "from": 203,
-   "to": 205,
+   "to": 206,
    "linea": "d1"
   },
   {
    "w": "convierten",
-   "from": 207,
-   "to": 224,
+   "from": 208,
+   "to": 223,
    "linea": "d1"
   },
   {
@@ -369,1310 +463,1802 @@
   },
   {
    "w": "una",
-   "from": 246,
-   "to": 253,
+   "from": 247,
+   "to": 252,
    "linea": "d1"
   },
   {
    "w": "piel",
-   "from": 254,
+   "from": 253,
    "to": 261,
    "linea": "d1"
   },
   {
    "w": "que",
-   "from": 263,
+   "from": 262,
    "to": 265,
    "linea": "d1"
   },
   {
    "w": "empieza",
    "from": 266,
-   "to": 279,
+   "to": 278,
    "linea": "d1"
   },
   {
    "w": "a",
-   "from": 281,
-   "to": 283,
+   "from": 279,
+   "to": 282,
    "linea": "d1"
   },
   {
    "w": "ser",
-   "from": 283,
+   "from": 284,
    "to": 289,
    "linea": "d1"
   },
   {
    "w": "corteza.",
    "from": 290,
-   "to": 307,
+   "to": 308,
    "linea": "d1"
   },
   {
+   "w": "Bernini",
+   "from": 341,
+   "to": 354,
+   "linea": "d1b"
+  },
+  {
+   "w": "tenía",
+   "from": 355,
+   "to": 365,
+   "linea": "d1b"
+  },
+  {
+   "w": "solo",
+   "from": 367,
+   "to": 372,
+   "linea": "d1b"
+  },
+  {
+   "w": "veintitrés",
+   "from": 374,
+   "to": 391,
+   "linea": "d1b"
+  },
+  {
+   "w": "años.",
+   "from": 392,
+   "to": 403,
+   "linea": "d1b"
+  },
+  {
+   "w": "En",
+   "from": 416,
+   "to": 419,
+   "linea": "d1b"
+  },
+  {
+   "w": "casi",
+   "from": 420,
+   "to": 428,
+   "linea": "d1b"
+  },
+  {
+   "w": "dos",
+   "from": 430,
+   "to": 435,
+   "linea": "d1b"
+  },
+  {
+   "w": "metros",
+   "from": 436,
+   "to": 446,
+   "linea": "d1b"
+  },
+  {
+   "w": "y",
+   "from": 448,
+   "to": 450,
+   "linea": "d1b"
+  },
+  {
+   "w": "medio",
+   "from": 451,
+   "to": 458,
+   "linea": "d1b"
+  },
+  {
+   "w": "de",
+   "from": 459,
+   "to": 461,
+   "linea": "d1b"
+  },
+  {
+   "w": "mármol",
+   "from": 462,
+   "to": 472,
+   "linea": "d1b"
+  },
+  {
+   "w": "talló",
+   "from": 473,
+   "to": 480,
+   "linea": "d1b"
+  },
+  {
+   "w": "hojas,",
+   "from": 485,
+   "to": 494,
+   "linea": "d1b"
+  },
+  {
+   "w": "raíces",
+   "from": 499,
+   "to": 511,
+   "linea": "d1b"
+  },
+  {
+   "w": "y",
+   "from": 513,
+   "to": 514,
+   "linea": "d1b"
+  },
+  {
+   "w": "cabellos",
+   "from": 515,
+   "to": 529,
+   "linea": "d1b"
+  },
+  {
+   "w": "al",
+   "from": 530,
+   "to": 532,
+   "linea": "d1b"
+  },
+  {
+   "w": "viento.",
+   "from": 534,
+   "to": 547,
+   "linea": "d1b"
+  },
+  {
+   "w": "Y",
+   "from": 559,
+   "to": 564,
+   "linea": "d1b"
+  },
+  {
+   "w": "en",
+   "from": 565,
+   "to": 566,
+   "linea": "d1b"
+  },
+  {
+   "w": "la",
+   "from": 567,
+   "to": 569,
+   "linea": "d1b"
+  },
+  {
+   "w": "base,",
+   "from": 570,
+   "to": 578,
+   "linea": "d1b"
+  },
+  {
+   "w": "el",
+   "from": 581,
+   "to": 584,
+   "linea": "d1b"
+  },
+  {
+   "w": "cardenal",
+   "from": 586,
+   "to": 599,
+   "linea": "d1b"
+  },
+  {
+   "w": "Barberini",
+   "from": 600,
+   "to": 614,
+   "linea": "d1b"
+  },
+  {
+   "w": "grabó",
+   "from": 616,
+   "to": 624,
+   "linea": "d1b"
+  },
+  {
+   "w": "una",
+   "from": 624,
+   "to": 629,
+   "linea": "d1b"
+  },
+  {
+   "w": "advertencia:",
+   "from": 629,
+   "to": 652,
+   "linea": "d1b"
+  },
+  {
+   "w": "quien",
+   "from": 660,
+   "to": 666,
+   "linea": "d1b"
+  },
+  {
+   "w": "persigue",
+   "from": 667,
+   "to": 679,
+   "linea": "d1b"
+  },
+  {
+   "w": "una",
+   "from": 680,
+   "to": 684,
+   "linea": "d1b"
+  },
+  {
+   "w": "belleza",
+   "from": 685,
+   "to": 696,
+   "linea": "d1b"
+  },
+  {
+   "w": "que",
+   "from": 697,
+   "to": 700,
+   "linea": "d1b"
+  },
+  {
+   "w": "huye,",
+   "from": 703,
+   "to": 712,
+   "linea": "d1b"
+  },
+  {
+   "w": "solo",
+   "from": 719,
+   "to": 728,
+   "linea": "d1b"
+  },
+  {
+   "w": "se",
+   "from": 729,
+   "to": 732,
+   "linea": "d1b"
+  },
+  {
+   "w": "queda",
+   "from": 734,
+   "to": 740,
+   "linea": "d1b"
+  },
+  {
+   "w": "con",
+   "from": 741,
+   "to": 747,
+   "linea": "d1b"
+  },
+  {
+   "w": "hojas…",
+   "from": 748,
+   "to": 763,
+   "linea": "d1b"
+  },
+  {
+   "w": "o",
+   "from": 769,
+   "to": 778,
+   "linea": "d1b"
+  },
+  {
+   "w": "bayas",
+   "from": 780,
+   "to": 793,
+   "linea": "d1b"
+  },
+  {
+   "w": "amargas.",
+   "from": 793,
+   "to": 795,
+   "linea": "d1b"
+  },
+  {
    "w": "Apolo",
-   "from": 342,
-   "to": 352,
+   "from": 829,
+   "to": 838,
    "linea": "d2"
   },
   {
    "w": "llega",
-   "from": 352,
-   "to": 361,
+   "from": 839,
+   "to": 848,
    "linea": "d2"
   },
   {
    "w": "tarde.",
-   "from": 361,
-   "to": 375,
+   "from": 848,
+   "to": 862,
    "linea": "d2"
   },
   {
    "w": "La",
-   "from": 380,
-   "to": 383,
+   "from": 867,
+   "to": 870,
    "linea": "d2"
   },
   {
    "w": "alcanza",
-   "from": 383,
-   "to": 398,
+   "from": 872,
+   "to": 885,
    "linea": "d2"
   },
   {
    "w": "justo",
-   "from": 399,
-   "to": 408,
+   "from": 886,
+   "to": 895,
    "linea": "d2"
   },
   {
    "w": "cuando",
-   "from": 410,
-   "to": 417,
+   "from": 895,
+   "to": 904,
    "linea": "d2"
   },
   {
    "w": "ya",
-   "from": 418,
-   "to": 421,
+   "from": 904,
+   "to": 908,
    "linea": "d2"
   },
   {
    "w": "no",
-   "from": 423,
-   "to": 426,
+   "from": 910,
+   "to": 913,
    "linea": "d2"
   },
   {
    "w": "puede",
-   "from": 427,
-   "to": 435,
+   "from": 914,
+   "to": 922,
    "linea": "d2"
   },
   {
    "w": "ser",
-   "from": 437,
-   "to": 442,
+   "from": 925,
+   "to": 929,
    "linea": "d2"
   },
   {
    "w": "suya.",
-   "from": 446,
-   "to": 457,
+   "from": 930,
+   "to": 944,
    "linea": "d2"
   },
   {
    "w": "Y",
-   "from": 466,
-   "to": 473,
+   "from": 953,
+   "to": 960,
    "linea": "d2"
   },
   {
    "w": "esa",
-   "from": 474,
-   "to": 480,
+   "from": 962,
+   "to": 967,
    "linea": "d2"
   },
   {
    "w": "idea,",
-   "from": 481,
-   "to": 491,
+   "from": 968,
+   "to": 978,
    "linea": "d2"
   },
   {
    "w": "desear",
-   "from": 494,
-   "to": 506,
+   "from": 981,
+   "to": 993,
    "linea": "d2"
   },
   {
    "w": "lo",
-   "from": 507,
-   "to": 508,
+   "from": 994,
+   "to": 996,
    "linea": "d2"
   },
   {
    "w": "que",
-   "from": 509,
-   "to": 511,
+   "from": 996,
+   "to": 998,
    "linea": "d2"
   },
   {
    "w": "se",
-   "from": 512,
-   "to": 516,
+   "from": 999,
+   "to": 1001,
    "linea": "d2"
   },
   {
    "w": "escapa,",
-   "from": 516,
-   "to": 527,
+   "from": 1003,
+   "to": 1014,
    "linea": "d2"
   },
   {
    "w": "no",
-   "from": 529,
-   "to": 532,
+   "from": 1016,
+   "to": 1019,
    "linea": "d2"
   },
   {
    "w": "nace",
-   "from": 533,
-   "to": 541,
+   "from": 1019,
+   "to": 1027,
    "linea": "d2"
   },
   {
    "w": "aquí:",
-   "from": 542,
-   "to": 548,
+   "from": 1028,
+   "to": 1036,
    "linea": "d2"
   },
   {
    "w": "tiene",
-   "from": 554,
-   "to": 568,
+   "from": 1041,
+   "to": 1054,
    "linea": "d2"
   },
   {
    "w": "casi",
-   "from": 569,
-   "to": 577,
+   "from": 1056,
+   "to": 1064,
    "linea": "d2"
   },
   {
    "w": "tres",
-   "from": 579,
-   "to": 584,
+   "from": 1065,
+   "to": 1071,
    "linea": "d2"
   },
   {
    "w": "siglos",
-   "from": 585,
-   "to": 597,
+   "from": 1072,
+   "to": 1085,
    "linea": "d2"
   },
   {
    "w": "de",
-   "from": 598,
-   "to": 600,
+   "from": 1086,
+   "to": 1088,
    "linea": "d2"
   },
   {
    "w": "historia",
-   "from": 602,
-   "to": 613,
+   "from": 1089,
+   "to": 1100,
    "linea": "d2"
   },
   {
    "w": "literaria.",
-   "from": 614,
-   "to": 633,
+   "from": 1102,
+   "to": 1119,
    "linea": "d2"
   },
   {
    "w": "Aviñón,",
-   "from": 667,
-   "to": 678,
+   "from": 1154,
+   "to": 1165,
    "linea": "d3"
   },
   {
    "w": "mil",
-   "from": 681,
-   "to": 686,
+   "from": 1169,
+   "to": 1175,
    "linea": "d3"
   },
   {
    "w": "trescientos",
-   "from": 689,
-   "to": 706,
+   "from": 1177,
+   "to": 1193,
    "linea": "d3"
   },
   {
    "w": "veintisiete.",
-   "from": 707,
-   "to": 729,
+   "from": 1194,
+   "to": 1217,
    "linea": "d3"
   },
   {
    "w": "Francesco",
-   "from": 738,
-   "to": 753,
+   "from": 1225,
+   "to": 1241,
    "linea": "d3"
   },
   {
    "w": "Petrarca",
-   "from": 755,
-   "to": 769,
+   "from": 1242,
+   "to": 1257,
    "linea": "d3"
   },
   {
    "w": "ve",
-   "from": 771,
-   "to": 775,
+   "from": 1258,
+   "to": 1262,
    "linea": "d3"
   },
   {
    "w": "por",
-   "from": 776,
-   "to": 780,
+   "from": 1263,
+   "to": 1267,
    "linea": "d3"
   },
   {
    "w": "primera",
-   "from": 781,
-   "to": 793,
+   "from": 1268,
+   "to": 1280,
    "linea": "d3"
   },
   {
    "w": "vez",
-   "from": 795,
-   "to": 803,
+   "from": 1282,
+   "to": 1289,
    "linea": "d3"
   },
   {
    "w": "a",
-   "from": 803,
-   "to": 805,
+   "from": 1290,
+   "to": 1292,
    "linea": "d3"
   },
   {
    "w": "una",
-   "from": 806,
-   "to": 810,
+   "from": 1293,
+   "to": 1298,
    "linea": "d3"
   },
   {
    "w": "joven",
-   "from": 812,
-   "to": 819,
+   "from": 1298,
+   "to": 1306,
    "linea": "d3"
   },
   {
    "w": "llamada",
-   "from": 820,
-   "to": 831,
+   "from": 1307,
+   "to": 1318,
    "linea": "d3"
   },
   {
    "w": "Laura.",
-   "from": 834,
-   "to": 845,
+   "from": 1320,
+   "to": 1339,
    "linea": "d3"
   },
   {
    "w": "Nunca",
-   "from": 854,
-   "to": 867,
+   "from": 1343,
+   "to": 1354,
    "linea": "d3"
   },
   {
    "w": "será",
-   "from": 868,
-   "to": 875,
+   "from": 1355,
+   "to": 1363,
    "linea": "d3"
   },
   {
    "w": "correspondido.",
-   "from": 876,
-   "to": 902,
+   "from": 1364,
+   "to": 1388,
    "linea": "d3"
   },
   {
    "w": "Durante",
-   "from": 915,
-   "to": 927,
+   "from": 1402,
+   "to": 1414,
    "linea": "d3"
   },
   {
    "w": "el",
-   "from": 928,
-   "to": 930,
+   "from": 1415,
+   "to": 1418,
    "linea": "d3"
   },
   {
    "w": "resto",
-   "from": 931,
-   "to": 940,
+   "from": 1419,
+   "to": 1427,
    "linea": "d3"
   },
   {
    "w": "de",
-   "from": 941,
-   "to": 943,
+   "from": 1428,
+   "to": 1430,
    "linea": "d3"
   },
   {
    "w": "su",
-   "from": 945,
-   "to": 947,
+   "from": 1431,
+   "to": 1434,
    "linea": "d3"
   },
   {
    "w": "vida",
-   "from": 948,
-   "to": 954,
+   "from": 1435,
+   "to": 1440,
    "linea": "d3"
   },
   {
    "w": "escribe",
-   "from": 955,
-   "to": 966,
+   "from": 1442,
+   "to": 1453,
    "linea": "d3"
   },
   {
    "w": "el",
-   "from": 967,
-   "to": 969,
+   "from": 1454,
+   "to": 1456,
    "linea": "d3"
   },
   {
    "w": "Cancionero:",
-   "from": 970,
-   "to": 989,
+   "from": 1457,
+   "to": 1475,
    "linea": "d3"
   },
   {
    "w": "trescientos",
-   "from": 998,
-   "to": 1013,
+   "from": 1484,
+   "to": 1500,
    "linea": "d3"
   },
   {
    "w": "sesenta",
-   "from": 1014,
-   "to": 1028,
+   "from": 1502,
+   "to": 1515,
    "linea": "d3"
   },
   {
    "w": "y",
-   "from": 1031,
-   "to": 1033,
+   "from": 1518,
+   "to": 1520,
    "linea": "d3"
   },
   {
    "w": "seis",
-   "from": 1034,
-   "to": 1039,
+   "from": 1521,
+   "to": 1527,
    "linea": "d3"
   },
   {
    "w": "poemas",
-   "from": 1041,
-   "to": 1053,
+   "from": 1528,
+   "to": 1540,
    "linea": "d3"
   },
   {
    "w": "para",
-   "from": 1053,
-   "to": 1060,
+   "from": 1542,
+   "to": 1546,
    "linea": "d3"
   },
   {
    "w": "una",
-   "from": 1060,
-   "to": 1063,
+   "from": 1547,
+   "to": 1550,
    "linea": "d3"
   },
   {
    "w": "mujer",
-   "from": 1065,
-   "to": 1073,
+   "from": 1552,
+   "to": 1560,
    "linea": "d3"
   },
   {
    "w": "inalcanzable.",
-   "from": 1074,
-   "to": 1097,
+   "from": 1561,
+   "to": 1584,
    "linea": "d3"
   },
   {
    "w": "Y",
-   "from": 1132,
-   "to": 1134,
+   "from": 1619,
+   "to": 1621,
    "linea": "d4"
   },
   {
    "w": "aquí",
-   "from": 1136,
-   "to": 1141,
+   "from": 1622,
+   "to": 1628,
    "linea": "d4"
   },
   {
    "w": "está",
-   "from": 1142,
-   "to": 1148,
+   "from": 1629,
+   "to": 1635,
    "linea": "d4"
   },
   {
    "w": "la",
-   "from": 1149,
-   "to": 1151,
+   "from": 1636,
+   "to": 1638,
    "linea": "d4"
   },
   {
    "w": "clave.",
-   "from": 1152,
-   "to": 1162,
+   "from": 1638,
+   "to": 1649,
    "linea": "d4"
   },
   {
    "w": "Laura…",
-   "from": 1172,
-   "to": 1188,
+   "from": 1660,
+   "to": 1676,
    "linea": "d4"
   },
   {
    "w": "y",
-   "from": 1191,
-   "to": 1200,
+   "from": 1678,
+   "to": 1688,
    "linea": "d4"
   },
   {
    "w": "lauro,",
-   "from": 1202,
-   "to": 1205,
+   "from": 1690,
+   "to": 1692,
    "linea": "d4"
   },
   {
    "w": "que",
-   "from": 1206,
-   "to": 1208,
+   "from": 1693,
+   "to": 1695,
    "linea": "d4"
   },
   {
    "w": "en",
-   "from": 1208,
-   "to": 1223,
+   "from": 1695,
+   "to": 1709,
    "linea": "d4"
   },
   {
    "w": "italiano",
-   "from": 1224,
-   "to": 1240,
+   "from": 1711,
+   "to": 1727,
    "linea": "d4"
   },
   {
    "w": "significa",
-   "from": 1242,
-   "to": 1255,
+   "from": 1729,
+   "to": 1743,
    "linea": "d4"
   },
   {
    "w": "laurel.",
-   "from": 1267,
-   "to": 1280,
+   "from": 1755,
+   "to": 1767,
    "linea": "d4"
   },
   {
    "w": "Petrarca",
-   "from": 1282,
-   "to": 1289,
+   "from": 1768,
+   "to": 1776,
    "linea": "d4"
   },
   {
    "w": "juega",
-   "from": 1291,
-   "to": 1295,
+   "from": 1777,
+   "to": 1782,
    "linea": "d4"
   },
   {
    "w": "con",
-   "from": 1297,
-   "to": 1299,
+   "from": 1785,
+   "to": 1787,
    "linea": "d4"
   },
   {
    "w": "su",
-   "from": 1300,
-   "to": 1312,
+   "from": 1788,
+   "to": 1799,
    "linea": "d4"
   },
   {
    "w": "nombre:",
-   "from": 1319,
-   "to": 1327,
+   "from": 1806,
+   "to": 1814,
    "linea": "d4"
   },
   {
    "w": "Laura",
-   "from": 1328,
-   "to": 1332,
+   "from": 1815,
+   "to": 1819,
    "linea": "d4"
   },
   {
    "w": "es",
-   "from": 1333,
-   "to": 1337,
+   "from": 1820,
+   "to": 1824,
    "linea": "d4"
   },
   {
    "w": "el",
-   "from": 1338,
-   "to": 1349,
+   "from": 1825,
+   "to": 1835,
    "linea": "d4"
   },
   {
    "w": "laurel,",
-   "from": 1351,
-   "to": 1355,
+   "from": 1837,
+   "to": 1842,
    "linea": "d4"
   },
   {
    "w": "es",
-   "from": 1356,
-   "to": 1358,
+   "from": 1843,
+   "to": 1846,
    "linea": "d4"
   },
   {
    "w": "la",
-   "from": 1360,
-   "to": 1370,
+   "from": 1847,
+   "to": 1858,
    "linea": "d4"
   },
   {
    "w": "brisa,",
-   "from": 1373,
-   "to": 1389,
+   "from": 1860,
+   "to": 1876,
    "linea": "d4"
   },
   {
    "w": "l'aura,",
-   "from": 1394,
-   "to": 1396,
+   "from": 1881,
+   "to": 1884,
    "linea": "d4"
   },
   {
    "w": "y",
-   "from": 1397,
-   "to": 1401,
+   "from": 1885,
+   "to": 1888,
    "linea": "d4"
   },
   {
    "w": "es",
-   "from": 1402,
-   "to": 1404,
+   "from": 1889,
+   "to": 1891,
    "linea": "d4"
   },
   {
    "w": "el",
-   "from": 1405,
-   "to": 1409,
+   "from": 1892,
+   "to": 1896,
    "linea": "d4"
   },
   {
    "w": "oro",
-   "from": 1410,
-   "to": 1412,
+   "from": 1897,
+   "to": 1900,
    "linea": "d4"
   },
   {
    "w": "de",
-   "from": 1414,
-   "to": 1418,
+   "from": 1901,
+   "to": 1905,
    "linea": "d4"
   },
   {
    "w": "sus",
-   "from": 1419,
-   "to": 1433,
+   "from": 1906,
+   "to": 1919,
    "linea": "d4"
   },
   {
    "w": "cabellos,",
-   "from": 1436,
-   "to": 1453,
+   "from": 1923,
+   "to": 1940,
    "linea": "d4"
   },
   {
    "w": "l'auro.",
-   "from": 1463,
-   "to": 1472,
+   "from": 1950,
+   "to": 1959,
    "linea": "d4"
   },
   {
    "w": "Como",
-   "from": 1473,
-   "to": 1483,
+   "from": 1959,
+   "to": 1970,
    "linea": "d4"
   },
   {
    "w": "Apolo,",
-   "from": 1488,
-   "to": 1490,
+   "from": 1975,
+   "to": 1977,
    "linea": "d4"
   },
   {
    "w": "el",
-   "from": 1490,
-   "to": 1501,
+   "from": 1977,
+   "to": 1988,
    "linea": "d4"
   },
   {
    "w": "poeta",
-   "from": 1502,
-   "to": 1517,
+   "from": 1989,
+   "to": 2003,
    "linea": "d4"
   },
   {
    "w": "persigue",
-   "from": 1518,
-   "to": 1520,
+   "from": 2005,
+   "to": 2007,
    "linea": "d4"
   },
   {
    "w": "a",
-   "from": 1522,
-   "to": 1530,
+   "from": 2007,
+   "to": 2017,
    "linea": "d4"
   },
   {
    "w": "alguien",
-   "from": 1531,
-   "to": 1534,
+   "from": 2018,
+   "to": 2021,
    "linea": "d4"
   },
   {
    "w": "que",
-   "from": 1536,
-   "to": 1538,
+   "from": 2022,
+   "to": 2025,
    "linea": "d4"
   },
   {
    "w": "se",
-   "from": 1539,
-   "to": 1541,
+   "from": 2026,
+   "to": 2028,
    "linea": "d4"
   },
   {
    "w": "le",
-   "from": 1542,
-   "to": 1556,
+   "from": 2029,
+   "to": 2043,
    "linea": "d4"
   },
   {
    "w": "convierte",
-   "from": 1557,
-   "to": 1559,
+   "from": 2044,
+   "to": 2046,
    "linea": "d4"
   },
   {
    "w": "en",
-   "from": 1560,
-   "to": 1574,
+   "from": 2047,
+   "to": 2061,
    "linea": "d4"
   },
   {
    "w": "símbolo.",
-   "from": 1574,
-   "to": 1576,
+   "from": 2061,
+   "to": 2063,
    "linea": "d4"
   },
   {
    "w": "En",
-   "from": 1609,
-   "to": 1612,
+   "from": 2096,
+   "to": 2098,
    "linea": "d5"
   },
   {
    "w": "una",
-   "from": 1613,
-   "to": 1617,
+   "from": 2100,
+   "to": 2104,
    "linea": "d5"
   },
   {
    "w": "de",
-   "from": 1618,
-   "to": 1620,
+   "from": 2105,
+   "to": 2107,
    "linea": "d5"
   },
   {
    "w": "sus",
-   "from": 1622,
-   "to": 1625,
+   "from": 2108,
+   "to": 2112,
    "linea": "d5"
   },
   {
    "w": "canciones",
-   "from": 1626,
-   "to": 1643,
+   "from": 2112,
+   "to": 2130,
    "linea": "d5"
   },
   {
    "w": "va",
-   "from": 1645,
-   "to": 1649,
+   "from": 2132,
+   "to": 2135,
    "linea": "d5"
   },
   {
    "w": "todavía",
-   "from": 1650,
-   "to": 1663,
+   "from": 2136,
+   "to": 2150,
    "linea": "d5"
   },
   {
    "w": "más",
-   "from": 1664,
-   "to": 1669,
+   "from": 2151,
+   "to": 2156,
    "linea": "d5"
   },
   {
    "w": "lejos:",
-   "from": 1670,
-   "to": 1683,
+   "from": 2158,
+   "to": 2173,
    "linea": "d5"
   },
   {
    "w": "el",
-   "from": 1692,
-   "to": 1695,
+   "from": 2179,
+   "to": 2182,
    "linea": "d5"
   },
   {
    "w": "amor",
-   "from": 1697,
-   "to": 1704,
+   "from": 2183,
+   "to": 2191,
    "linea": "d5"
   },
   {
    "w": "lo",
-   "from": 1705,
-   "to": 1707,
+   "from": 2192,
+   "to": 2194,
    "linea": "d5"
   },
   {
    "w": "transforma",
-   "from": 1707,
-   "to": 1725,
+   "from": 2195,
+   "to": 2213,
    "linea": "d5"
   },
   {
    "w": "a",
-   "from": 1725,
-   "to": 1727,
+   "from": 2213,
+   "to": 2214,
    "linea": "d5"
   },
   {
    "w": "él",
-   "from": 1728,
-   "to": 1731,
+   "from": 2215,
+   "to": 2218,
    "linea": "d5"
   },
   {
    "w": "mismo,",
-   "from": 1732,
-   "to": 1743,
+   "from": 2219,
+   "to": 2231,
    "linea": "d5"
   },
   {
    "w": "de",
-   "from": 1747,
-   "to": 1750,
+   "from": 2234,
+   "to": 2236,
    "linea": "d5"
   },
   {
    "w": "hombre",
-   "from": 1751,
-   "to": 1760,
+   "from": 2238,
+   "to": 2247,
    "linea": "d5"
   },
   {
    "w": "vivo,",
-   "from": 1761,
-   "to": 1770,
+   "from": 2248,
+   "to": 2257,
    "linea": "d5"
   },
   {
    "w": "en",
-   "from": 1773,
-   "to": 1776,
+   "from": 2261,
+   "to": 2263,
    "linea": "d5"
   },
   {
    "w": "un",
-   "from": 1776,
-   "to": 1779,
+   "from": 2264,
+   "to": 2266,
    "linea": "d5"
   },
   {
    "w": "laurel",
-   "from": 1781,
-   "to": 1791,
+   "from": 2268,
+   "to": 2278,
    "linea": "d5"
   },
   {
    "w": "verde.",
-   "from": 1793,
-   "to": 1806,
+   "from": 2280,
+   "to": 2292,
    "linea": "d5"
   },
   {
    "w": "Igual",
-   "from": 1813,
-   "to": 1822,
+   "from": 2300,
+   "to": 2309,
    "linea": "d5"
   },
   {
    "w": "que",
-   "from": 1824,
-   "to": 1827,
+   "from": 2310,
+   "to": 2314,
    "linea": "d5"
   },
   {
    "w": "Dafne.",
-   "from": 1828,
-   "to": 1840,
+   "from": 2316,
+   "to": 2327,
    "linea": "d5"
   },
   {
    "w": "El",
-   "from": 1851,
-   "to": 1854,
+   "from": 2338,
+   "to": 2341,
    "linea": "d5"
   },
   {
    "w": "amor",
-   "from": 1855,
-   "to": 1862,
+   "from": 2342,
+   "to": 2349,
    "linea": "d5"
   },
   {
    "w": "imposible",
-   "from": 1863,
-   "to": 1882,
+   "from": 2350,
+   "to": 2369,
    "linea": "d5"
   },
   {
    "w": "no",
-   "from": 1883,
-   "to": 1886,
+   "from": 2370,
+   "to": 2373,
    "linea": "d5"
   },
   {
    "w": "se",
-   "from": 1888,
-   "to": 1890,
+   "from": 2375,
+   "to": 2377,
    "linea": "d5"
   },
   {
    "w": "pierde:",
-   "from": 1891,
-   "to": 1902,
+   "from": 2378,
+   "to": 2390,
    "linea": "d5"
   },
   {
    "w": "se",
-   "from": 1910,
-   "to": 1913,
+   "from": 2398,
+   "to": 2400,
    "linea": "d5"
   },
   {
    "w": "convierte",
-   "from": 1913,
-   "to": 1929,
+   "from": 2400,
+   "to": 2416,
    "linea": "d5"
   },
   {
    "w": "en",
-   "from": 1930,
-   "to": 1932,
+   "from": 2417,
+   "to": 2419,
    "linea": "d5"
   },
   {
    "w": "poesía.",
-   "from": 1933,
-   "to": 1949,
+   "from": 2420,
+   "to": 2435,
    "linea": "d5"
   },
   {
    "w": "En",
-   "from": 1983,
-   "to": 1985,
+   "from": 2470,
+   "to": 2472,
    "linea": "d6"
   },
   {
    "w": "mil",
-   "from": 1986,
-   "to": 1989,
+   "from": 2472,
+   "to": 2476,
    "linea": "d6"
   },
   {
    "w": "trescientos",
-   "from": 1990,
-   "to": 2008,
+   "from": 2477,
+   "to": 2495,
    "linea": "d6"
   },
   {
    "w": "cuarenta",
-   "from": 2009,
-   "to": 2026,
+   "from": 2496,
+   "to": 2512,
    "linea": "d6"
   },
   {
    "w": "y",
-   "from": 2029,
-   "to": 2032,
+   "from": 2516,
+   "to": 2519,
    "linea": "d6"
   },
   {
    "w": "uno",
-   "from": 2033,
-   "to": 2038,
+   "from": 2520,
+   "to": 2525,
    "linea": "d6"
   },
   {
    "w": "lo",
-   "from": 2040,
-   "to": 2042,
+   "from": 2526,
+   "to": 2528,
    "linea": "d6"
   },
   {
    "w": "coronan",
-   "from": 2043,
-   "to": 2056,
+   "from": 2529,
+   "to": 2543,
    "linea": "d6"
   },
   {
    "w": "poeta",
-   "from": 2057,
-   "to": 2068,
+   "from": 2545,
+   "to": 2557,
    "linea": "d6"
   },
   {
    "w": "en",
-   "from": 2069,
-   "to": 2072,
+   "from": 2557,
+   "to": 2559,
    "linea": "d6"
   },
   {
    "w": "el",
-   "from": 2073,
-   "to": 2075,
+   "from": 2560,
+   "to": 2562,
    "linea": "d6"
   },
   {
    "w": "Capitolio",
-   "from": 2076,
-   "to": 2092,
+   "from": 2563,
+   "to": 2578,
    "linea": "d6"
   },
   {
    "w": "de",
-   "from": 2092,
-   "to": 2095,
+   "from": 2578,
+   "to": 2582,
    "linea": "d6"
   },
   {
    "w": "Roma…",
-   "from": 2096,
-   "to": 2116,
+   "from": 2582,
+   "to": 2603,
    "linea": "d6"
   },
   {
    "w": "con",
-   "from": 2118,
-   "to": 2122,
+   "from": 2604,
+   "to": 2610,
    "linea": "d6"
   },
   {
    "w": "una",
-   "from": 2123,
-   "to": 2133,
+   "from": 2611,
+   "to": 2621,
    "linea": "d6"
   },
   {
    "w": "corona",
-   "from": 2135,
-   "to": 2138,
+   "from": 2622,
+   "to": 2625,
    "linea": "d6"
   },
   {
    "w": "de",
-   "from": 2139,
-   "to": 2152,
+   "from": 2626,
+   "to": 2638,
    "linea": "d6"
   },
   {
    "w": "laurel.",
-   "from": 2168,
-   "to": 2172,
+   "from": 2655,
+   "to": 2659,
    "linea": "d6"
   },
   {
    "w": "El",
-   "from": 2173,
-   "to": 2182,
+   "from": 2660,
+   "to": 2669,
    "linea": "d6"
   },
   {
    "w": "árbol",
-   "from": 2183,
-   "to": 2184,
+   "from": 2670,
+   "to": 2672,
    "linea": "d6"
   },
   {
    "w": "de",
-   "from": 2186,
-   "to": 2188,
+   "from": 2672,
+   "to": 2675,
    "linea": "d6"
   },
   {
    "w": "la",
-   "from": 2189,
-   "to": 2199,
+   "from": 2676,
+   "to": 2686,
    "linea": "d6"
   },
   {
    "w": "derrota",
-   "from": 2200,
-   "to": 2203,
+   "from": 2687,
+   "to": 2690,
    "linea": "d6"
   },
   {
    "w": "de",
-   "from": 2204,
-   "to": 2213,
+   "from": 2691,
+   "to": 2701,
    "linea": "d6"
   },
   {
    "w": "Apolo",
-   "from": 2217,
-   "to": 2220,
+   "from": 2703,
+   "to": 2707,
    "linea": "d6"
   },
   {
    "w": "es",
-   "from": 2221,
-   "to": 2231,
+   "from": 2709,
+   "to": 2718,
    "linea": "d6"
   },
   {
    "w": "ya",
-   "from": 2232,
-   "to": 2234,
+   "from": 2719,
+   "to": 2721,
    "linea": "d6"
   },
   {
    "w": "el",
-   "from": 2234,
-   "to": 2248,
+   "from": 2722,
+   "to": 2735,
    "linea": "d6"
   },
   {
    "w": "símbolo",
-   "from": 2249,
-   "to": 2251,
+   "from": 2736,
+   "to": 2738,
    "linea": "d6"
   },
   {
    "w": "de",
-   "from": 2252,
-   "to": 2254,
+   "from": 2739,
+   "to": 2741,
    "linea": "d6"
   },
   {
    "w": "la",
-   "from": 2255,
-   "to": 2264,
+   "from": 2742,
+   "to": 2752,
    "linea": "d6"
   },
   {
    "w": "gloria",
-   "from": 2265,
-   "to": 2269,
+   "from": 2752,
+   "to": 2755,
    "linea": "d6"
   },
   {
    "w": "del",
-   "from": 2270,
-   "to": 2283,
+   "from": 2756,
+   "to": 2769,
    "linea": "d6"
   },
   {
    "w": "poeta.",
-   "from": 2283,
-   "to": 2284,
+   "from": 2769,
+   "to": 2771,
    "linea": "d6"
   },
   {
+   "w": "Dos",
+   "from": 2804,
+   "to": 2809,
+   "linea": "d6b"
+  },
+  {
+   "w": "siglos",
+   "from": 2810,
+   "to": 2819,
+   "linea": "d6b"
+  },
+  {
+   "w": "después,",
+   "from": 2820,
+   "to": 2832,
+   "linea": "d6b"
+  },
+  {
+   "w": "ese",
+   "from": 2836,
+   "to": 2843,
+   "linea": "d6b"
+  },
+  {
+   "w": "laurel",
+   "from": 2845,
+   "to": 2854,
+   "linea": "d6b"
+  },
+  {
+   "w": "llega",
+   "from": 2855,
+   "to": 2864,
+   "linea": "d6b"
+  },
+  {
+   "w": "a",
+   "from": 2865,
+   "to": 2867,
+   "linea": "d6b"
+  },
+  {
+   "w": "España.",
+   "from": 2867,
+   "to": 2882,
+   "linea": "d6b"
+  },
+  {
+   "w": "Garcilaso",
+   "from": 2895,
+   "to": 2912,
+   "linea": "d6b"
+  },
+  {
+   "w": "de",
+   "from": 2913,
+   "to": 2916,
+   "linea": "d6b"
+  },
+  {
+   "w": "la",
+   "from": 2917,
+   "to": 2919,
+   "linea": "d6b"
+  },
+  {
+   "w": "Vega,",
+   "from": 2920,
+   "to": 2928,
+   "linea": "d6b"
+  },
+  {
+   "w": "el",
+   "from": 2931,
+   "to": 2934,
+   "linea": "d6b"
+  },
+  {
+   "w": "gran",
+   "from": 2935,
+   "to": 2941,
+   "linea": "d6b"
+  },
+  {
+   "w": "poeta",
+   "from": 2943,
+   "to": 2951,
+   "linea": "d6b"
+  },
+  {
+   "w": "petrarquista,",
+   "from": 2952,
+   "to": 2974,
+   "linea": "d6b"
+  },
+  {
+   "w": "escribe:",
+   "from": 2978,
+   "to": 2992,
+   "linea": "d6b"
+  },
+  {
+   "w": "«A",
+   "from": 3001,
+   "to": 3003,
+   "linea": "d6b"
+  },
+  {
+   "w": "Dafne",
+   "from": 3004,
+   "to": 3012,
+   "linea": "d6b"
+  },
+  {
+   "w": "ya",
+   "from": 3014,
+   "to": 3017,
+   "linea": "d6b"
+  },
+  {
+   "w": "los",
+   "from": 3019,
+   "to": 3022,
+   "linea": "d6b"
+  },
+  {
+   "w": "brazos",
+   "from": 3023,
+   "to": 3033,
+   "linea": "d6b"
+  },
+  {
+   "w": "le",
+   "from": 3035,
+   "to": 3037,
+   "linea": "d6b"
+  },
+  {
+   "w": "crecían».",
+   "from": 3038,
+   "to": 3057,
+   "linea": "d6b"
+  },
+  {
+   "w": "Y",
+   "from": 3069,
+   "to": 3071,
+   "linea": "d6b"
+  },
+  {
+   "w": "su",
+   "from": 3073,
+   "to": 3076,
+   "linea": "d6b"
+  },
+  {
+   "w": "Apolo,",
+   "from": 3077,
+   "to": 3089,
+   "linea": "d6b"
+  },
+  {
+   "w": "a",
+   "from": 3092,
+   "to": 3094,
+   "linea": "d6b"
+  },
+  {
+   "w": "fuerza",
+   "from": 3095,
+   "to": 3104,
+   "linea": "d6b"
+  },
+  {
+   "w": "de",
+   "from": 3106,
+   "to": 3108,
+   "linea": "d6b"
+  },
+  {
+   "w": "llorar,",
+   "from": 3109,
+   "to": 3121,
+   "linea": "d6b"
+  },
+  {
+   "w": "riega",
+   "from": 3127,
+   "to": 3136,
+   "linea": "d6b"
+  },
+  {
+   "w": "el",
+   "from": 3137,
+   "to": 3139,
+   "linea": "d6b"
+  },
+  {
+   "w": "árbol",
+   "from": 3140,
+   "to": 3150,
+   "linea": "d6b"
+  },
+  {
+   "w": "que",
+   "from": 3151,
+   "to": 3154,
+   "linea": "d6b"
+  },
+  {
+   "w": "le",
+   "from": 3155,
+   "to": 3157,
+   "linea": "d6b"
+  },
+  {
+   "w": "hace",
+   "from": 3158,
+   "to": 3163,
+   "linea": "d6b"
+  },
+  {
+   "w": "llorar.",
+   "from": 3164,
+   "to": 3178,
+   "linea": "d6b"
+  },
+  {
    "w": "Por",
-   "from": 2320,
-   "to": 2323,
+   "from": 3214,
+   "to": 3218,
    "linea": "d7"
   },
   {
    "w": "eso,",
-   "from": 2325,
-   "to": 2331,
+   "from": 3219,
+   "to": 3225,
    "linea": "d7"
   },
   {
    "w": "cuando",
-   "from": 2333,
-   "to": 2340,
+   "from": 3227,
+   "to": 3234,
    "linea": "d7"
   },
   {
    "w": "miramos",
-   "from": 2341,
-   "to": 2351,
+   "from": 3235,
+   "to": 3246,
    "linea": "d7"
   },
   {
    "w": "esta",
-   "from": 2352,
-   "to": 2359,
+   "from": 3247,
+   "to": 3253,
    "linea": "d7"
   },
   {
    "w": "escultura,",
-   "from": 2360,
-   "to": 2377,
+   "from": 3254,
+   "to": 3271,
    "linea": "d7"
   },
   {
    "w": "no",
-   "from": 2383,
-   "to": 2387,
+   "from": 3277,
+   "to": 3281,
    "linea": "d7"
   },
   {
    "w": "vemos",
-   "from": 2388,
-   "to": 2395,
+   "from": 3282,
+   "to": 3289,
    "linea": "d7"
   },
   {
    "w": "solo",
-   "from": 2396,
-   "to": 2403,
+   "from": 3290,
+   "to": 3297,
    "linea": "d7"
   },
   {
    "w": "un",
-   "from": 2404,
-   "to": 2407,
+   "from": 3298,
+   "to": 3301,
    "linea": "d7"
   },
   {
    "w": "final",
-   "from": 2409,
-   "to": 2415,
+   "from": 3303,
+   "to": 3310,
    "linea": "d7"
   },
   {
    "w": "trágico:",
-   "from": 2417,
-   "to": 2434,
+   "from": 3311,
+   "to": 3329,
    "linea": "d7"
   },
   {
    "w": "vemos",
-   "from": 2442,
-   "to": 2453,
+   "from": 3337,
+   "to": 3347,
    "linea": "d7"
   },
   {
    "w": "el",
-   "from": 2454,
-   "to": 2457,
+   "from": 3348,
+   "to": 3351,
    "linea": "d7"
   },
   {
    "w": "nacimiento",
-   "from": 2458,
-   "to": 2473,
+   "from": 3352,
+   "to": 3369,
    "linea": "d7"
   },
   {
    "w": "de",
-   "from": 2474,
-   "to": 2477,
+   "from": 3369,
+   "to": 3371,
    "linea": "d7"
   },
   {
    "w": "un",
-   "from": 2478,
-   "to": 2481,
+   "from": 3372,
+   "to": 3375,
    "linea": "d7"
   },
   {
    "w": "símbolo.",
-   "from": 2482,
-   "to": 2499,
+   "from": 3376,
+   "to": 3393,
    "linea": "d7"
   },
   {
    "w": "Lo",
-   "from": 2512,
-   "to": 2515,
+   "from": 3406,
+   "to": 3409,
    "linea": "d7"
   },
   {
    "w": "que",
-   "from": 2516,
-   "to": 2519,
+   "from": 3411,
+   "to": 3414,
    "linea": "d7"
   },
   {
    "w": "no",
-   "from": 2521,
-   "to": 2525,
+   "from": 3415,
+   "to": 3419,
    "linea": "d7"
   },
   {
    "w": "se",
-   "from": 2527,
-   "to": 2529,
+   "from": 3420,
+   "to": 3423,
    "linea": "d7"
   },
   {
    "w": "puede",
-   "from": 2530,
-   "to": 2537,
+   "from": 3425,
+   "to": 3431,
    "linea": "d7"
   },
   {
    "w": "alcanzar…",
-   "from": 2538,
-   "to": 2561,
+   "from": 3432,
+   "to": 3455,
    "linea": "d7"
   },
   {
    "w": "se",
-   "from": 2562,
-   "to": 2571,
+   "from": 3456,
+   "to": 3466,
    "linea": "d7"
   },
   {
    "w": "vuelve",
-   "from": 2572,
-   "to": 2585,
+   "from": 3467,
+   "to": 3480,
    "linea": "d7"
   },
   {
    "w": "eterno.",
-   "from": 2585,
-   "to": 2587,
+   "from": 3480,
+   "to": 3481,
    "linea": "d7"
   }
  ]
