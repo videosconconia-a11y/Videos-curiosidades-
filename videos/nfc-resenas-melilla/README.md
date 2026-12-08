@@ -346,3 +346,42 @@ No hay datos ni estadísticas: es una historia de ficción para enseñar cómo f
    - Ayuda de Google Business Profile, «Leer y responder a las reseñas» (support.google.com/business/answer/3474122).
 
 La reseña de la clienta que aparece en pantalla es ilustrativa.
+
+---
+
+# Vídeo 11 · 7 SEÑALES DE QUE TU NEGOCIO PIERDE RESEÑAS (ritmo rápido)
+
+`npx remotion render SieteSenales siete_senales_9x16.mp4` · 43 s · 60 fps · subtítulos en `subtitulos_rapido.srt`.
+
+**Idea:** una cuenta atrás rápida del 7 al 1 en la que cada señal dura unos 3 segundos. Tiene cortes secos al ritmo, la número 1 llega con redoble y caída de la música (*drop*) y luego viene la solución. Termina con la llamada a la acción y la escena de **like y síguenos**. Es más corto que los anteriores porque se pidió más velocidad.
+
+**Formato:**
+- **Estilo:** neo-brutalista, con colores planos que cambian en cada corte, bordes negros gruesos, sombras duras y una trama de puntos en movimiento.
+- **Texto:** los subtítulos son el elemento principal. Van en mayúsculas gigantes y cada palabra entra de golpe.
+
+**Voz y audio:**
+- **Voz:** Kokoro `em_alex` a velocidad 1,16, con energía.
+- **Música:** electrónica a 128 bpm con *sidechain* (el bajo «respira» con el bombo).
+- **Efectos:**
+  - Subidas e impactos en cada número.
+  - Zumbido de error en las malas noticias.
+  - Redoble que acelera antes de la número 1.
+  - Campanas en las estrellas.
+- **Ducking:** la música baja bajo la voz.
+- Script: `audio/make_audio_rapido.py`.
+
+**Skills nuevas (de `remotion-best-practices`):**
+- **`audio-visualization`:** `useWindowedAudioData` + `visualizeAudio` leen la propia mezcla. El bajo hace latir la imagen y la trama, y hay barras de espectro abajo.
+- **`motion-blur`:** `<CameraMotionBlur>` de `@remotion/motion-blur` da un desenfoque de movimiento real a los números que entran disparados.
+- **`text-highlights`:** `@remotion/rough-notation` dibuja a mano un resaltado en las palabras clave, un tachón en «¡Luego lo hago!» y un círculo en «Tú».
+- **`@remotion/paths`:** `evolvePath` dibuja la gráfica de reseñas que cae.
+- **Montaje:** cortes secos con zoom de entrada y un destello de 3 fotogramas, en lugar de transiciones suaves. Sacudida de cámara en cada impacto.
+
+## Datos
+Las señales son situaciones habituales y no se dan cifras.
+
+Los dos datos técnicos ya están verificados en el vídeo 10:
+- **La tarjeta no lleva pilas:** NXP, STMicroelectronics.
+- **Se lee sin aplicación en iPhone (desde 2018) y en la mayoría de Android con NFC:** Apple Developer, *Background Tag Reading*.
+
+El mes de la «última reseña», el gráfico y las estrellas son ilustrativos.

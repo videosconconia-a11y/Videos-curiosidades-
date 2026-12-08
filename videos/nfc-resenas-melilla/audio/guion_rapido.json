@@ -1,0 +1,250 @@
+{
+"lineas": [
+{
+"id": "intro",
+"escena": "intro",
+"pausa": 0.05,
+"extra": 0.15,
+"voz": "Siete señales de que tu negocio está perdiendo reseñas. ¡Y la número uno duele!",
+"eventos": [
+{
+"tipo": "golpe",
+"t": 0
+},
+{
+"tipo": "perdiendo",
+"palabra": 7
+},
+{
+"tipo": "duele",
+"palabra": 13
+}
+]
+},
+{
+"id": "s7",
+"escena": "s7",
+"pausa": 0.05,
+"extra": 0.12,
+"voz": "Siete: tienes clientes de toda la vida… y tu ficha parece vacía.",
+"eventos": [
+{
+"tipo": "numero",
+"t": 0
+},
+{
+"tipo": "clientes",
+"palabra": 2
+},
+{
+"tipo": "vacia",
+"palabra": 10
+}
+]
+},
+{
+"id": "s6",
+"escena": "s6",
+"pausa": 0.05,
+"extra": 0.12,
+"voz": "Seis: tu última reseña es de hace meses. Y eso, quien te busca, lo ve.",
+"eventos": [
+{
+"tipo": "numero",
+"t": 0
+},
+{
+"tipo": "meses",
+"palabra": 7
+},
+{
+"tipo": "ojo",
+"palabra": 13
+}
+]
+},
+{
+"id": "s5",
+"escena": "s5",
+"pausa": 0.05,
+"extra": 0.12,
+"voz": "Cinco: tus clientes salen encantados… y nadie escribe nada.",
+"eventos": [
+{
+"tipo": "numero",
+"t": 0
+},
+{
+"tipo": "encantados",
+"palabra": 4
+},
+{
+"tipo": "nadie",
+"palabra": 6
+}
+]
+},
+{
+"id": "s4",
+"escena": "s4",
+"pausa": 0.05,
+"extra": 0.12,
+"voz": "Cuatro: pides una reseña y te dicen: luego lo hago. Espóiler: no lo hacen.",
+"eventos": [
+{
+"tipo": "numero",
+"t": 0
+},
+{
+"tipo": "luego",
+"palabra": 7
+},
+{
+"tipo": "espoiler",
+"palabra": 10
+}
+]
+},
+{
+"id": "s3",
+"escena": "s3",
+"pausa": 0.05,
+"extra": 0.12,
+"voz": "Tres: tu competencia tiene más estrellas… aunque tú lo hagas mejor.",
+"eventos": [
+{
+"tipo": "numero",
+"t": 0
+},
+{
+"tipo": "estrellas",
+"palabra": 5
+},
+{
+"tipo": "mejor",
+"palabra": 10
+}
+]
+},
+{
+"id": "s2",
+"escena": "s2",
+"pausa": 0.05,
+"extra": 0.12,
+"voz": "Dos: explicar cómo encontrar tu ficha en Google tarda más que hacer un café.",
+"eventos": [
+{
+"tipo": "numero",
+"t": 0
+},
+{
+"tipo": "buscar",
+"palabra": 3
+},
+{
+"tipo": "cafe",
+"palabra": 13
+}
+]
+},
+{
+"id": "s1a",
+"escena": "s1",
+"pausa": 0.1,
+"extra": 0.1,
+"voz": "Y la número uno: todavía no tienes tarjeta NFC.",
+"eventos": [
+{
+"tipo": "redoble",
+"t": -0.5
+},
+{
+"tipo": "numero",
+"palabra": 3
+},
+{
+"tipo": "tarjeta",
+"palabra": 7
+}
+]
+},
+{
+"id": "s1b",
+"escena": "toque",
+"pausa": 0.05,
+"extra": 0.1,
+"voz": "Un toque con el móvil… y tu cliente ya está escribiendo la reseña.",
+"eventos": [
+{
+"tipo": "toque",
+"palabra": 1
+},
+{
+"tipo": "estrella",
+"palabra": 10,
+"n": 5,
+"paso": 0.09
+}
+]
+},
+{
+"id": "s1c",
+"escena": "toque",
+"pausa": 0.05,
+"extra": 0.15,
+"voz": "Sin pilas, sin aplicaciones, en iPhone y en Android.",
+"eventos": [
+{
+"tipo": "chip",
+"palabra": 0
+},
+{
+"tipo": "chip",
+"palabra": 2
+},
+{
+"tipo": "chip",
+"palabra": 5
+},
+{
+"tipo": "chip",
+"palabra": 8
+}
+]
+},
+{
+"id": "cta",
+"escena": "cta",
+"pausa": 0.05,
+"extra": 0.35,
+"voz": "Pídela en NFC Melilla. El número, en pantalla.",
+"eventos": [
+{
+"tipo": "marca",
+"palabra": 2
+},
+{
+"tipo": "telefono",
+"palabra": 5
+}
+]
+},
+{
+"id": "like",
+"escena": "like",
+"pausa": 0.05,
+"extra": 1.3,
+"voz": "¿Te ha gustado? Dale like y síguenos para más.",
+"eventos": [
+{
+"tipo": "like",
+"palabra": 4
+},
+{
+"tipo": "sigue",
+"palabra": 6
+}
+]
+}
+]
+}
