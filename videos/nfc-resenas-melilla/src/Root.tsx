@@ -11,6 +11,8 @@ import timingsMapa from "./timings_mapa.json";
 import { Pasos } from "./pasos/Pasos";
 import timingsPasos from "./timings_pasos.json";
 import { Jardin } from "./jardin/Jardin";
+import { Melilla } from "./melilla/Melilla";
+import timingsMelilla from "./timings_melilla.json";
 import { Ranking } from "./ranking/Ranking";
 import timingsRanking from "./timings_ranking.json";
 import timingsJardin from "./timings_jardin.json";
@@ -41,6 +43,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="CuentaLosPasos" component={Pasos} durationInFrames={timingsPasos.total} fps={timingsPasos.fps} width={1080} height={1920} />
       <Composition id="JardinResenas" component={Jardin} durationInFrames={timingsJardin.total} fps={timingsJardin.fps} width={1080} height={1920} />
       <Composition id="TresFormas" component={Ranking} durationInFrames={timingsRanking.total} fps={timingsRanking.fps} width={1080} height={1920} />
+      <Composition id="TresCosasMelilla" component={Melilla} durationInFrames={timingsMelilla.total} fps={timingsMelilla.fps} width={1080} height={1920} />
     </>
   );
 };

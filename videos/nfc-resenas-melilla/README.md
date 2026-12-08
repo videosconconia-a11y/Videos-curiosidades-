@@ -214,3 +214,53 @@ El vídeo no usa estadísticas, solo describe cómo funciona:
 - **NFC:** comunicación inalámbrica de corto alcance, a unos pocos centímetros; los móviles actuales leen etiquetas NFC sin app. NFC Forum: https://nfc-forum.org/learn/nfc-technology/
 - **Lectura en iPhone:** desde el iPhone XS lee etiquetas NFC en segundo plano. Soporte de Apple: https://support.apple.com/es-es/guide/iphone/iph5f7e2f9e2/ios
 - **Enlace de reseñas:** Google ofrece a los negocios un enlace directo para pedir reseñas. Ayuda de Google Business Profile: https://support.google.com/business/answer/3474122
+
+---
+
+# Vídeo 8 · «3 COSAS QUE NO SABÍAS DE MELILLA» — `TresCosasMelilla`
+
+Vídeo de curiosidades de 45 s presentado por **Nefi**, una mascota animada: una tarjeta NFC con brazos y piernas que cambia de sombrero en cada dato (explorador, boina, casco de minero).
+- **Dato 1:** Melilla es española desde 1497, quince años antes de que Castilla conquistara Navarra (1512).
+- **Dato 2:** después de Barcelona, es la ciudad de España con más edificios modernistas. Muchos los diseñó el arquitecto catalán Enrique Nieto.
+- **Dato 3:** bajo Melilla la Vieja están las Cuevas del Conventico, excavadas en la roca. Servían de refugio en los asedios y los soldados tallaron nichos para dormir entre ataque y ataque.
+- **Extra:** la tarjeta NFC de reseñas. La mascota se revela como la tarjeta y un móvil la toca.
+- **Cierre:** teléfono y pregunta para comentarios.
+
+**Personaje** (`src/melilla/Mascota.tsx`):
+- Rig 2D en SVG con piezas y pivotes propios: cuerpo, brazos, piernas, ojos, pupilas, cejas y boca.
+- Biblioteca de poses (`idle`, `saluda`, `señala`, `sorpresa`, `feliz`, `piensa`, `presume`, `preocupa`) que se mezclan con muelle.
+- Parpadeo, respiración y squash & stretch al aterrizar.
+- **Sincronía labial:** la boca se elige en cada fotograma a partir de los fonemas reales de la voz (alineaciones de Piper → visemas A/E/I/O/U/M).
+
+**Audio** (`audio/make_audio_melilla.py`):
+- Voz Piper `es_ES-sharvard-medium` a ritmo normal (`length_scale` 0.88).
+- Pop mediterráneo a 114 bpm (ukelele, marimba, bajo y shaker), con ducking bajo la voz.
+- Efectos por evento: «boing», olas, lápiz, silbato de bajada, cañonazos, ronquido, campanitas NFC y estrellas.
+
+**Transiciones:** iris circular entre escenas.
+
+**Subtítulos:** karaoke palabra a palabra.
+
+## Skills consultadas para este vídeo
+Del repositorio `calesthio/OpenMontage`. Se leyeron como referencia; no se instalaron.
+- **svg-character-animation:** animar con transformaciones y pivotes estables; animación guiada por el fotograma en Remotion.
+- **character-rigging:** personaje dividido en piezas con pivotes, jerarquía y ojos/pupilas/boca separados.
+- **pose-library-design:** biblioteca de poses y emociones; secuencia anticipación → acción → pausa (con pausas para que se lea la actuación).
+- **character-animation-qa:** revisión por muestreo de fotogramas (extremidades unidas, capas, expresiones legibles) y ffprobe del MP4 final.
+
+## Datos y fuentes
+- **Conquista de Melilla:** 17 de septiembre de 1497, por Pedro de Estopiñán (Casa de Medina Sidonia).
+  - Real Academia de la Historia: https://dbe.rah.es/biografias/39372/pedro-de-estopinan-y-virues
+  - Wikipedia: https://en.wikipedia.org/wiki/Conquest_of_Melilla
+- **Conquista de Navarra:** en 1512; se incorporó a la Corona de Castilla en 1515.
+  - Universidad de Zaragoza: https://zaguan.unizar.es/record/97833/files/TAZ-TFG-2020-3717.pdf
+  - Kiddle: https://ninos.kiddle.co/Conquista_de_Navarra
+- **Patrimonio modernista:** Melilla es la segunda ciudad española con más patrimonio modernista, tras Barcelona.
+  - Directo al Paladar: https://www.directoalpaladar.com/viajes/inesperada-ciudad-patrimonio-modernista-espana-solo-detras-barcelona
+  - Baleària: https://www.balearia.com/en/blog/modernismo-melilla
+- **Enrique Nieto:** arquitecto catalán, autor de numerosos edificios de Melilla.
+  - Wikipedia: https://en.wikipedia.org/wiki/Enrique_Nieto_(architect)
+  - No se usa la frase «discípulo de Gaudí» porque está discutida.
+- **Cuevas del Conventico:** excavadas en la roca de Melilla la Vieja. Fueron refugio durante los asedios y conservan nichos excavados por los soldados para dormir entre ataques.
+  - spain.info: https://www.spain.info/es/lugares-interes/cuevas-conventico/
+  - Lonely Planet: https://www.lonelyplanet.com/pois/1144836

@@ -1,0 +1,13 @@
+{"lineas": [
+ {"id": "gancho", "escena": "gancho", "pausa": 0.05, "extra": 0.15, "voz": "Tres cosas que no sabías de Melilla. La tercera casi nadie la conoce.", "eventos": [{"tipo": "salto", "t": 0}, {"tipo": "tercera", "palabra": 8}]},
+ {"id": "d1a", "escena": "d1", "pausa": 0.1, "extra": 0.05, "voz": "Uno: Melilla es española desde mil cuatrocientos noventa y siete.", "eventos": [{"tipo": "num", "t": 0}, {"tipo": "barco", "palabra": 1}, {"tipo": "anio", "palabra": 5}]},
+ {"id": "d1b", "escena": "d1", "pausa": 0.05, "extra": 0.2, "voz": "Quince años antes de que Castilla conquistara Navarra.", "eventos": [{"tipo": "linea", "palabra": 0}, {"tipo": "navarra", "palabra": 7}]},
+ {"id": "d2a", "escena": "d2", "pausa": 0.1, "extra": 0.05, "voz": "Dos: después de Barcelona, es la ciudad de España con más edificios modernistas.", "eventos": [{"tipo": "num", "t": 0}, {"tipo": "podio", "palabra": 3}, {"tipo": "edificios", "palabra": 11}]},
+ {"id": "d2b", "escena": "d2", "pausa": 0.05, "extra": 0.2, "voz": "Muchos los diseñó Enrique Nieto, un arquitecto catalán.", "eventos": [{"tipo": "dibujo", "palabra": 0}]},
+ {"id": "d3a", "escena": "d3", "pausa": 0.1, "extra": 0.05, "voz": "Tres: bajo Melilla la Vieja hay cuevas excavadas en la roca.", "eventos": [{"tipo": "num", "t": 0}, {"tipo": "baja", "palabra": 6}]},
+ {"id": "d3b", "escena": "d3", "pausa": 0.05, "extra": 0.25, "voz": "Servían de refugio en los asedios, y los soldados tallaron huecos para dormir entre ataque y ataque.", "eventos": [{"tipo": "canon", "palabra": 5, "n": 3, "paso": 0.45}, {"tipo": "soldado", "palabra": 8}, {"tipo": "ronquido", "palabra": 12}]},
+ {"id": "extra", "escena": "extra", "pausa": 0.1, "extra": 0.05, "voz": "Y un extra: tu negocio puede conseguir reseñas en Google con un solo toque.", "eventos": [{"tipo": "transforma", "palabra": 2}, {"tipo": "toque", "palabra": 12}]},
+ {"id": "nfc", "escena": "extra", "pausa": 0.05, "extra": 0.2, "voz": "Tus clientes acercan el móvil a la tarjeta, y se abre tu ficha para dejarte la reseña.", "eventos": [{"tipo": "nfc", "palabra": 7}, {"tipo": "estrella", "palabra": 12, "n": 5, "paso": 0.1}, {"tipo": "check", "t": 0.1, "desde_fin": true}]},
+ {"id": "cta", "escena": "cta", "pausa": 0.1, "extra": 0.25, "voz": "Pídela en NFC Melilla. Seis, cero, tres, once, cuarenta y cinco, veintiséis.", "eventos": [{"tipo": "golpe", "t": -0.05}]},
+ {"id": "pregunta", "escena": "cta", "pausa": 0.05, "extra": 1.6, "voz": "¿Cuál de las tres no sabías? Te leo en comentarios.", "eventos": [{"tipo": "pregunta", "t": 0}]}
+]}
