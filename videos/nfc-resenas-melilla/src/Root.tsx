@@ -8,6 +8,8 @@ import timingsCine from "./timings_cine.json";
 import { Pantalla } from "./cine/Pantallas";
 import { Eligen } from "./mapa/Eligen";
 import timingsMapa from "./timings_mapa.json";
+import { Pasos } from "./pasos/Pasos";
+import timingsPasos from "./timings_pasos.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -32,6 +34,7 @@ export const RemotionRoot: React.FC = () => {
       <Still id="PantallaResena" component={Pantalla} width={690} height={1490} defaultProps={{ variante: "resena" as const }} />
       <Composition id="UnToque" component={UnToque} durationInFrames={timingsCine.total} fps={timingsCine.fps} width={1080} height={1920} />
       <Composition id="AQuienEligen" component={Eligen} durationInFrames={timingsMapa.total} fps={timingsMapa.fps} width={1080} height={1920} />
+      <Composition id="CuentaLosPasos" component={Pasos} durationInFrames={timingsPasos.total} fps={timingsPasos.fps} width={1080} height={1920} />
     </>
   );
 };

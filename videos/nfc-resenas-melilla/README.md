@@ -118,3 +118,30 @@ Una película de producto con estética de lanzamiento tecnológico. **La idea:*
 - La idea de que el número de reseñas y la puntuación influyen en la posición en Google Maps viene de la ayuda oficial de Google: *Consejos para mejorar el posicionamiento local en Google*. Esa página dice que «la cantidad de reseñas y las puntuaciones positivas» pueden mejorar el posicionamiento local de una empresa. https://support.google.com/business/answer/7091
 - Los negocios, cifras (512 / 9 reseñas), mensajes y nombres del vídeo son **ilustrativos**, no datos reales. Por eso el vídeo no presenta ninguna estadística como hecho.
 - Las interfaces de móvil y de mapa son genéricas (no imitan Google). El logo de Google solo aparece en la foto real de la tarjeta.
+
+# «CUENTA LOS PASOS» · un solo plano continuo (`CuentaLosPasos`, 32 s, 60 fps)
+
+`cuenta_los_pasos_9x16.mp4` y `subtitulos_pasos.srt`. Guion y eventos: `audio/guion_pasos.json` · audio: `audio/make_audio_pasos.py` · animación: `src/pasos/`.
+
+**La idea:** el problema no es que al cliente no le haya gustado, sino que dejar una reseña cuesta demasiados pasos. El vídeo los cuenta uno a uno. En el quinto llega un mensaje y el cliente lo deja para luego. Después la cámara se aleja y enseña los siete pasos frente a un único toque con la tarjeta NFC.
+
+| Momento | Qué se ve |
+|---|---|
+| Gancho | «¿Por qué tus clientes no te dejan reseñas?» palabra a palabra y golpe con «Cuenta los pasos.» |
+| Pasos 1–5 | La cámara baja por una ruta. Un punto azul (el cliente) avanza de estación en estación: abrir la app de mapas, escribir «Bar de Melilla», elegir «Tu Bar», bajar por la ficha y llegar a «Escribir una reseña». La barra superior se llena como unas historias de Instagram |
+| El mensaje | Llega un mensaje de «Mamá»: la música se corta, el móvil se aparta y la ruta se rompe en rojo: «Luego lo hago.» / «Y nunca lo hace.» |
+| Giro | La cámara se aleja y se ve todo el mundo: «7 pasos.» a la izquierda y «Un toque.» a la derecha, junto a la tarjeta real |
+| Toque | El móvil se acerca a la tarjeta, salen las ondas NFC, se abre la ficha y se rellenan las 5 estrellas |
+| Llamada a la acción | La tarjeta se centra: «NFC Melilla», teléfono y «Etiqueta a un negocio de Melilla que la necesite 👇» |
+
+## Skills consultadas para este vídeo
+El buscador de skills.sh no responde desde este entorno. Las skills se localizaron por internet, se descargaron a una carpeta temporal y se leyeron antes de usarlas. No están instaladas en el proyecto.
+- **cinematic-camera** (Liamrjohnston/remotion-motion-graphics-skill): un único mundo más grande que la pantalla y una cámara compartida con fotogramas clave de foco y zoom. Patrón: mantener → viajar → mantener, cerrar con un plano estable y evitar el neón y los brillos.
+- **frontend-design** (anthropics/skills): una sola familia tipográfica (Archivo, en cortes expandido, semiexpandido y normal), una paleta propia sacada del azul de la tarjeta, nada de una palabra suelta en cursiva o en otro color y numeración solo porque el contenido es de verdad una secuencia.
+- **motion-director** (tarouco/motion-design-agent-skills): cada movimiento tiene una función (explicar causa, escala o cambio de estado), no es decoración.
+
+## Datos y fuentes
+- Pasos para dejar una reseña según la ayuda oficial de Google Maps: abrir Maps, buscar el sitio, abrir su ficha, ir a la sección de reseñas, tocar las estrellas, escribir y publicar. https://support.google.com/maps/answer/6230175 · Android Authority describe la misma ruta en Android, bajando por la ficha hasta «Escribir una reseña»: https://www.androidauthority.com/how-to-leave-a-google-review-3262531/
+  El «7 pasos» del vídeo agrupa esa ruta de forma ilustrativa (abrir app, buscar, elegir, bajar, pulsar, puntuar, publicar). El número exacto depende del móvil y de la versión de la app.
+- NFC: Apple documenta que los iPhone XS y posteriores leen etiquetas NFC con una URL en segundo plano, sin abrir ninguna app (el móvil debe estar en uso y desbloqueado). https://developer.apple.com/documentation/corenfc/adding-support-for-background-tag-reading · En Android hace falta tener el NFC activado. Los móviles sin NFC necesitan otra vía, como un código QR.
+- El bar, los nombres, el mensaje de «Mamá» y las pantallas son ilustrativos y genéricos (no imitan ninguna app). El logo de Google solo aparece en la foto real de la tarjeta.

@@ -1,0 +1,273 @@
+{
+ "fps": 60,
+ "total": 1906,
+ "tecla": 0.05,
+ "escenas": [
+  {
+   "id": "gancho",
+   "from": 0,
+   "dur": 243
+  },
+  {
+   "id": "p1",
+   "from": 243,
+   "dur": 104
+  },
+  {
+   "id": "p2",
+   "from": 347,
+   "dur": 88
+  },
+  {
+   "id": "p3",
+   "from": 435,
+   "dur": 92
+  },
+  {
+   "id": "p4",
+   "from": 527,
+   "dur": 117
+  },
+  {
+   "id": "p5",
+   "from": 644,
+   "dur": 124
+  },
+  {
+   "id": "mensaje",
+   "from": 768,
+   "dur": 128
+  },
+  {
+   "id": "luego",
+   "from": 896,
+   "dur": 165
+  },
+  {
+   "id": "giro",
+   "from": 1061,
+   "dur": 163
+  },
+  {
+   "id": "toque",
+   "from": 1224,
+   "dur": 191
+  },
+  {
+   "id": "cta",
+   "from": 1415,
+   "dur": 491
+  }
+ ],
+ "eventos": [
+  {
+   "escena": "gancho",
+   "tipo": "golpe",
+   "t": 2.7965416666666663,
+   "k": 0,
+   "f": 168
+  },
+  {
+   "escena": "p1",
+   "tipo": "paso",
+   "t": 4.146541666666667,
+   "k": 0,
+   "f": 249
+  },
+  {
+   "escena": "p2",
+   "tipo": "paso",
+   "t": 5.878666666666667,
+   "k": 1,
+   "f": 353
+  },
+  {
+   "escena": "p2",
+   "tipo": "teclear",
+   "t": 6.4286666666666665,
+   "k": 0,
+   "texto": "Bar de Melilla",
+   "f": 386
+  },
+  {
+   "escena": "p3",
+   "tipo": "paso",
+   "t": 7.358208333333333,
+   "k": 2,
+   "f": 441
+  },
+  {
+   "escena": "p3",
+   "tipo": "tap",
+   "t": 8.506375,
+   "k": 0,
+   "f": 510
+  },
+  {
+   "escena": "p4",
+   "tipo": "paso",
+   "t": 8.876375,
+   "k": 3,
+   "f": 533
+  },
+  {
+   "escena": "p5",
+   "tipo": "paso",
+   "t": 10.837979166666667,
+   "k": 4,
+   "f": 650
+  },
+  {
+   "escena": "mensaje",
+   "tipo": "mensaje",
+   "t": 14.238729166666667,
+   "k": 0,
+   "f": 854
+  },
+  {
+   "escena": "luego",
+   "tipo": "rotura",
+   "t": 16.37895833333333,
+   "k": 0,
+   "f": 983
+  },
+  {
+   "escena": "giro",
+   "tipo": "zoom",
+   "t": 17.678958333333327,
+   "k": 0,
+   "f": 1061
+  },
+  {
+   "escena": "giro",
+   "tipo": "uno",
+   "t": 19.700270833333327,
+   "k": 0,
+   "f": 1182
+  },
+  {
+   "escena": "toque",
+   "tipo": "nfc",
+   "t": 21.250270833333328,
+   "k": 0,
+   "f": 1275
+  },
+  {
+   "escena": "toque",
+   "tipo": "estrella",
+   "t": 22.228374999999996,
+   "k": 0,
+   "f": 1334
+  },
+  {
+   "escena": "toque",
+   "tipo": "estrella",
+   "t": 22.358374999999995,
+   "k": 1,
+   "f": 1342
+  },
+  {
+   "escena": "toque",
+   "tipo": "estrella",
+   "t": 22.488374999999998,
+   "k": 2,
+   "f": 1349
+  },
+  {
+   "escena": "toque",
+   "tipo": "estrella",
+   "t": 22.618374999999997,
+   "k": 3,
+   "f": 1357
+  },
+  {
+   "escena": "toque",
+   "tipo": "estrella",
+   "t": 22.748374999999996,
+   "k": 4,
+   "f": 1365
+  },
+  {
+   "escena": "toque",
+   "tipo": "publicar",
+   "t": 23.428374999999996,
+   "k": 0,
+   "f": 1406
+  },
+  {
+   "escena": "cta",
+   "tipo": "golpe",
+   "t": 23.528374999999997,
+   "k": 0,
+   "f": 1412
+  }
+ ],
+ "subs": [
+  {
+   "id": "gancho",
+   "texto": "¿Por qué tus clientes no te dejan reseñas en Google? Cuenta los pasos.",
+   "from": 9,
+   "dur": 234
+  },
+  {
+   "id": "p1",
+   "texto": "1. Abrir Google Maps",
+   "from": 249,
+   "dur": 106
+  },
+  {
+   "id": "p2",
+   "texto": "2. Buscar tu negocio",
+   "from": 353,
+   "dur": 91
+  },
+  {
+   "id": "p3",
+   "texto": "3. Elegir el bueno",
+   "from": 441,
+   "dur": 93
+  },
+  {
+   "id": "p4",
+   "texto": "4. Bajar hasta las reseñas",
+   "from": 533,
+   "dur": 119
+  },
+  {
+   "id": "p5",
+   "texto": "5. Pulsar «Escribir una reseña»…",
+   "from": 650,
+   "dur": 117
+  },
+  {
+   "id": "mensaje",
+   "texto": "Y justo entonces… le llega un mensaje.",
+   "from": 774,
+   "dur": 120
+  },
+  {
+   "id": "luego",
+   "texto": "«Luego lo hago». Y nunca lo hace.",
+   "from": 902,
+   "dur": 137
+  },
+  {
+   "id": "giro",
+   "texto": "Con la tarjeta NFC de reseñas, es un solo paso.",
+   "from": 1067,
+   "dur": 160
+  },
+  {
+   "id": "toque",
+   "texto": "Acerca el móvil, se abre tu ficha… y a puntuar.",
+   "from": 1230,
+   "dur": 170
+  },
+  {
+   "id": "cta",
+   "texto": "Tarjetas NFC de reseñas en Melilla. Llámanos: +34 603 11 45 26",
+   "from": 1421,
+   "dur": 329
+  }
+ ]
+}

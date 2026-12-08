@@ -14,6 +14,7 @@ python3 audio/make_audio.py "$VOZ.onnx"
 python3 audio/make_audio.py "$VOZ.onnx" guion_v2.json _v2
 python3 audio/make_audio_cine.py "$VOZ.onnx"
 python3 audio/make_audio_mapa.py "$VOZ.onnx"
+python3 audio/make_audio_pasos.py "$VOZ.onnx"
 BROWSER=""
 [ -x /opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell ] && \
   BROWSER="--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell"
@@ -25,4 +26,6 @@ npx remotion still PantallaResena public/pantallas/resena.png --image-format=png
 npx remotion render UnToque un_toque_9x16.mp4 --gl=swangle --codec=h264 --crf=18 --audio-codec=aac --audio-bitrate=256k $BROWSER
 # «¿A QUIÉN ELIGEN?» a 60 fps
 npx remotion render AQuienEligen a_quien_eligen_9x16.mp4 --gl=swangle --codec=h264 --crf=18 --audio-codec=aac --audio-bitrate=256k $BROWSER
-echo "Listo: final_9x16.mp4, final_9x16_v2.mp4, un_toque_9x16.mp4, a_quien_eligen_9x16.mp4 y sus subtítulos"
+# «CUENTA LOS PASOS» (sin 3D)
+npx remotion render CuentaLosPasos cuenta_los_pasos_9x16.mp4 --codec=h264 --crf=18 --audio-codec=aac --audio-bitrate=256k $BROWSER
+echo "Listo: final_9x16.mp4, final_9x16_v2.mp4, un_toque_9x16.mp4, a_quien_eligen_9x16.mp4, cuenta_los_pasos_9x16.mp4 y sus subtítulos"

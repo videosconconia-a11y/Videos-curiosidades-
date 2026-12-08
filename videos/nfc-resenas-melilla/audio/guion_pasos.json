@@ -1,0 +1,15 @@
+{
+  "lineas": [
+    {"id": "gancho", "pausa": 0.15, "extra": 0.25, "voz": "¿Por qué tus clientes no te dejan reseñas en Google? Cuenta los pasos.", "sub": "¿Por qué tus clientes no te dejan reseñas en Google? Cuenta los pasos.", "eventos": [{"tipo": "golpe", "t": 1.05, "desde_fin": true}]},
+    {"id": "p1", "pausa": 0.05, "extra": 0.12, "voz": "Uno: abrir Google Maps.", "sub": "1. Abrir Google Maps", "eventos": [{"tipo": "paso", "t": 0.0}]},
+    {"id": "p2", "pausa": 0.05, "extra": 0.12, "voz": "Dos: buscar tu negocio.", "sub": "2. Buscar tu negocio", "eventos": [{"tipo": "paso", "t": 0.0}, {"tipo": "teclear", "t": 0.55, "texto": "Bar de Melilla"}]},
+    {"id": "p3", "pausa": 0.05, "extra": 0.12, "voz": "Tres: elegir el bueno.", "sub": "3. Elegir el bueno", "eventos": [{"tipo": "paso", "t": 0.0}, {"tipo": "tap", "t": 0.2, "desde_fin": true}]},
+    {"id": "p4", "pausa": 0.05, "extra": 0.12, "voz": "Cuatro: bajar hasta las reseñas.", "sub": "4. Bajar hasta las reseñas", "eventos": [{"tipo": "paso", "t": 0.0}]},
+    {"id": "p5", "pausa": 0.05, "extra": 0.2, "voz": "Cinco: pulsar escribir una reseña…", "sub": "5. Pulsar «Escribir una reseña»…", "eventos": [{"tipo": "paso", "t": 0.0}]},
+    {"id": "mensaje", "pausa": 0.1, "extra": 0.15, "voz": "Y justo entonces, le llega un mensaje.", "sub": "Y justo entonces… le llega un mensaje.", "eventos": [{"tipo": "mensaje", "t": 0.45, "desde_fin": true}]},
+    {"id": "luego", "pausa": 0.2, "extra": 0.5, "voz": "Luego lo hago. Y nunca lo hace.", "sub": "«Luego lo hago». Y nunca lo hace.", "eventos": [{"tipo": "rotura", "t": 0.75, "desde_fin": true}]},
+    {"id": "giro", "pausa": 0.15, "extra": 0.2, "voz": "Con la tarjeta NFC de reseñas, es un solo paso.", "sub": "Con la tarjeta NFC de reseñas, es un solo paso.", "eventos": [{"tipo": "zoom", "t": -0.1}, {"tipo": "uno", "t": 0.55, "desde_fin": true}]},
+    {"id": "toque", "pausa": 0.05, "extra": 0.35, "voz": "Acerca el móvil, se abre tu ficha, y a puntuar.", "sub": "Acerca el móvil, se abre tu ficha… y a puntuar.", "eventos": [{"tipo": "nfc", "t": 0.75}, {"tipo": "estrella", "t": 0.9, "desde_fin": true, "n": 5, "paso": 0.13}, {"tipo": "publicar", "t": -0.3, "desde_fin": true}]},
+    {"id": "cta", "pausa": 0.2, "extra": 2.8, "voz": "Tarjetas NFC de reseñas en Melilla. Llámanos al seis, cero, tres... once... cuarenta y cinco... veintiséis.", "sub": "Tarjetas NFC de reseñas en Melilla. Llámanos: +34 603 11 45 26", "eventos": [{"tipo": "golpe", "t": -0.15}]}
+  ]
+}
