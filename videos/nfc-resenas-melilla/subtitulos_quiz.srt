@@ -1,0 +1,40 @@
+1
+00:00:00,100 --> 00:00:05,527
+¿Verdadero o falso? Tres preguntas sobre las tarjetas NFC de reseñas. ¿Cuántas aciertas?
+
+2
+00:00:05,877 --> 00:00:08,447
+Primera: la tarjeta NFC lleva pilas.
+
+3
+00:00:11,647 --> 00:00:16,305
+¡Falso! No lleva pilas: se alimenta con la energía del propio móvil cuando lo acercas.
+
+4
+00:00:16,705 --> 00:00:20,767
+Segunda: para usarla, tu cliente tiene que descargarse una aplicación.
+
+5
+00:00:23,967 --> 00:00:31,761
+¡Falso también! Los iPhone de dos mil dieciocho en adelante, y la mayoría de los Android con el NFC activado, la leen sin instalar nada.
+
+6
+00:00:32,161 --> 00:00:35,775
+Tercera: cuando te dejan una reseña en Google, puedes contestarla.
+
+7
+00:00:38,975 --> 00:00:44,253
+¡Verdadero! Desde tu perfil de empresa puedes responder a cada reseña, y tus clientes lo ven.
+
+8
+00:00:44,653 --> 00:00:47,499
+¿Cuántas has acertado? Cuéntamelo en comentarios.
+
+9
+00:00:47,699 --> 00:00:52,145
+Y si quieres tu tarjeta, pídela en NFC Melilla. El número está en pantalla.
+
+10
+00:00:52,495 --> 00:00:55,405
+Y si te gustan nuestros vídeos, dale like y síguenos.
+

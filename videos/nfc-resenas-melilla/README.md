@@ -306,3 +306,43 @@ Historia tranquila de 46 s, del amanecer a la noche:
 
 ## Datos
 No hay datos ni estadísticas: es una historia de ficción para enseñar cómo funciona la tarjeta.
+
+---
+
+# Vídeo 10 · ¿VERDADERO O FALSO? (concurso)
+
+`npx remotion render VerdaderoOFalso verdadero_o_falso_9x16.mp4` · 56,9 s · 60 fps · subtítulos en `subtitulos_quiz.srt`.
+
+**Idea:** un concurso de televisión con tres preguntas sobre las tarjetas NFC. Después de cada pregunta hay una cuenta atrás de 3 segundos para que el espectador piense antes de la respuesta, lo que lo mantiene mirando. Termina con un marcador «¿Cuántas has acertado?», que invita a comentar, la tarjeta y el teléfono, y una escena final de **«dale like y síguenos»** (a partir de ahora va al final de todos los vídeos).
+
+**Voz:** Kokoro `ef_dora`, voz femenina de presentadora con un tono natural, a velocidad 1,04. Los tiempos de palabra se alinean con DTW contra una lectura de referencia de Piper. El teléfono no se dice en voz alta: solo aparece en pantalla.
+
+**Audio** (`audio/make_audio_quiz.py`):
+- **Música:** funk de concurso a 112 bpm (bombo, palmas, órgano y metales). Se calla durante cada cuenta atrás.
+- **Cuenta atrás:** tictac cada medio segundo y una nota de tensión que sube.
+- **Efectos:** golpe y fanfarria «tadaa» al revelar la respuesta, campanas, pops y *whoosh* en los cambios de escena.
+- **Ducking:** la música baja bajo la voz.
+
+**Skills aplicadas (leídas, no instaladas):**
+- **`countdown-video`:** la cuenta atrás se calcula a partir del fotograma, no de temporizadores. El anillo se vacía y cambia de color (cian, oro, rojo), y los dígitos ruedan como un cuentakilómetros.
+- **`lower-thirds`:** los rótulos de explicación entran escalonados (barra, título, subtítulo) y salen más rápido de lo que entran.
+- **`remotion-best-practices` / transitions:** `clockWipe` entre preguntas (el propio reloj hace de transición), `slide` con `springTiming` y `wipe`.
+
+**Diseño:**
+- **Plató:** focos que barren, suelo LED en perspectiva y bombillas de marco que parpadean.
+- **Respuestas:** botones VERDADERO y FALSO; al revelar, el correcto se ilumina y el incorrecto se apaga, con confeti, destello y sacudida.
+- **Progreso:** indicador de pregunta 1, 2 y 3 en la parte superior.
+
+## Fuentes de los datos
+1. **Las etiquetas NFC pasivas no llevan pila:** se alimentan del campo electromagnético del lector (el móvil).
+   - NXP, *NFC Forum Type tags*.
+   - STMicroelectronics, *NFC tags*.
+   - Android Central, «Do NFC tags need power?».
+2. **El iPhone XS/XR (2018) y posteriores leen etiquetas NFC en segundo plano sin app** (*Background Tag Reading*).
+   - Apple Developer, *Adding Support for Background Tag Reading*.
+   - MacRumors.
+   - En Android, la mayoría de móviles con NFC activado abren el enlace de la etiqueta sin instalar nada.
+3. **Los propietarios pueden responder a las reseñas desde su Perfil de Empresa de Google** y la respuesta es pública.
+   - Ayuda de Google Business Profile, «Leer y responder a las reseñas» (support.google.com/business/answer/3474122).
+
+La reseña de la clienta que aparece en pantalla es ilustrativa.

@@ -1,0 +1,12 @@
+{"lineas": [
+ {"id": "intro", "escena": "intro", "pausa": 0.1, "extra": 0.3, "voz": "¿Verdadero o falso? Tres preguntas sobre las tarjetas NFC de reseñas. ¿Cuántas aciertas?", "eventos": [{"tipo": "titulo", "t": 0}, {"tipo": "aciertas", "palabra": 11}]},
+ {"id": "p1", "escena": "q1", "pausa": 0.15, "extra": 3.3, "voz": "Primera: la tarjeta NFC lleva pilas.", "eventos": [{"tipo": "pregunta", "t": 0}, {"tipo": "cuenta", "t": -0.15, "desde_fin": true}]},
+ {"id": "r1", "escena": "q1", "pausa": 0.0, "extra": 0.35, "voz": "¡Falso! No lleva pilas: se alimenta con la energía del propio móvil cuando lo acercas.", "eventos": [{"tipo": "revela", "t": 0, "valor": "falso"}, {"tipo": "energia", "palabra": 8}]},
+ {"id": "p2", "escena": "q2", "pausa": 0.15, "extra": 3.3, "voz": "Segunda: para usarla, tu cliente tiene que descargarse una aplicación.", "eventos": [{"tipo": "pregunta", "t": 0}, {"tipo": "cuenta", "t": -0.15, "desde_fin": true}]},
+ {"id": "r2", "escena": "q2", "pausa": 0.0, "extra": 0.35, "voz": "¡Falso también! Los iPhone de dos mil dieciocho en adelante, y la mayoría de los Android con el NFC activado, la leen sin instalar nada.", "eventos": [{"tipo": "revela", "t": 0, "valor": "falso"}, {"tipo": "moviles", "palabra": 3}]},
+ {"id": "p3", "escena": "q3", "pausa": 0.15, "extra": 3.3, "voz": "Tercera: cuando te dejan una reseña en Google, puedes contestarla.", "eventos": [{"tipo": "pregunta", "t": 0}, {"tipo": "cuenta", "t": -0.15, "desde_fin": true}]},
+ {"id": "r3", "escena": "q3", "pausa": 0.0, "extra": 0.35, "voz": "¡Verdadero! Desde tu perfil de empresa puedes responder a cada reseña, y tus clientes lo ven.", "eventos": [{"tipo": "revela", "t": 0, "valor": "verdadero"}, {"tipo": "respuesta", "palabra": 6}]},
+ {"id": "c1", "escena": "cierre", "pausa": 0.15, "extra": 0.2, "voz": "¿Cuántas has acertado? Cuéntamelo en comentarios.", "eventos": [{"tipo": "marcador", "t": 0}]},
+ {"id": "c2", "escena": "cierre", "pausa": 0.1, "extra": 0.3, "voz": "Y si quieres tu tarjeta, pídela en NFC Melilla. El número está en pantalla.", "eventos": [{"tipo": "marca", "palabra": 7}, {"tipo": "telefono", "palabra": 10}]},
+ {"id": "l1", "escena": "like", "pausa": 0.15, "extra": 1.6, "voz": "Y si te gustan nuestros vídeos, dale like y síguenos.", "eventos": [{"tipo": "like", "palabra": 7}, {"tipo": "sigue", "palabra": 9}]}
+]}
