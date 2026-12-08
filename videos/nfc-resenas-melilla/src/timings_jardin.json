@@ -1,0 +1,207 @@
+{
+ "fps": 60,
+ "total": 2076,
+ "tecla": 0.05,
+ "escenas": [
+  {
+   "id": "gancho",
+   "from": 0,
+   "dur": 201
+  },
+  {
+   "id": "semillas",
+   "from": 201,
+   "dur": 247
+  },
+  {
+   "id": "viento",
+   "from": 448,
+   "dur": 321
+  },
+  {
+   "id": "tarjeta",
+   "from": 769,
+   "dur": 186
+  },
+  {
+   "id": "toque",
+   "from": 955,
+   "dur": 249
+  },
+  {
+   "id": "florece",
+   "from": 1204,
+   "dur": 283
+  },
+  {
+   "id": "cta",
+   "from": 1487,
+   "dur": 589
+  }
+ ],
+ "eventos": [
+  {
+   "escena": "gancho",
+   "tipo": "flor",
+   "t": 0.15000000000000002,
+   "k": 0,
+   "f": 9
+  },
+  {
+   "escena": "semillas",
+   "tipo": "semilla",
+   "t": 4.3489375,
+   "k": 0,
+   "f": 261
+  },
+  {
+   "escena": "semillas",
+   "tipo": "semilla",
+   "t": 4.7689375,
+   "k": 1,
+   "f": 286
+  },
+  {
+   "escena": "semillas",
+   "tipo": "semilla",
+   "t": 5.1889375,
+   "k": 2,
+   "f": 311
+  },
+  {
+   "escena": "semillas",
+   "tipo": "semilla",
+   "t": 5.6089375,
+   "k": 3,
+   "f": 337
+  },
+  {
+   "escena": "semillas",
+   "tipo": "semilla",
+   "t": 6.0289375,
+   "k": 4,
+   "f": 362
+  },
+  {
+   "escena": "viento",
+   "tipo": "viento",
+   "t": 7.764145833333333,
+   "k": 0,
+   "f": 466
+  },
+  {
+   "escena": "tarjeta",
+   "tipo": "clava",
+   "t": 13.812041666666667,
+   "k": 0,
+   "f": 829
+  },
+  {
+   "escena": "toque",
+   "tipo": "nfc",
+   "t": 16.7600625,
+   "k": 0,
+   "f": 1006
+  },
+  {
+   "escena": "toque",
+   "tipo": "brote",
+   "t": 18.771708333333333,
+   "k": 0,
+   "f": 1126
+  },
+  {
+   "escena": "toque",
+   "tipo": "petalo",
+   "t": 19.571708333333333,
+   "k": 0,
+   "f": 1174
+  },
+  {
+   "escena": "toque",
+   "tipo": "petalo",
+   "t": 19.711708333333334,
+   "k": 1,
+   "f": 1183
+  },
+  {
+   "escena": "toque",
+   "tipo": "petalo",
+   "t": 19.851708333333335,
+   "k": 2,
+   "f": 1191
+  },
+  {
+   "escena": "toque",
+   "tipo": "petalo",
+   "t": 19.991708333333335,
+   "k": 3,
+   "f": 1200
+  },
+  {
+   "escena": "toque",
+   "tipo": "petalo",
+   "t": 20.131708333333332,
+   "k": 4,
+   "f": 1208
+  },
+  {
+   "escena": "florece",
+   "tipo": "crece",
+   "t": 20.171708333333335,
+   "k": 0,
+   "f": 1210
+  },
+  {
+   "escena": "cta",
+   "tipo": "final",
+   "t": 24.789104166666664,
+   "k": 0,
+   "f": 1487
+  }
+ ],
+ "subs": [
+  {
+   "id": "gancho",
+   "texto": "Este jardín crece con cada reseña que te dejan.",
+   "from": 3,
+   "dur": 189
+  },
+  {
+   "id": "semillas",
+   "texto": "Cada cliente que sale contento de tu negocio trae una semilla.",
+   "from": 207,
+   "dur": 235
+  },
+  {
+   "id": "viento",
+   "texto": "Pero la mayoría se las lleva el viento. «Luego te pongo la reseña»… y nunca se planta.",
+   "from": 454,
+   "dur": 297
+  },
+  {
+   "id": "tarjeta",
+   "texto": "Para eso está la tarjeta NFC de reseñas.",
+   "from": 775,
+   "dur": 180
+  },
+  {
+   "id": "toque",
+   "texto": "Un toque con el móvil… y la semilla cae justo donde tiene que caer.",
+   "from": 961,
+   "dur": 238
+  },
+  {
+   "id": "florece",
+   "texto": "Toque a toque, tu negocio florece. Y quien te busca en Google, lo ve.",
+   "from": 1210,
+   "dur": 262
+  },
+  {
+   "id": "cta",
+   "texto": "Tarjetas NFC de reseñas en Melilla. Llámanos: +34 603 11 45 26",
+   "from": 1493,
+   "dur": 427
+  }
+ ]
+}

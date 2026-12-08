@@ -145,3 +145,38 @@ El buscador de skills.sh no responde desde este entorno. Las skills se localizar
   El «7 pasos» del vídeo agrupa esa ruta de forma ilustrativa (abrir app, buscar, elegir, bajar, pulsar, puntuar, publicar). El número exacto depende del móvil y de la versión de la app.
 - NFC: Apple documenta que los iPhone XS y posteriores leen etiquetas NFC con una URL en segundo plano, sin abrir ninguna app (el móvil debe estar en uso y desbloqueado). https://developer.apple.com/documentation/corenfc/adding-support-for-background-tag-reading · En Android hace falta tener el NFC activado. Los móviles sin NFC necesitan otra vía, como un código QR.
 - El bar, los nombres, el mensaje de «Mamá» y las pantallas son ilustrativos y genéricos (no imitan ninguna app). El logo de Google solo aparece en la foto real de la tarjeta.
+
+# «EL JARDÍN DE LAS RESEÑAS» · relajante, con voz nueva (`JardinResenas`, 35 s, 60 fps)
+
+`jardin_resenas_9x16.mp4` y `subtitulos_jardin.srt`. Guion y eventos: `audio/guion_jardin.json` · audio: `audio/make_audio_jardin.py` · animación: `src/jardin/Jardin.tsx`.
+
+**La idea:** una metáfora tranquila. Cada cliente contento trae una semilla, pero «luego te pongo la reseña» y el viento se la lleva. La tarjeta NFC es el cartel del jardín: un toque y la semilla cae donde tiene que caer. Toque a toque, el negocio florece.
+
+| Momento | Qué se ve |
+|---|---|
+| Gancho (en plena acción) | Primer plano de una flor abriéndose: sus cinco pétalos se vuelven dorados, uno por estrella. «Este jardín crece con cada reseña que te dejan.» La flor se rebobina hasta volver a ser semilla |
+| Semillas | Semillas de diente de león llegan flotando, una por cliente contento |
+| El viento | Una ráfaga se las lleva fuera del plano: «Luego te pongo la reseña»… y nunca se planta |
+| La tarjeta | La tarjeta real cae clavada en la tierra como cartel del jardín |
+| El toque | Un móvil la toca, salen ondas doradas, una semilla brillante cae, brota y se abre la flor con 5 pétalos dorados |
+| Florece | El jardín se llena de flores generadas por código, el cielo pasa a la hora dorada y aparece polen flotando |
+| Final | «NFC Melilla», «Tarjetas NFC de reseñas para tu negocio» y el teléfono, con el jardín al atardecer (una sola petición, sin pedir nada más) |
+
+**Voz:** Piper `es_ES-sharvard-medium`, voz femenina (speaker F), un 10 % más lenta, con pausas más largas entre frases, ecualización cálida y algo de sala. **Música:** kalimba y pad en acordes abiertos (Fa maj7 · La m7 · Re m9 · Do add9) a 76 bpm. En el viento solo quedan notas sueltas, y cuando florece el jardín entra un pulso suave con escobillas.
+
+## Skills nuevas consultadas
+Se descargaron y se leyeron antes de usarlas, pero no se instalaron.
+- **viral-tiktok-content** y **viral-hooks** ([vyralcontent/content-skills](https://github.com/vyralcontent/content-skills), MIT):
+  - Gancho «en plena acción» con imagen, voz y texto en el primer segundo.
+  - Estructura de 21–34 s: gancho → escalada unida con «pero» → recompensa visible → una sola petición.
+  - Primera frase de la descripción con la idea principal y solo 3–5 hashtags concretos.
+  - Nada de «sígueme para más».
+- **algorithmic-art** ([anthropics/skills](https://github.com/anthropics/skills)): primero una filosofía generativa y luego el código. Aquí la filosofía es «Crecimiento recursivo»:
+  - Plantas con ramificación recursiva y azar sembrado, así que cada fotograma es reproducible.
+  - Semillas en un campo de ruido.
+  - Referencia escondida: cada flor tiene 5 pétalos que se vuelven dorados, como las 5 estrellas.
+
+## Datos y fuentes
+- La idea de que «quien te busca en Google lo ve» se apoya en la ayuda de Google Business Profile: el número de reseñas y las puntuaciones positivas pueden mejorar el posicionamiento local. https://support.google.com/business/answer/7091
+- El vídeo no muestra cifras. El jardín es una metáfora, no una estadística.
+- El móvil es genérico. El logo de Google solo aparece en la foto real de la tarjeta.

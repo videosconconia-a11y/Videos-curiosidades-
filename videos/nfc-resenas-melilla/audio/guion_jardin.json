@@ -1,0 +1,11 @@
+{
+  "lineas": [
+    {"id": "gancho", "pausa": 0.05, "extra": 0.35, "voz": "Este jardín crece con cada reseña que te dejan.", "sub": "Este jardín crece con cada reseña que te dejan.", "eventos": [{"tipo": "flor", "t": 0.1}]},
+    {"id": "semillas", "pausa": 0.1, "extra": 0.3, "voz": "Cada cliente que sale contento de tu negocio trae una semilla.", "sub": "Cada cliente que sale contento de tu negocio trae una semilla.", "eventos": [{"tipo": "semilla", "t": 0.9, "n": 5, "paso": 0.42}]},
+    {"id": "viento", "pausa": 0.1, "extra": 0.45, "voz": "Pero la mayoría se las lleva el viento. Luego te pongo la reseña... y nunca se planta.", "sub": "Pero la mayoría se las lleva el viento. «Luego te pongo la reseña»… y nunca se planta.", "eventos": [{"tipo": "viento", "t": 0.2}]},
+    {"id": "tarjeta", "pausa": 0.15, "extra": 0.25, "voz": "Para eso está la tarjeta NFC de reseñas.", "sub": "Para eso está la tarjeta NFC de reseñas.", "eventos": [{"tipo": "clava", "t": 0.9}]},
+    {"id": "toque", "pausa": 0.05, "extra": 0.3, "voz": "Un toque con el móvil, y la semilla cae justo donde tiene que caer.", "sub": "Un toque con el móvil… y la semilla cae justo donde tiene que caer.", "eventos": [{"tipo": "nfc", "t": 0.75}, {"tipo": "brote", "t": 1.0, "desde_fin": true}, {"tipo": "petalo", "t": 0.2, "desde_fin": true, "n": 5, "paso": 0.14}]},
+    {"id": "florece", "pausa": 0.1, "extra": 0.35, "voz": "Toque a toque, tu negocio florece. Y quien te busca en Google, lo ve.", "sub": "Toque a toque, tu negocio florece. Y quien te busca en Google, lo ve.", "eventos": [{"tipo": "crece", "t": 0.0}]},
+    {"id": "cta", "pausa": 0.2, "extra": 2.8, "voz": "Tarjetas NFC de reseñas, en Melilla. Llámanos al seis, cero, tres... once... cuarenta y cinco... veintiséis.", "sub": "Tarjetas NFC de reseñas en Melilla. Llámanos: +34 603 11 45 26", "eventos": [{"tipo": "final", "t": -0.1}]}
+  ]
+}
