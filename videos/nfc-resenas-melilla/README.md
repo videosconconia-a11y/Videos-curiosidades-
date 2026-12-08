@@ -454,6 +454,21 @@ Es un recurso audiovisual para una exposición oral de Literatura Universal, pro
   - Apolo como boceto dorado que se dibuja solo.
   - Petrarca de perfil con su capucha roja, un manuscrito iluminado, el Capitolio dibujado a línea y la corona de laurel.
   - No hay fotos porque Wikimedia limitó las descargas (error 429). La foto real de la escultura puede ir en las diapositivas de la exposición.
+- **Capa de efectos** (`src/dafne/efectos.tsx`, versión con más detalle visual):
+  - **En todo el vídeo:**
+    - grano de película y parpadeo de proyector;
+    - cámara que «respira»;
+    - fugas de luz doradas en cada cambio de escena;
+    - rayos volumétricos y bokeh.
+  - **Sala:** la Galleria Borghese, con hornacinas, pilastras y suelo en perspectiva con paralaje, y destellos que recorren el mármol.
+  - **El taller:** maza y cincel que golpean, chispas y esquirlas, y brillos sobre la cartela.
+  - **Apolo:** estela de copias fantasma y ráfagas de viento, destello en el instante en que la alcanza, y línea del tiempo con siglos.
+  - **Aviñón:** vela con luz parpadeante y pétalos que caen.
+  - **La clave:** onda de luz verde cuando *Laura* se vuelve *lauro*.
+  - **La metamorfosis:** hilo de luz entre Petrarca y Dafne, y halo giratorio.
+  - **El Capitolio:** público que se levanta y aplaude, lluvia de hojas doradas y halo de gloria.
+  - **España:** ruta Aviñón → Roma → Toledo (esquema, no a escala) y ondas donde caen las lágrimas.
+  - **Cierre:** ornamento dorado que se dibuja en la cartela.
 - **Voz:** Kokoro `em_alex` a 0,92, serena.
 - **Música:** barroca sintetizada en re menor (clavecín, cuerdas y bajo), con *ducking*.
 

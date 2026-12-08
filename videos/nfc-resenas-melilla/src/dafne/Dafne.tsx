@@ -3,6 +3,7 @@ import { evolvePath } from "@remotion/paths";
 import React from "react";
 import { AbsoluteFill, Easing, continueRender, delayRender, interpolate, random, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import timings from "../timings_dafne.json";
+import { Bokeh, BrilloSuelo, Cincelada, Destellos, Estrella, FugaDeLuz, Galeria, Grano, Halo, Herramientas, LluviaDorada, LuzDeVela, Ondas, Ornamento, Proyector, Publico, Rayos, Ruta, Vela } from "./efectos";
 
 /**
  * «APOLO Y DAFNE: DEL LAUREL AL MÁRMOL» — recurso audiovisual (16:9, 1:59) para una exposición oral de Literatura Universal.
@@ -265,6 +266,7 @@ const Pedestal: React.FC<{ left: number; ancho?: number; opacity?: number }> = (
 );
 
 // ------------------------------------------------------------------ escenas
+const BRILLOS_DAFNE: [number, number][] = [[960, 268], [985, 420], [915, 140], [1100, 150], [955, 560], [930, 760], [1040, 700], [870, 300]];
 const ERoma: React.FC = () => {
   const frame = useCurrentFrame();
   const dedos = ev("dedos", "roma");
@@ -274,12 +276,19 @@ const ERoma: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <Sala foco={luz} />
+      <Galeria dx={-frame * 0.25} luz={luz} />
+      <Rayos fuerza={luz} />
       <div style={{ position: "absolute", inset: 0, scale: String(interpolate(frame, [0, d], [1, 1.07])), transformOrigin: "50% 40%", opacity: luz }}>
+      <BrilloSuelo />
       <Pedestal left={700} />
       <div style={{ position: "absolute", left: 702, top: 80, width: 516, height: 860 }}>
         <DafneFigura id="r" ramas={ip(frame, [dedos - 6, dedos + 80], [0, 1], Easing.out(Easing.quad))} corteza={ip(frame, [corteza - 4, corteza + 50], [0, 0.55])} brillo={0.6 + 0.4 * luz} />
       </div>
       </div>
+      <Destellos puntos={BRILLOS_DAFNE} desde={40} semilla="rm" />
+      <Estrella x={915} y={130} t={(frame - dedos) / 26} tam={110} />
+      <Estrella x={1105} y={150} t={(frame - dedos - 8) / 26} tam={90} />
+      <Bokeh n={14} zona={[0, 0, 1920, 1080]} fuerza={luz * 0.8} semilla="rbk" />
       <Etiqueta texto="ROMA · 1625" en={30} hasta={d + 10} />
       <Vineta f={0.85} />
     </AbsoluteFill>
@@ -300,6 +309,8 @@ const ETaller: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <Sala tono="#1E150C" />
+      <Galeria dx={-40 - frame * 0.2} luz={1 - placa} />
+      <Rayos fuerza={1 - 0.6 * placa} />
       <div style={{ position: "absolute", inset: 0, scale: String(acerca), transformOrigin: "50% 40%", opacity: 1 - 0.7 * placa, filter: `blur(${placa * 6}px)` }}>
         <Pedestal left={700} />
         <div style={{ position: "absolute", left: 702, top: 80, width: 516, height: 860 }}>
@@ -312,6 +323,14 @@ const ETaller: React.FC = () => {
         ))}
         <div style={{ position: "absolute", left: 1320, top: 470, fontFamily: CINZEL, fontWeight: 700, fontSize: 52, color: ORO_CLARO, letterSpacing: 4, opacity: regla, whiteSpace: "nowrap" }}>2,43 m</div>
       </div>
+      {/* golpes de cincel: maza, chispas y esquirlas */}
+      {Array.from({ length: 7 }).map((_, i) => {
+        const g = met + 6 + i * 20;
+        const px = [930, 1010, 960, 1080, 900, 990, 1040][i];
+        const py = [300, 450, 620, 220, 520, 760, 380][i];
+        return <Cincelada key={i} x={px} y={py} t={frame - g} semilla={`c${i}`} />;
+      })}
+      <Herramientas x={1040} y={560} golpe={(((frame - met - 6) % 20) + 20) % 20 / 20} opacidad={ip(frame, [met - 10, met + 10], [0, 1]) * ip(frame, [bar - 40, bar - 20], [1, 0])} />
       {/* polvo de mármol del cincel */}
       {Array.from({ length: 26 }).map((_, i) => {
         const t = ((frame + i * 17) % 90) / 90;
@@ -341,6 +360,8 @@ const ETaller: React.FC = () => {
           return <circle key={i} cx={640 + i * 105} cy={775 + (i % 2) * 18} r={14 * ap} fill="#2B1A3A" stroke="#5C3B70" strokeWidth={3} />;
         })}
       </svg>
+      <Destellos puntos={[[560, 400], [880, 380], [1200, 420], [1420, 470], [700, 560], [1300, 560]]} desde={bar + 20} semilla="pl" cada={20} tam={38} />
+      <Bokeh n={12} fuerza={0.7} semilla="tbk" />
       <Etiqueta texto="GALLERIA BORGHESE" en={14} hasta={bar - 20} />
       <Vineta f={0.85} />
       <AbsoluteFill style={{ background: "#000", opacity: ip(frame, [d - 10, d], [0, 0.2]) }} />
@@ -359,15 +380,30 @@ const EApolo: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <Sala />
+      <Galeria dx={-70 - frame * 0.3} />
+      <Rayos fuerza={0.8} />
       <div style={{ position: "absolute", inset: 0, scale: "1.07", transformOrigin: "50% 40%" }}>
         <Pedestal left={700} />
         <div style={{ position: "absolute", left: 702, top: 80, width: 516, height: 860 }}>
           <DafneFigura id="a" ramas={1} corteza={0.55} brillo={1} />
         </div>
       </div>
+      {/* estela de Apolo: copias fantasma que se quedan atrás mientras corre */}
+      {[3, 2, 1].map((k) => (
+        <div key={k} style={{ position: "absolute", left: 250 + ip(frame - k * 5, [0, alcanza + 20], [-60, 0], salida) - k * 38 * ip(frame, [alcanza, alcanza + 40], [1, 0]), top: 120, width: 550, height: 860, opacity: 0.18 * (4 - k) * ip(frame, [alcanza + 10, alcanza + 50], [1, 0]), filter: `blur(${k * 2}px)` }}>
+          <ApoloFigura p={ip(frame - k * 5, [0, alcanza + 20], [0, 1], (t) => t)} />
+        </div>
+      ))}
       <div style={{ position: "absolute", left: 250 + ip(frame, [0, alcanza + 20], [-60, 0], salida), top: 120, width: 550, height: 860 }}>
         <ApoloFigura p={ip(frame, [0, alcanza + 20], [0, 1], (t) => t)} />
       </div>
+      {/* ráfagas de viento de la carrera */}
+      {Array.from({ length: 9 }).map((_, i) => {
+        const t = ((frame * 14 + i * 230) % 1600) - 200;
+        return <div key={i} style={{ position: "absolute", left: t, top: 200 + random(`w${i}`) * 650, width: 220 + random(`wl${i}`) * 200, height: 2, borderRadius: 2, background: "linear-gradient(90deg, transparent, rgba(243,223,162,0.55), transparent)", opacity: ip(frame, [0, 20, alcanza + 20, alcanza + 60], [0, 1, 1, 0]) }} />;
+      })}
+      {/* el instante en que la alcanza: destello en la mano */}
+      <Estrella x={760} y={420} t={(frame - alcanza) / 30} tam={130} color="#FFF3C4" />
       {/* línea del tiempo que retrocede */}
       {linea > 0 ? (
         <>
@@ -375,6 +411,15 @@ const EApolo: React.FC = () => {
           <div style={{ position: "absolute", left: tx - 8, top: 992, width: 18, height: 18, borderRadius: 9, background: ORO_CLARO, boxShadow: `0 0 20px ${ORO}` }} />
           <div style={{ position: "absolute", left: tx - 60, top: 930, width: 140, textAlign: "center", fontFamily: CINZEL, fontWeight: 700, fontSize: 44, color: ORO_CLARO, letterSpacing: 4 }}>{anio}</div>
           <div style={{ position: "absolute", left: 1460, top: 1018, fontFamily: CINZEL, fontSize: 26, color: "rgba(243,223,162,0.6)", letterSpacing: 4 }}>1625</div>
+          {[1600, 1500, 1400].map((a) => {
+            const x = interpolate(a, [1327, 1625], [420, 1500]);
+            return tx < x ? (
+              <div key={a}>
+                <div style={{ position: "absolute", left: x, top: 990, width: 2, height: 22, background: ORO }} />
+                <div style={{ position: "absolute", left: x - 40, top: 1022, width: 80, textAlign: "center", fontFamily: CINZEL, fontSize: 20, color: "rgba(243,223,162,0.5)" }}>{a}</div>
+              </div>
+            ) : null;
+          })}
         </>
       ) : null}
       <Vineta f={0.85} />
@@ -425,6 +470,13 @@ const EAvinon: React.FC = () => {
   return (
     <AbsoluteFill>
       <Pergamino />
+      <LuzDeVela x={900} y={560} fuerza={0.55} />
+      {/* pétalos que caen: Laura */}
+      {Array.from({ length: 16 }).map((_, i) => {
+        const t = ((frame + i * 37) % 260) / 260;
+        return <div key={i} style={{ position: "absolute", left: 200 + random(`pe${i}`) * 1600 + Math.sin(t * 7 + i) * 50, top: -30 + t * 1140, width: 22, height: 14, borderRadius: "70% 30% 70% 30%", rotate: `${t * 600 + i * 40}deg`, background: "linear-gradient(135deg, #D9707A, #9E2B3A)", opacity: 0.55 * ip(frame, [laura - 10, laura + 30], [0, 1]) }} />;
+      })}
+      <Vela x={900} y={600} escala={0.9} />
       <div style={{ position: "absolute", left: 170, top: 190, width: 620, height: 744, opacity: ip(frame, [0, 30], [0, 1]), translate: `${ip(frame, [0, 60], [-40, 0], salida)}px 0` }}>
         <Petrarca style={{ width: "100%", height: "100%" }} />
       </div>
@@ -435,6 +487,8 @@ const EAvinon: React.FC = () => {
         <Manuscrito p={ip(frame, [canc, canc + 120], [0, 1], (t) => t)} />
       </div>
       <div style={{ position: "absolute", left: 830, top: 760, fontFamily: CINZEL, fontWeight: 700, fontSize: 150, color: "#7A1E1E", letterSpacing: 6, opacity: ip(frame, [poemas - 30, poemas], [0, 1]), scale: String(ip(frame, [poemas - 30, poemas + 10], [0.8, 1], salida)), textShadow: "0 6px 20px rgba(255,240,210,0.9)" }}>366</div>
+      <Destellos puntos={[[1150, 280], [1300, 330], [1500, 300]]} desde={canc} semilla="ms" color="#FFE7A0" tam={36} />
+      <Estrella x={1240} y={410} t={(frame - laura) / 30} tam={120} color="#FFF1C9" />
       <Etiqueta texto="AVIÑÓN · 1327" en={14} hasta={d + 10} claro={false} />
       <Vineta f={0.35} />
     </AbsoluteFill>
@@ -453,6 +507,13 @@ const EClave: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <Sala tono="#16110A" foco={0.6} />
+      <Rayos fuerza={0.6} n={5} />
+      <Bokeh n={20} fuerza={0.9} semilla="cbk" />
+      {/* onda de luz cuando Laura se vuelve laurel */}
+      {[0, 10, 20].map((k) => {
+        const t = (frame - lauro - k) / 50;
+        return t > 0 && t < 1 ? <div key={k} style={{ position: "absolute", left: 960 - t * 900, top: 370 - t * 900, width: t * 1800, height: t * 1800, borderRadius: "50%", border: `3px solid rgba(156,194,122,${0.6 * (1 - t)})`, boxShadow: `0 0 30px rgba(156,194,122,${0.4 * (1 - t)})` }} /> : null;
+      })}
       {/* la palabra que cambia: Laura → lauro */}
       <div style={{ position: "absolute", left: 0, right: 0, top: 250, textAlign: "center", fontFamily: CORM, fontStyle: "italic", fontWeight: 500, fontSize: 230, color: ORO_CLARO, opacity: ip(frame, [laura - 6, laura + 20], [0, 1]) * apaga, letterSpacing: 4 }}>
         <span>{cambio < 0.5 ? "L" : "l"}aur</span>
@@ -478,6 +539,8 @@ const EClave: React.FC = () => {
       <div style={{ position: "absolute", right: 300, top: 760, opacity: ip(frame, [oro - 6, oro + 20], [0, 1]) * apaga }}>
         <div style={{ fontFamily: CORM, fontStyle: "italic", fontSize: 110, backgroundImage: `linear-gradient(100deg, #B8892E ${(frame * 2) % 200 - 60}%, #FFF3C4 ${(frame * 2) % 200 - 40}%, #B8892E ${(frame * 2) % 200 - 20}%)`, WebkitBackgroundClip: "text", color: "transparent" }}>l'auro</div>
       </div>
+      <Destellos puntos={[[1460, 800], [1560, 780], [1660, 820], [1520, 850]]} desde={oro} semilla="au" color="#FFF3C4" cada={16} tam={40} />
+      <Estrella x={1240} y={380} t={(frame - lauro) / 30} tam={140} color="#E8F5D0" />
       <Vineta f={0.8} />
     </AbsoluteFill>
   );
@@ -493,6 +556,18 @@ const EMetamorfosis: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <Sala tono="#120E08" />
+      <Rayos x={1450} fuerza={luzD * 0.9} n={5} />
+      <Halo x={1453} y={420} r={520} fuerza={0.7 * ip(frame, [dafne - 10, dafne + 30], [0, 1])} />
+      {/* hilo de luz que une al poeta con Dafne */}
+      {frame > dafne - 10 ? (
+        <>
+          <div style={{ position: "absolute", left: 700, top: 452, width: 520 * ip(frame, [dafne - 10, dafne + 20], [0, 1]), height: 3, background: `linear-gradient(90deg, ${ORO_CLARO}, ${ORO})`, boxShadow: `0 0 20px ${ORO}`, opacity: ip(frame, [poesia, poesia + 30], [1, 0.3]) }} />
+          {Array.from({ length: 6 }).map((_, i) => {
+            const t = ((frame - dafne + i * 10) % 60) / 60;
+            return <div key={i} style={{ position: "absolute", left: 700 + t * 520, top: 446, width: 14, height: 14, borderRadius: 7, background: ORO_CLARO, boxShadow: `0 0 14px ${ORO}`, opacity: Math.sin(Math.PI * t) }} />;
+          })}
+        </>
+      ) : null}
       {/* Petrarca se vuelve laurel */}
       <div style={{ position: "absolute", left: 260, top: 300, width: 520, height: 624 }}>
         <svg viewBox="0 0 500 600" width="100%" height="100%" style={{ position: "absolute", inset: 0, overflow: "visible" }}>
@@ -513,6 +588,8 @@ const EMetamorfosis: React.FC = () => {
         <span style={{ fontFamily: CORM, fontStyle: "italic", fontSize: 44, color: ORO_CLARO }}>«facendomi d'uom vivo un lauro verde»</span>
         <span style={{ fontFamily: CINZEL, fontSize: 22, color: "rgba(243,223,162,0.6)", letterSpacing: 4, marginLeft: 24 }}>CANZONIERE, 23</span>
       </div>
+      <Destellos puntos={[[1370, 330], [1440, 480], [1530, 210], [1400, 700]]} desde={dafne} semilla="mt" />
+      <Bokeh n={12} fuerza={0.6} semilla="mbk" />
       {/* hojas que se vuelven chispas doradas (poesía) */}
       {frame >= poesia - 10
         ? Array.from({ length: 30 }).map((_, i) => {
@@ -583,6 +660,10 @@ const ECorona: React.FC = () => {
       <div style={{ position: "absolute", left: 300 + 270 - 200 + 10, top: interpolate(baja, [0, 1], [-420, 230]), scale: "0.75", rotate: "-8deg", opacity: ip(frame, [cor - 10, cor], [0, 1]), filter: `drop-shadow(0 0 ${10 + 20 * rayos}px rgba(243,223,162,0.6))` }}>
         <Corona p={ip(frame, [cor - 10, cor + 20], [0, 1])} />
       </div>
+      <Halo x={575} y={420} r={420} fuerza={rayos} />
+      <Destellos puntos={[[480, 360], [570, 330], [660, 350], [520, 420], [630, 410]]} desde={cor + 20} semilla="cr" cada={14} tam={36} />
+      <LluviaDorada desde={glo - 30} n={50} semilla="cg" />
+      <Publico sube={ip(frame, [cap - 10, cap + 30], [0, 1], salida)} aplaude={ip(frame, [cor + 10, cor + 30], [0, 1])} />
       <Etiqueta texto="ROMA · 1341" en={cap - 20} hasta={d + 10} />
       <Vineta f={0.7} />
       {fps ? null : null}
@@ -598,7 +679,7 @@ const EGarcilaso: React.FC = () => {
   const verso = ev("verso", "garcilaso");
   const llorar = ev("llorar", "garcilaso");
   const d = durL("garcilaso");
-  const libro = ip(frame, [gar - 20, gar + 20], [0, 1]);
+  const libro = ip(frame, [gar - 4, gar + 26], [0, 1]);
   const crece = ip(frame, [llorar - 30, d - 10], [0, 1], (t) => t);
   return (
     <AbsoluteFill style={{ background: "#000" }}>
@@ -607,7 +688,9 @@ const EGarcilaso: React.FC = () => {
       <svg width={1920} height={1080} style={{ position: "absolute", inset: 0, overflow: "visible", opacity: ip(frame, [gar, gar + 30], [1, 0.25]) }}>
         <Rama x={1820} y={240} ang={176} largo={1500} p={ip(frame, [0, esp + 10], [0, 1], (t) => t)} semilla="viaje" curva={0.12} escala={0.9} color={ORO} />
       </svg>
-      <div style={{ position: "absolute", left: 0, right: 0, top: 380, textAlign: "center", fontFamily: CINZEL, fontWeight: 700, fontSize: 150, letterSpacing: 30, color: ORO_CLARO, opacity: ip(frame, [esp - 10, esp + 15], [0, 1]) * ip(frame, [gar - 20, gar], [1, 0]), textShadow: "0 0 40px rgba(217,180,90,0.4)" }}>ESPAÑA</div>
+      <Ruta p={ip(frame, [0, esp + 15], [0, 1], (t) => t)} opacidad={ip(frame, [gar - 24, gar - 4], [1, 0])} />
+      <Bokeh n={14} color="255,170,120" fuerza={0.7} semilla="gbk" />
+      <div style={{ position: "absolute", left: 0, right: 0, top: 760, textAlign: "center", fontFamily: CINZEL, fontWeight: 700, fontSize: 150, letterSpacing: 30, color: ORO_CLARO, opacity: ip(frame, [esp - 10, esp + 15], [0, 1]) * ip(frame, [gar - 24, gar - 6], [1, 0]), textShadow: "0 0 40px rgba(217,180,90,0.4)" }}>ESPAÑA</div>
       {/* página impresa del soneto XIII */}
       <div style={{ position: "absolute", left: 220, top: 110, width: 820, height: 860, opacity: libro, translate: `0 ${(1 - libro) * 50}px`, rotate: "-1.5deg", background: "linear-gradient(#F4E8CC, #E2CDA0)", boxShadow: "0 40px 80px rgba(0,0,0,0.6)", padding: "80px 80px" }}>
         <div style={{ position: "absolute", inset: 24, border: "2px solid rgba(60,30,20,0.4)" }} />
@@ -632,10 +715,18 @@ const EGarcilaso: React.FC = () => {
       </svg>
       {frame > llorar - 40
         ? Array.from({ length: 12 }).map((_, i) => {
+            const f = (((frame - llorar + 40 + i * 11) % 60) + 60) % 60;
+            const vuelta = frame - llorar + 40 + i * 11 >= 60;
+            return vuelta ? <Ondas key={`o${i}`} x={1380 + random(`lg${i}`) * 140} y={928} t={f} /> : null;
+          })
+        : null}
+      {frame > llorar - 40
+        ? Array.from({ length: 12 }).map((_, i) => {
             const t = ((frame - llorar + 40 + i * 11) % 60) / 60;
             return <div key={i} style={{ position: "absolute", left: 1380 + random(`lg${i}`) * 140, top: 90 + t * 780, width: 10, height: 18, borderRadius: "50% 50% 50% 50% / 65% 65% 35% 35%", background: "linear-gradient(#E6F2FF, #8FB6D9)", opacity: 0.75 * (1 - t * 0.5) * ip(frame, [llorar - 40, llorar - 20], [0, 1]) }} />;
           })
         : null}
+      <LuzDeVela x={1450} y={300} fuerza={0.35} />
       <Vineta f={0.75} />
     </AbsoluteFill>
   );
@@ -650,6 +741,10 @@ const ECierre: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <Sala />
+      <div style={{ position: "absolute", inset: 0, scale: String(aleja * 1.02), transformOrigin: "50% 40%", opacity: ip(frame, [d - 40, d - 10], [1, 0]) }}>
+        <Galeria dx={-frame * 0.2} />
+      </div>
+      <Rayos fuerza={ip(frame, [d - 40, d - 10], [1, 0.3])} />
       <div style={{ position: "absolute", inset: 0, scale: String(aleja), transformOrigin: "50% 40%", opacity: ip(frame, [d - 40, d - 10], [1, 0]) }}>
         <Pedestal left={700} />
         <div style={{ position: "absolute", left: 702, top: 80, width: 516, height: 860 }}>
@@ -669,8 +764,15 @@ const ECierre: React.FC = () => {
       <div style={{ position: "absolute", left: 120, width: 520, top: 430, textAlign: "left", lineHeight: 1.25, fontFamily: CORM, fontStyle: "italic", fontSize: 58, color: ORO_CLARO, opacity: ip(frame, [eterno - 40, eterno], [0, 1]) * ip(frame, [d - 52, d - 34], [1, 0]), letterSpacing: 1 }}>
         Lo que no se puede alcanzar… se vuelve eterno.
       </div>
+      <div style={{ position: "absolute", inset: 0, opacity: ip(frame, [d - 40, d - 10], [1, 0]) }}>
+        <Destellos puntos={BRILLOS_DAFNE} desde={0} semilla="ci" />
+      </div>
+      <Bokeh n={16} fuerza={0.8} semilla="cibk" />
       {/* cartela final */}
       <div style={{ position: "absolute", left: 0, right: 0, top: 500, textAlign: "center", opacity: ip(frame, [d - 30, d - 16], [0, 1]) }}>
+        <div style={{ display: "flex", justifyContent: "center", marginBottom: 24 }}>
+          <Ornamento p={ip(frame, [d - 30, d - 8], [0, 1])} />
+        </div>
         <div style={{ fontFamily: CINZEL, fontSize: 30, letterSpacing: 8, color: ORO }}>APOLO Y DAFNE · G. L. BERNINI · 1622–1625</div>
         <div style={{ fontFamily: CORM, fontStyle: "italic", fontSize: 32, color: "rgba(243,223,162,0.75)", marginTop: 14 }}>Francesco Petrarca, Cancionero · Garcilaso de la Vega, Soneto XIII</div>
       </div>
@@ -689,8 +791,31 @@ const Fundido: React.FC<{ dur: number; primera: boolean; ultima: boolean; childr
   return <AbsoluteFill style={{ opacity: Math.min(entra, sale) }}>{children}</AbsoluteFill>;
 };
 
+const Camara: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const frame = useCurrentFrame();
+  const x = Math.sin(frame / 47) * 5 + Math.sin(frame / 23) * 2;
+  const y = Math.cos(frame / 53) * 4 + Math.sin(frame / 31) * 2;
+  return <AbsoluteFill style={{ translate: `${x}px ${y}px`, scale: "1.012", rotate: `${Math.sin(frame / 90) * 0.15}deg` }}>{children}</AbsoluteFill>;
+};
+
+const Postpro: React.FC = () => {
+  const frame = useCurrentFrame();
+  return (
+    <>
+      {T.escenas.slice(1).map((e, i) => (
+        <FugaDeLuz key={e.id} t={frame - e.from} tono={i % 2 ? "255,170,120" : "255,206,130"} />
+      ))}
+      <Grano />
+      <Proyector />
+      {/* fundido de entrada desde negro con destello */}
+      <AbsoluteFill style={{ background: "#000", opacity: ip(frame, [0, 24], [1, 0]), pointerEvents: "none" }} />
+    </>
+  );
+};
+
 export const Dafne: React.FC = () => (
   <AbsoluteFill style={{ background: "#000" }}>
+    <Camara>
     {T.escenas.map((e, i) => {
       const Esc = ESCENAS[e.id];
       const primera = i === 0;
@@ -705,6 +830,8 @@ export const Dafne: React.FC = () => (
         </Sequence>
       );
     })}
+    </Camara>
+    <Postpro />
     <Audio src={staticFile("mezcla_dafne.wav")} />
   </AbsoluteFill>
 );
