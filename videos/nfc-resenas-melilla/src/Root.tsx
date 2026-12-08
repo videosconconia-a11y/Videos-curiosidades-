@@ -1,3 +1,18 @@
+import { Serie, type Guion, type Tiempos } from "./serie/Serie";
+import g_antes_despues from "../audio/serie/antes_despues.json";
+import t_antes_despues from "./serie/timings_antes_despues.json";
+import g_mitos from "../audio/serie/mitos.json";
+import t_mitos from "./serie/timings_mitos.json";
+import g_receta from "../audio/serie/receta.json";
+import t_receta from "./serie/timings_receta.json";
+import g_arcade from "../audio/serie/arcade.json";
+import t_arcade from "./serie/timings_arcade.json";
+import g_faq from "../audio/serie/faq.json";
+import t_faq from "./serie/timings_faq.json";
+import g_donde from "../audio/serie/donde.json";
+import t_donde from "./serie/timings_donde.json";
+import g_pov from "../audio/serie/pov.json";
+import t_pov from "./serie/timings_pov.json";
 import { Composition, Still } from "remotion";
 import { Anuncio } from "./Anuncio";
 import { AnuncioV2 } from "./AnuncioV2";
@@ -59,6 +74,13 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="SieteSenales" component={Rapido} durationInFrames={timingsRapido.total} fps={timingsRapido.fps} width={1080} height={1920} />
       <Composition id="LaObra" component={Teatro} durationInFrames={timingsTeatro.total} fps={timingsTeatro.fps} width={1080} height={1920} />
       <Composition id="ApoloYDafne" component={Dafne} durationInFrames={timingsDafne.total} fps={timingsDafne.fps} width={1920} height={1080} />
+      <Composition id="AntesDespues" component={Serie} defaultProps={{ g: g_antes_despues as unknown as Guion, T: t_antes_despues as Tiempos, audio: "mezcla_antes_despues.wav" }} durationInFrames={t_antes_despues.total} fps={t_antes_despues.fps} width={1080} height={1920} />
+      <Composition id="TresMitos" component={Serie} defaultProps={{ g: g_mitos as unknown as Guion, T: t_mitos as Tiempos, audio: "mezcla_mitos.wav" }} durationInFrames={t_mitos.total} fps={t_mitos.fps} width={1080} height={1920} />
+      <Composition id="LaReceta" component={Serie} defaultProps={{ g: g_receta as unknown as Guion, T: t_receta as Tiempos, audio: "mezcla_receta.wav" }} durationInFrames={t_receta.total} fps={t_receta.fps} width={1080} height={1920} />
+      <Composition id="NivelDesbloqueado" component={Serie} defaultProps={{ g: g_arcade as unknown as Guion, T: t_arcade as Tiempos, audio: "mezcla_arcade.wav" }} durationInFrames={t_arcade.total} fps={t_arcade.fps} width={1080} height={1920} />
+      <Composition id="PreguntasFrecuentes" component={Serie} defaultProps={{ g: g_faq as unknown as Guion, T: t_faq as Tiempos, audio: "mezcla_faq.wav" }} durationInFrames={t_faq.total} fps={t_faq.fps} width={1080} height={1920} />
+      <Composition id="DondeLaPongo" component={Serie} defaultProps={{ g: g_donde as unknown as Guion, T: t_donde as Tiempos, audio: "mezcla_donde.wav" }} durationInFrames={t_donde.total} fps={t_donde.fps} width={1080} height={1920} />
+      <Composition id="PovCliente" component={Serie} defaultProps={{ g: g_pov as unknown as Guion, T: t_pov as Tiempos, audio: "mezcla_pov.wav" }} durationInFrames={t_pov.total} fps={t_pov.fps} width={1080} height={1920} />
     </>
   );
 };

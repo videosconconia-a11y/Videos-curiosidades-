@@ -1,0 +1,290 @@
+{
+ "titulo": "LA RECETA",
+ "voz": "ef_dora",
+ "velocidad": 0.97,
+ "musica": {
+  "estilo": "swing",
+  "bpm": 132,
+  "volumen": 0.55
+ },
+ "tema": {
+  "fondo": [
+   "#FFF4E0",
+   "#C8102E"
+  ],
+  "tinta": "#3B1F12",
+  "claro": "#FFF4E0",
+  "acento": "#C8102E",
+  "acento2": "#2E7D32",
+  "titulo": "pacifico",
+  "texto": "fraunces",
+  "decor": "mantel",
+  "entrada": "giro",
+  "subs": "etiqueta",
+  "camara": 1
+ },
+ "lineas": [
+  {
+   "id": "gancho",
+   "escena": "gancho",
+   "voz": "Receta para llenar tu negocio de reseñas. Apunta, que es facilísima.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "golpe",
+     "en": "receta",
+     "sfx": "impacto"
+    },
+    {
+     "tipo": "apunta",
+     "en": "apunta",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "gancho",
+    "enfasis": [
+     "receta",
+     "facilisima"
+    ],
+    "emoji": "👩‍🍳"
+   }
+  },
+  {
+   "id": "ingredientes",
+   "escena": "ingredientes",
+   "voz": "Ingredientes: un cliente contento, su móvil… y una tarjeta NFC de reseñas.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "item",
+     "en": "cliente",
+     "sfx": "pop"
+    },
+    {
+     "tipo": "item",
+     "en": "movil",
+     "sfx": "pop"
+    },
+    {
+     "tipo": "item",
+     "en": "tarjeta",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "lista",
+    "titulo": "Ingredientes",
+    "items": [
+     {
+      "emoji": "😋",
+      "texto": "Un cliente contento"
+     },
+     {
+      "emoji": "📱",
+      "texto": "Su móvil"
+     },
+     {
+      "emoji": "💳",
+      "texto": "Una tarjeta NFC"
+     }
+    ]
+   }
+  },
+  {
+   "id": "p1",
+   "escena": "p1",
+   "voz": "Paso uno: coloca la tarjeta donde el cliente espera: en la caja, en la barra o en la mesa.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "paso",
+     "en": "uno",
+     "sfx": "campana"
+    },
+    {
+     "tipo": "e",
+     "en": "caja",
+     "sfx": "pop"
+    },
+    {
+     "tipo": "e",
+     "en": "barra",
+     "sfx": "pop"
+    },
+    {
+     "tipo": "e",
+     "en": "mesa",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "paso",
+    "n": "1",
+    "titulo": "Colócala a la vista",
+    "emojis": [
+     "🧾",
+     "🍸",
+     "🍽️"
+    ]
+   }
+  },
+  {
+   "id": "p2",
+   "escena": "p2",
+   "voz": "Paso dos: cuando te diga que todo estaba buenísimo, señala la tarjeta con una sonrisa.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "paso",
+     "en": "dos",
+     "sfx": "campana"
+    },
+    {
+     "tipo": "e",
+     "en": "buenisimo",
+     "sfx": "pop"
+    },
+    {
+     "tipo": "e",
+     "en": "senala",
+     "sfx": "pop"
+    },
+    {
+     "tipo": "e",
+     "en": "sonrisa",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "paso",
+    "n": "2",
+    "titulo": "Señálala sonriendo",
+    "emojis": [
+     "😄",
+     "👉",
+     "💳"
+    ]
+   }
+  },
+  {
+   "id": "p3",
+   "escena": "p3",
+   "voz": "Paso tres: el cliente acerca el móvil… y la página de reseñas se abre al momento. Sin buscar nada.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "paso",
+     "en": "tres",
+     "sfx": "campana"
+    },
+    {
+     "tipo": "toque",
+     "en": "momento",
+     "sfx": "toque"
+    }
+   ],
+   "v": {
+    "layout": "toque",
+    "n": "3",
+    "titulo": "Un toque y listo"
+   }
+  },
+  {
+   "id": "truco",
+   "escena": "truco",
+   "voz": "Truco de la casa: contesta a las reseñas, a las buenas y a las malas. Se nota que hay alguien detrás.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "truco",
+     "en": "truco",
+     "sfx": "ding"
+    },
+    {
+     "tipo": "contesta",
+     "en": "contesta",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "dato",
+    "emoji": "💡",
+    "titulo": "Truco de la casa",
+    "texto": "Contesta a todas las reseñas"
+   }
+  },
+  {
+   "id": "pregunta",
+   "escena": "pregunta",
+   "voz": "¿Y tú, qué ingrediente le añadirías? Te leemos.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "i",
+     "en": "ingrediente",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "gancho",
+    "enfasis": [
+     "ingrediente"
+    ],
+    "emoji": "🧂"
+   }
+  },
+  {
+   "id": "cta",
+   "escena": "cta",
+   "voz": "¿Quieres la tuya en tu negocio? Escríbenos: el número está en pantalla.",
+   "pausa": 0.25,
+   "extra": 0.25,
+   "eventos": [
+    {
+     "tipo": "tarjeta",
+     "en": "tuya",
+     "sfx": "impacto"
+    },
+    {
+     "tipo": "telefono",
+     "en": "numero",
+     "sfx": "whoosh"
+    }
+   ],
+   "v": {
+    "layout": "cta",
+    "titulo": "¿Quieres la tuya?"
+   }
+  },
+  {
+   "id": "like",
+   "escena": "like",
+   "voz": "Y dale like y síguenos si te gustan nuestros vídeos.",
+   "pausa": 0.2,
+   "extra": 1.3,
+   "eventos": [
+    {
+     "tipo": "like",
+     "en": "like",
+     "sfx": "like"
+    },
+    {
+     "tipo": "sigue",
+     "en": "siguenos",
+     "sfx": "sigue"
+    }
+   ],
+   "v": {
+    "layout": "like"
+   }
+  }
+ ]
+}

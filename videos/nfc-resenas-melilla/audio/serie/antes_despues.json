@@ -1,0 +1,241 @@
+{
+ "titulo": "ANTES Y DESPUÉS",
+ "voz": "ef_dora",
+ "velocidad": 1.0,
+ "musica": {
+  "estilo": "lofi",
+  "bpm": 82,
+  "volumen": 0.6
+ },
+ "tema": {
+  "fondo": [
+   "#1F2A44",
+   "#F2E9DC"
+  ],
+  "tinta": "#1B1B1B",
+  "claro": "#FFF8EE",
+  "acento": "#FF7A45",
+  "acento2": "#7FA6C9",
+  "titulo": "bebas",
+  "texto": "spacegrotesk",
+  "decor": "lofi",
+  "entrada": "cortina",
+  "subs": "pastilla",
+  "camara": 1
+ },
+ "lineas": [
+  {
+   "id": "gancho",
+   "escena": "gancho",
+   "voz": "Mismo barrio. Mismo café. Mismos clientes contentos. Pero a uno lo encuentran en Google… y al otro, no.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "golpe",
+     "en": "mismo",
+     "sfx": "impacto"
+    },
+    {
+     "tipo": "cafe",
+     "en": "cafe",
+     "sfx": "pop"
+    },
+    {
+     "tipo": "no",
+     "en": "no",
+     "sfx": "error"
+    }
+   ],
+   "v": {
+    "layout": "gancho",
+    "enfasis": [
+     "encuentran",
+     "no"
+    ],
+    "emoji": "☕"
+   }
+  },
+  {
+   "id": "s1",
+   "escena": "s1",
+   "voz": "Antes: el cliente sale encantado, dice «volveré»… y no deja ni una palabra. Después: ve la tarjeta en el mostrador y deja su reseña antes de irse.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "despues",
+     "en": "despues",
+     "sfx": "whoosh"
+    },
+    {
+     "tipo": "tarjeta",
+     "en": "tarjeta",
+     "sfx": "toque"
+    }
+   ],
+   "v": {
+    "layout": "split",
+    "antes": {
+     "emoji": "🚶",
+     "texto": "Se va sin dejar reseña"
+    },
+    "despues": {
+     "emoji": "⭐",
+     "texto": "Reseña antes de irse"
+    }
+   }
+  },
+  {
+   "id": "s2",
+   "escena": "s2",
+   "voz": "Antes: pedir una reseña daba un poco de vergüenza. Después: la tarjeta lo pide por ti, con una sonrisa.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "despues",
+     "en": "despues",
+     "sfx": "whoosh"
+    },
+    {
+     "tipo": "sonrisa",
+     "en": "sonrisa",
+     "sfx": "campana"
+    }
+   ],
+   "v": {
+    "layout": "split",
+    "antes": {
+     "emoji": "😳",
+     "texto": "Da vergüenza pedirla"
+    },
+    "despues": {
+     "emoji": "😊",
+     "texto": "La tarjeta lo pide por ti"
+    }
+   }
+  },
+  {
+   "id": "s3",
+   "escena": "s3",
+   "voz": "Antes: abrir Google, buscar el negocio, bajar, encontrar el botón… Después: acercar el móvil. Y ya.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "despues",
+     "en": "despues",
+     "sfx": "whoosh"
+    },
+    {
+     "tipo": "ya",
+     "en": "ya",
+     "sfx": "toque"
+    }
+   ],
+   "v": {
+    "layout": "split",
+    "antes": {
+     "emoji": "🌀",
+     "texto": "Buscar, bajar, encontrar…"
+    },
+    "despues": {
+     "emoji": "📲",
+     "texto": "Acercar el móvil. Y ya."
+    }
+   }
+  },
+  {
+   "id": "dato",
+   "escena": "dato",
+   "voz": "Y lo curioso: la tarjeta no lleva pilas. La energía se la da el propio móvil al acercarlo.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "pilas",
+     "en": "pilas",
+     "sfx": "error"
+    },
+    {
+     "tipo": "movil",
+     "en": "movil",
+     "sfx": "ding"
+    }
+   ],
+   "v": {
+    "layout": "dato",
+    "emoji": "🔋",
+    "titulo": "SIN PILAS",
+    "texto": "La energía la pone el móvil"
+   }
+  },
+  {
+   "id": "pregunta",
+   "escena": "pregunta",
+   "voz": "¿Y tu negocio, en qué lado está? Te leemos en comentarios.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "lado",
+     "en": "lado",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "gancho",
+    "enfasis": [
+     "lado"
+    ],
+    "emoji": "💬"
+   }
+  },
+  {
+   "id": "cta",
+   "escena": "cta",
+   "voz": "¿Quieres la tuya en tu negocio? Escríbenos: el número está en pantalla.",
+   "pausa": 0.25,
+   "extra": 0.25,
+   "eventos": [
+    {
+     "tipo": "tarjeta",
+     "en": "tuya",
+     "sfx": "impacto"
+    },
+    {
+     "tipo": "telefono",
+     "en": "numero",
+     "sfx": "whoosh"
+    }
+   ],
+   "v": {
+    "layout": "cta",
+    "titulo": "¿QUIERES LA TUYA?"
+   }
+  },
+  {
+   "id": "like",
+   "escena": "like",
+   "voz": "Y dale like y síguenos si te gustan nuestros vídeos.",
+   "pausa": 0.2,
+   "extra": 1.3,
+   "eventos": [
+    {
+     "tipo": "like",
+     "en": "like",
+     "sfx": "like"
+    },
+    {
+     "tipo": "sigue",
+     "en": "siguenos",
+     "sfx": "sigue"
+    }
+   ],
+   "v": {
+    "layout": "like"
+   }
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:05,236
+Lo que más nos preguntáis sobre las tarjetas NFC de reseñas. Respuestas rápidas.
+
+2
+00:00:05,586 --> 00:00:11,269
+¿Necesita pilas o enchufe? No. El chip recibe la energía del propio móvil cuando lo acercas.
+
+3
+00:00:11,619 --> 00:00:18,497
+¿A qué distancia funciona? Muy cerca: unos pocos centímetros. Por eso hay que acercar el móvil casi hasta tocarla.
+
+4
+00:00:18,847 --> 00:00:26,940
+¿Funciona con iPhone? Sí: desde el iPhone XS se lee sin abrir ninguna aplicación. Y en Android, basta con tener el NFC activado.
+
+5
+00:00:27,290 --> 00:00:32,077
+¿Adónde lleva? Directamente a la página para dejar una reseña de tu negocio en Google.
+
+6
+00:00:32,427 --> 00:00:36,147
+¿Tienes otra pregunta? Déjala en comentarios y te respondemos.
+
+7
+00:00:36,597 --> 00:00:40,488
+¿Quieres la tuya en tu negocio? Escríbenos: el número está en pantalla.
+
+8
+00:00:40,838 --> 00:00:43,790
+Y dale like y síguenos si te gustan nuestros vídeos.
+

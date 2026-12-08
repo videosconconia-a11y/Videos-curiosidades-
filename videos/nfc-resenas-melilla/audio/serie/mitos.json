@@ -1,0 +1,199 @@
+{
+ "titulo": "3 MITOS",
+ "voz": "em_santa",
+ "velocidad": 1.0,
+ "musica": {
+  "estilo": "funk",
+  "bpm": 108,
+  "volumen": 0.5
+ },
+ "tema": {
+  "fondo": [
+   "#F4EFE3",
+   "#111111"
+  ],
+  "tinta": "#111111",
+  "claro": "#F4EFE3",
+  "acento": "#E3262E",
+  "acento2": "#FFD400",
+  "titulo": "anton",
+  "texto": "elite",
+  "decor": "periodico",
+  "entrada": "zoom",
+  "subs": "subrayado",
+  "camara": 1.5
+ },
+ "lineas": [
+  {
+   "id": "gancho",
+   "escena": "gancho",
+   "voz": "Tres mitos sobre las reseñas de Google. El tercero te puede salir caro.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "golpe",
+     "en": "tres",
+     "sfx": "impacto"
+    },
+    {
+     "tipo": "caro",
+     "en": "caro",
+     "sfx": "sello"
+    }
+   ],
+   "v": {
+    "layout": "gancho",
+    "enfasis": [
+     "mitos",
+     "caro"
+    ],
+    "emoji": "📰"
+   }
+  },
+  {
+   "id": "m1",
+   "escena": "m1",
+   "voz": "Mito uno: «para dejar una reseña, el cliente tiene que instalar algo». Falso. Con una tarjeta NFC basta con acercar el móvil, y se abre tu página de reseñas.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "sello",
+     "en": "falso",
+     "sfx": "sello"
+    },
+    {
+     "tipo": "verdad",
+     "en": "acercar",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "sello",
+    "n": "1",
+    "frase": "«Hay que instalar una app»",
+    "sello": "FALSO",
+    "verdad": "Basta con acercar el móvil"
+   }
+  },
+  {
+   "id": "m2",
+   "escena": "m2",
+   "voz": "Mito dos: «eso solo funciona en Android». Falso. Los iPhone, desde el XS, leen estas tarjetas sin abrir ninguna aplicación.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "sello",
+     "en": "falso",
+     "sfx": "sello"
+    },
+    {
+     "tipo": "verdad",
+     "en": "iphone",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "sello",
+    "n": "2",
+    "frase": "«Solo funciona en Android»",
+    "sello": "FALSO",
+    "verdad": "iPhone XS y posteriores, sin app"
+   }
+  },
+  {
+   "id": "m3",
+   "escena": "m3",
+   "voz": "Mito tres: «si regalo un café por cada reseña, consigo más». ¡Cuidado! Google prohíbe ofrecer incentivos a cambio de reseñas. Lo correcto es pedirla… y ponérselo fácil.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "sello",
+     "en": "cuidado",
+     "sfx": "sello"
+    },
+    {
+     "tipo": "verdad",
+     "en": "correcto",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "sello",
+    "n": "3",
+    "frase": "«Regalo algo por cada reseña»",
+    "sello": "¡PROHIBIDO!",
+    "verdad": "Pídela y pónselo fácil"
+   }
+  },
+  {
+   "id": "pregunta",
+   "escena": "pregunta",
+   "voz": "¿Cuál de los tres te creías? Cuéntanoslo en comentarios.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "tres",
+     "en": "tres",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "gancho",
+    "enfasis": [
+     "tres"
+    ],
+    "emoji": "🤔"
+   }
+  },
+  {
+   "id": "cta",
+   "escena": "cta",
+   "voz": "¿Quieres la tuya en tu negocio? Escríbenos: el número está en pantalla.",
+   "pausa": 0.25,
+   "extra": 0.25,
+   "eventos": [
+    {
+     "tipo": "tarjeta",
+     "en": "tuya",
+     "sfx": "impacto"
+    },
+    {
+     "tipo": "telefono",
+     "en": "numero",
+     "sfx": "whoosh"
+    }
+   ],
+   "v": {
+    "layout": "cta",
+    "titulo": "¿QUIERES LA TUYA?"
+   }
+  },
+  {
+   "id": "like",
+   "escena": "like",
+   "voz": "Y dale like y síguenos si te gustan nuestros vídeos.",
+   "pausa": 0.2,
+   "extra": 1.3,
+   "eventos": [
+    {
+     "tipo": "like",
+     "en": "like",
+     "sfx": "like"
+    },
+    {
+     "tipo": "sigue",
+     "en": "siguenos",
+     "sfx": "sigue"
+    }
+   ],
+   "v": {
+    "layout": "like"
+   }
+  }
+ ]
+}

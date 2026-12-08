@@ -1,0 +1,958 @@
+{
+ "fps": 30,
+ "total": 1380,
+ "escenas": [
+  {
+   "id": "gancho",
+   "from": 0,
+   "dur": 172
+  },
+  {
+   "id": "p1",
+   "from": 172,
+   "dur": 166
+  },
+  {
+   "id": "p2",
+   "from": 338,
+   "dur": 146
+  },
+  {
+   "id": "p3",
+   "from": 484,
+   "dur": 166
+  },
+  {
+   "id": "p4",
+   "from": 650,
+   "dur": 138
+  },
+  {
+   "id": "consejo",
+   "from": 788,
+   "dur": 211
+  },
+  {
+   "id": "pregunta",
+   "from": 999,
+   "dur": 109
+  },
+  {
+   "id": "cta",
+   "from": 1108,
+   "dur": 141
+  },
+  {
+   "id": "like",
+   "from": 1249,
+   "dur": 131
+  }
+ ],
+ "eventos": [
+  {
+   "escena": "gancho",
+   "linea": "gancho",
+   "tipo": "golpe",
+   "k": 0,
+   "f": 4
+  },
+  {
+   "escena": "gancho",
+   "linea": "gancho",
+   "tipo": "cuatro",
+   "k": 0,
+   "f": 128
+  },
+  {
+   "escena": "p1",
+   "linea": "p1",
+   "tipo": "pin",
+   "k": 0,
+   "f": 192
+  },
+  {
+   "escena": "p2",
+   "linea": "p2",
+   "tipo": "pin",
+   "k": 0,
+   "f": 357
+  },
+  {
+   "escena": "p3",
+   "linea": "p3",
+   "tipo": "pin",
+   "k": 0,
+   "f": 505
+  },
+  {
+   "escena": "p4",
+   "linea": "p4",
+   "tipo": "pin",
+   "k": 0,
+   "f": 681
+  },
+  {
+   "escena": "consejo",
+   "linea": "consejo",
+   "tipo": "c",
+   "k": 0,
+   "f": 798
+  },
+  {
+   "escena": "consejo",
+   "linea": "consejo",
+   "tipo": "toque",
+   "k": 0,
+   "f": 860
+  },
+  {
+   "escena": "pregunta",
+   "linea": "pregunta",
+   "tipo": "s",
+   "k": 0,
+   "f": 1011
+  },
+  {
+   "escena": "cta",
+   "linea": "cta",
+   "tipo": "tarjeta",
+   "k": 0,
+   "f": 1125
+  },
+  {
+   "escena": "cta",
+   "linea": "cta",
+   "tipo": "telefono",
+   "k": 0,
+   "f": 1190
+  },
+  {
+   "escena": "like",
+   "linea": "like",
+   "tipo": "like",
+   "k": 0,
+   "f": 1267
+  },
+  {
+   "escena": "like",
+   "linea": "like",
+   "tipo": "sigue",
+   "k": 0,
+   "f": 1279
+  }
+ ],
+ "lineas": [
+  {
+   "id": "gancho",
+   "escena": "gancho",
+   "from": 4,
+   "to": 156
+  },
+  {
+   "id": "p1",
+   "escena": "p1",
+   "from": 175,
+   "to": 323
+  },
+  {
+   "id": "p2",
+   "escena": "p2",
+   "from": 342,
+   "to": 469
+  },
+  {
+   "id": "p3",
+   "escena": "p3",
+   "from": 488,
+   "to": 634
+  },
+  {
+   "id": "p4",
+   "escena": "p4",
+   "from": 653,
+   "to": 773
+  },
+  {
+   "id": "consejo",
+   "escena": "consejo",
+   "from": 792,
+   "to": 983
+  },
+  {
+   "id": "pregunta",
+   "escena": "pregunta",
+   "from": 1002,
+   "to": 1089
+  },
+  {
+   "id": "cta",
+   "escena": "cta",
+   "from": 1111,
+   "to": 1232
+  },
+  {
+   "id": "like",
+   "escena": "like",
+   "from": 1253,
+   "to": 1341
+  }
+ ],
+ "palabras": [
+  {
+   "w": "¿Dónde",
+   "from": 4,
+   "to": 12,
+   "linea": "gancho"
+  },
+  {
+   "w": "pongo",
+   "from": 14,
+   "to": 23,
+   "linea": "gancho"
+  },
+  {
+   "w": "la",
+   "from": 24,
+   "to": 26,
+   "linea": "gancho"
+  },
+  {
+   "w": "tarjeta",
+   "from": 27,
+   "to": 41,
+   "linea": "gancho"
+  },
+  {
+   "w": "de",
+   "from": 42,
+   "to": 44,
+   "linea": "gancho"
+  },
+  {
+   "w": "reseñas",
+   "from": 45,
+   "to": 60,
+   "linea": "gancho"
+  },
+  {
+   "w": "para",
+   "from": 61,
+   "to": 67,
+   "linea": "gancho"
+  },
+  {
+   "w": "que",
+   "from": 68,
+   "to": 70,
+   "linea": "gancho"
+  },
+  {
+   "w": "funcione",
+   "from": 72,
+   "to": 85,
+   "linea": "gancho"
+  },
+  {
+   "w": "de",
+   "from": 87,
+   "to": 88,
+   "linea": "gancho"
+  },
+  {
+   "w": "verdad?",
+   "from": 89,
+   "to": 102,
+   "linea": "gancho"
+  },
+  {
+   "w": "Te",
+   "from": 110,
+   "to": 113,
+   "linea": "gancho"
+  },
+  {
+   "w": "enseño",
+   "from": 114,
+   "to": 127,
+   "linea": "gancho"
+  },
+  {
+   "w": "cuatro",
+   "from": 128,
+   "to": 139,
+   "linea": "gancho"
+  },
+  {
+   "w": "sitios.",
+   "from": 140,
+   "to": 153,
+   "linea": "gancho"
+  },
+  {
+   "w": "Uno:",
+   "from": 175,
+   "to": 181,
+   "linea": "p1"
+  },
+  {
+   "w": "en",
+   "from": 185,
+   "to": 188,
+   "linea": "p1"
+  },
+  {
+   "w": "la",
+   "from": 189,
+   "to": 191,
+   "linea": "p1"
+  },
+  {
+   "w": "caja.",
+   "from": 192,
+   "to": 205,
+   "linea": "p1"
+  },
+  {
+   "w": "Muchas",
+   "from": 214,
+   "to": 226,
+   "linea": "p1"
+  },
+  {
+   "w": "veces",
+   "from": 228,
+   "to": 238,
+   "linea": "p1"
+  },
+  {
+   "w": "el",
+   "from": 239,
+   "to": 242,
+   "linea": "p1"
+  },
+  {
+   "w": "cliente",
+   "from": 243,
+   "to": 256,
+   "linea": "p1"
+  },
+  {
+   "w": "ya",
+   "from": 257,
+   "to": 261,
+   "linea": "p1"
+  },
+  {
+   "w": "tiene",
+   "from": 263,
+   "to": 272,
+   "linea": "p1"
+  },
+  {
+   "w": "el",
+   "from": 272,
+   "to": 274,
+   "linea": "p1"
+  },
+  {
+   "w": "móvil",
+   "from": 276,
+   "to": 286,
+   "linea": "p1"
+  },
+  {
+   "w": "en",
+   "from": 287,
+   "to": 288,
+   "linea": "p1"
+  },
+  {
+   "w": "la",
+   "from": 291,
+   "to": 293,
+   "linea": "p1"
+  },
+  {
+   "w": "mano",
+   "from": 295,
+   "to": 301,
+   "linea": "p1"
+  },
+  {
+   "w": "para",
+   "from": 302,
+   "to": 308,
+   "linea": "p1"
+  },
+  {
+   "w": "pagar.",
+   "from": 309,
+   "to": 321,
+   "linea": "p1"
+  },
+  {
+   "w": "Dos:",
+   "from": 342,
+   "to": 348,
+   "linea": "p2"
+  },
+  {
+   "w": "en",
+   "from": 351,
+   "to": 353,
+   "linea": "p2"
+  },
+  {
+   "w": "la",
+   "from": 354,
+   "to": 356,
+   "linea": "p2"
+  },
+  {
+   "w": "mesa.",
+   "from": 357,
+   "to": 368,
+   "linea": "p2"
+  },
+  {
+   "w": "Mientras",
+   "from": 376,
+   "to": 388,
+   "linea": "p2"
+  },
+  {
+   "w": "espera",
+   "from": 389,
+   "to": 399,
+   "linea": "p2"
+  },
+  {
+   "w": "la",
+   "from": 401,
+   "to": 403,
+   "linea": "p2"
+  },
+  {
+   "w": "cuenta,",
+   "from": 405,
+   "to": 416,
+   "linea": "p2"
+  },
+  {
+   "w": "tiene",
+   "from": 421,
+   "to": 428,
+   "linea": "p2"
+  },
+  {
+   "w": "tiempo…",
+   "from": 428,
+   "to": 443,
+   "linea": "p2"
+  },
+  {
+   "w": "y",
+   "from": 444,
+   "to": 468,
+   "linea": "p2"
+  },
+  {
+   "w": "curiosidad.",
+   "from": 468,
+   "to": 469,
+   "linea": "p2"
+  },
+  {
+   "w": "Tres:",
+   "from": 488,
+   "to": 497,
+   "linea": "p3"
+  },
+  {
+   "w": "en",
+   "from": 498,
+   "to": 500,
+   "linea": "p3"
+  },
+  {
+   "w": "la",
+   "from": 502,
+   "to": 504,
+   "linea": "p3"
+  },
+  {
+   "w": "barra",
+   "from": 505,
+   "to": 513,
+   "linea": "p3"
+  },
+  {
+   "w": "o",
+   "from": 516,
+   "to": 519,
+   "linea": "p3"
+  },
+  {
+   "w": "el",
+   "from": 520,
+   "to": 521,
+   "linea": "p3"
+  },
+  {
+   "w": "mostrador,",
+   "from": 522,
+   "to": 539,
+   "linea": "p3"
+  },
+  {
+   "w": "a",
+   "from": 541,
+   "to": 543,
+   "linea": "p3"
+  },
+  {
+   "w": "la",
+   "from": 544,
+   "to": 546,
+   "linea": "p3"
+  },
+  {
+   "w": "vista.",
+   "from": 546,
+   "to": 558,
+   "linea": "p3"
+  },
+  {
+   "w": "Nunca",
+   "from": 567,
+   "to": 578,
+   "linea": "p3"
+  },
+  {
+   "w": "escondida",
+   "from": 579,
+   "to": 594,
+   "linea": "p3"
+  },
+  {
+   "w": "detrás",
+   "from": 596,
+   "to": 607,
+   "linea": "p3"
+  },
+  {
+   "w": "de",
+   "from": 608,
+   "to": 609,
+   "linea": "p3"
+  },
+  {
+   "w": "otras",
+   "from": 610,
+   "to": 618,
+   "linea": "p3"
+  },
+  {
+   "w": "cosas.",
+   "from": 620,
+   "to": 632,
+   "linea": "p3"
+  },
+  {
+   "w": "Cuatro:",
+   "from": 653,
+   "to": 663,
+   "linea": "p4"
+  },
+  {
+   "w": "junto",
+   "from": 666,
+   "to": 675,
+   "linea": "p4"
+  },
+  {
+   "w": "a",
+   "from": 676,
+   "to": 678,
+   "linea": "p4"
+  },
+  {
+   "w": "la",
+   "from": 678,
+   "to": 680,
+   "linea": "p4"
+  },
+  {
+   "w": "puerta,",
+   "from": 681,
+   "to": 693,
+   "linea": "p4"
+  },
+  {
+   "w": "al",
+   "from": 696,
+   "to": 699,
+   "linea": "p4"
+  },
+  {
+   "w": "salir.",
+   "from": 700,
+   "to": 716,
+   "linea": "p4"
+  },
+  {
+   "w": "Es",
+   "from": 720,
+   "to": 724,
+   "linea": "p4"
+  },
+  {
+   "w": "lo",
+   "from": 726,
+   "to": 728,
+   "linea": "p4"
+  },
+  {
+   "w": "último",
+   "from": 730,
+   "to": 743,
+   "linea": "p4"
+  },
+  {
+   "w": "que",
+   "from": 744,
+   "to": 747,
+   "linea": "p4"
+  },
+  {
+   "w": "ve",
+   "from": 748,
+   "to": 751,
+   "linea": "p4"
+  },
+  {
+   "w": "el",
+   "from": 752,
+   "to": 753,
+   "linea": "p4"
+  },
+  {
+   "w": "cliente.",
+   "from": 755,
+   "to": 771,
+   "linea": "p4"
+  },
+  {
+   "w": "Y",
+   "from": 792,
+   "to": 794,
+   "linea": "consejo"
+  },
+  {
+   "w": "un",
+   "from": 794,
+   "to": 797,
+   "linea": "consejo"
+  },
+  {
+   "w": "consejo:",
+   "from": 798,
+   "to": 816,
+   "linea": "consejo"
+  },
+  {
+   "w": "al",
+   "from": 819,
+   "to": 821,
+   "linea": "consejo"
+  },
+  {
+   "w": "señalarla,",
+   "from": 823,
+   "to": 842,
+   "linea": "consejo"
+  },
+  {
+   "w": "di",
+   "from": 845,
+   "to": 848,
+   "linea": "consejo"
+  },
+  {
+   "w": "solo",
+   "from": 849,
+   "to": 856,
+   "linea": "consejo"
+  },
+  {
+   "w": "«un",
+   "from": 856,
+   "to": 859,
+   "linea": "consejo"
+  },
+  {
+   "w": "toque",
+   "from": 860,
+   "to": 873,
+   "linea": "consejo"
+  },
+  {
+   "w": "y",
+   "from": 874,
+   "to": 876,
+   "linea": "consejo"
+  },
+  {
+   "w": "ya",
+   "from": 876,
+   "to": 882,
+   "linea": "consejo"
+  },
+  {
+   "w": "está».",
+   "from": 883,
+   "to": 893,
+   "linea": "consejo"
+  },
+  {
+   "w": "Mejor",
+   "from": 902,
+   "to": 912,
+   "linea": "consejo"
+  },
+  {
+   "w": "una",
+   "from": 913,
+   "to": 917,
+   "linea": "consejo"
+  },
+  {
+   "w": "frase",
+   "from": 918,
+   "to": 927,
+   "linea": "consejo"
+  },
+  {
+   "w": "corta",
+   "from": 928,
+   "to": 938,
+   "linea": "consejo"
+  },
+  {
+   "w": "que",
+   "from": 939,
+   "to": 942,
+   "linea": "consejo"
+  },
+  {
+   "w": "una",
+   "from": 943,
+   "to": 947,
+   "linea": "consejo"
+  },
+  {
+   "w": "explicación",
+   "from": 948,
+   "to": 968,
+   "linea": "consejo"
+  },
+  {
+   "w": "larga.",
+   "from": 971,
+   "to": 980,
+   "linea": "consejo"
+  },
+  {
+   "w": "¿En",
+   "from": 1002,
+   "to": 1005,
+   "linea": "pregunta"
+  },
+  {
+   "w": "qué",
+   "from": 1006,
+   "to": 1009,
+   "linea": "pregunta"
+  },
+  {
+   "w": "sitio",
+   "from": 1011,
+   "to": 1019,
+   "linea": "pregunta"
+  },
+  {
+   "w": "la",
+   "from": 1019,
+   "to": 1022,
+   "linea": "pregunta"
+  },
+  {
+   "w": "pondrías",
+   "from": 1023,
+   "to": 1038,
+   "linea": "pregunta"
+  },
+  {
+   "w": "tú?",
+   "from": 1040,
+   "to": 1047,
+   "linea": "pregunta"
+  },
+  {
+   "w": "Te",
+   "from": 1051,
+   "to": 1055,
+   "linea": "pregunta"
+  },
+  {
+   "w": "leo",
+   "from": 1056,
+   "to": 1061,
+   "linea": "pregunta"
+  },
+  {
+   "w": "en",
+   "from": 1063,
+   "to": 1065,
+   "linea": "pregunta"
+  },
+  {
+   "w": "comentarios.",
+   "from": 1066,
+   "to": 1086,
+   "linea": "pregunta"
+  },
+  {
+   "w": "¿Quieres",
+   "from": 1111,
+   "to": 1119,
+   "linea": "cta"
+  },
+  {
+   "w": "la",
+   "from": 1122,
+   "to": 1124,
+   "linea": "cta"
+  },
+  {
+   "w": "tuya",
+   "from": 1125,
+   "to": 1133,
+   "linea": "cta"
+  },
+  {
+   "w": "en",
+   "from": 1134,
+   "to": 1136,
+   "linea": "cta"
+  },
+  {
+   "w": "tu",
+   "from": 1137,
+   "to": 1139,
+   "linea": "cta"
+  },
+  {
+   "w": "negocio?",
+   "from": 1142,
+   "to": 1157,
+   "linea": "cta"
+  },
+  {
+   "w": "Escríbenos:",
+   "from": 1162,
+   "to": 1182,
+   "linea": "cta"
+  },
+  {
+   "w": "el",
+   "from": 1185,
+   "to": 1189,
+   "linea": "cta"
+  },
+  {
+   "w": "número",
+   "from": 1190,
+   "to": 1200,
+   "linea": "cta"
+  },
+  {
+   "w": "está",
+   "from": 1201,
+   "to": 1209,
+   "linea": "cta"
+  },
+  {
+   "w": "en",
+   "from": 1209,
+   "to": 1211,
+   "linea": "cta"
+  },
+  {
+   "w": "pantalla.",
+   "from": 1211,
+   "to": 1230,
+   "linea": "cta"
+  },
+  {
+   "w": "Y",
+   "from": 1253,
+   "to": 1254,
+   "linea": "like"
+  },
+  {
+   "w": "dale",
+   "from": 1255,
+   "to": 1264,
+   "linea": "like"
+  },
+  {
+   "w": "like",
+   "from": 1267,
+   "to": 1276,
+   "linea": "like"
+  },
+  {
+   "w": "y",
+   "from": 1277,
+   "to": 1279,
+   "linea": "like"
+  },
+  {
+   "w": "síguenos",
+   "from": 1279,
+   "to": 1293,
+   "linea": "like"
+  },
+  {
+   "w": "si",
+   "from": 1295,
+   "to": 1297,
+   "linea": "like"
+  },
+  {
+   "w": "te",
+   "from": 1299,
+   "to": 1301,
+   "linea": "like"
+  },
+  {
+   "w": "gustan",
+   "from": 1302,
+   "to": 1313,
+   "linea": "like"
+  },
+  {
+   "w": "nuestros",
+   "from": 1315,
+   "to": 1324,
+   "linea": "like"
+  },
+  {
+   "w": "vídeos.",
+   "from": 1326,
+   "to": 1339,
+   "linea": "like"
+  }
+ ]
+}

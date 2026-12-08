@@ -1,0 +1,879 @@
+{
+ "fps": 30,
+ "total": 1350,
+ "escenas": [
+  {
+   "id": "gancho",
+   "from": 0,
+   "dur": 164
+  },
+  {
+   "id": "q1",
+   "from": 164,
+   "dur": 181
+  },
+  {
+   "id": "q2",
+   "from": 345,
+   "dur": 217
+  },
+  {
+   "id": "q3",
+   "from": 562,
+   "dur": 253
+  },
+  {
+   "id": "q4",
+   "from": 815,
+   "dur": 154
+  },
+  {
+   "id": "pregunta",
+   "from": 969,
+   "dur": 125
+  },
+  {
+   "id": "cta",
+   "from": 1094,
+   "dur": 128
+  },
+  {
+   "id": "like",
+   "from": 1222,
+   "dur": 128
+  }
+ ],
+ "eventos": [
+  {
+   "escena": "gancho",
+   "linea": "gancho",
+   "tipo": "golpe",
+   "k": 0,
+   "f": 26
+  },
+  {
+   "escena": "gancho",
+   "linea": "gancho",
+   "tipo": "r",
+   "k": 0,
+   "f": 137
+  },
+  {
+   "escena": "q1",
+   "linea": "q1",
+   "tipo": "respuesta",
+   "k": 0,
+   "f": 225
+  },
+  {
+   "escena": "q2",
+   "linea": "q2",
+   "tipo": "respuesta",
+   "k": 0,
+   "f": 403
+  },
+  {
+   "escena": "q3",
+   "linea": "q3",
+   "tipo": "respuesta",
+   "k": 0,
+   "f": 603
+  },
+  {
+   "escena": "q4",
+   "linea": "q4",
+   "tipo": "respuesta",
+   "k": 0,
+   "f": 848
+  },
+  {
+   "escena": "pregunta",
+   "linea": "pregunta",
+   "tipo": "p",
+   "k": 0,
+   "f": 990
+  },
+  {
+   "escena": "cta",
+   "linea": "cta",
+   "tipo": "tarjeta",
+   "k": 0,
+   "f": 1111
+  },
+  {
+   "escena": "cta",
+   "linea": "cta",
+   "tipo": "telefono",
+   "k": 0,
+   "f": 1176
+  },
+  {
+   "escena": "like",
+   "linea": "like",
+   "tipo": "like",
+   "k": 0,
+   "f": 1238
+  },
+  {
+   "escena": "like",
+   "linea": "like",
+   "tipo": "sigue",
+   "k": 0,
+   "f": 1252
+  }
+ ],
+ "lineas": [
+  {
+   "id": "gancho",
+   "escena": "gancho",
+   "from": 4,
+   "to": 154
+  },
+  {
+   "id": "q1",
+   "escena": "q1",
+   "from": 168,
+   "to": 335
+  },
+  {
+   "id": "q2",
+   "escena": "q2",
+   "from": 349,
+   "to": 552
+  },
+  {
+   "id": "q3",
+   "escena": "q3",
+   "from": 565,
+   "to": 805
+  },
+  {
+   "id": "q4",
+   "escena": "q4",
+   "from": 819,
+   "to": 959
+  },
+  {
+   "id": "pregunta",
+   "escena": "pregunta",
+   "from": 973,
+   "to": 1081
+  },
+  {
+   "id": "cta",
+   "escena": "cta",
+   "from": 1098,
+   "to": 1212
+  },
+  {
+   "id": "like",
+   "escena": "like",
+   "from": 1225,
+   "to": 1311
+  }
+ ],
+ "palabras": [
+  {
+   "w": "Lo",
+   "from": 5,
+   "to": 7,
+   "linea": "gancho"
+  },
+  {
+   "w": "que",
+   "from": 8,
+   "to": 10,
+   "linea": "gancho"
+  },
+  {
+   "w": "más",
+   "from": 11,
+   "to": 18,
+   "linea": "gancho"
+  },
+  {
+   "w": "nos",
+   "from": 20,
+   "to": 24,
+   "linea": "gancho"
+  },
+  {
+   "w": "preguntáis",
+   "from": 26,
+   "to": 45,
+   "linea": "gancho"
+  },
+  {
+   "w": "sobre",
+   "from": 46,
+   "to": 51,
+   "linea": "gancho"
+  },
+  {
+   "w": "las",
+   "from": 53,
+   "to": 56,
+   "linea": "gancho"
+  },
+  {
+   "w": "tarjetas",
+   "from": 57,
+   "to": 72,
+   "linea": "gancho"
+  },
+  {
+   "w": "NFC",
+   "from": 73,
+   "to": 86,
+   "linea": "gancho"
+  },
+  {
+   "w": "de",
+   "from": 88,
+   "to": 91,
+   "linea": "gancho"
+  },
+  {
+   "w": "reseñas.",
+   "from": 91,
+   "to": 108,
+   "linea": "gancho"
+  },
+  {
+   "w": "Respuestas",
+   "from": 120,
+   "to": 136,
+   "linea": "gancho"
+  },
+  {
+   "w": "rápidas.",
+   "from": 137,
+   "to": 152,
+   "linea": "gancho"
+  },
+  {
+   "w": "¿Necesita",
+   "from": 168,
+   "to": 182,
+   "linea": "q1"
+  },
+  {
+   "w": "pilas",
+   "from": 183,
+   "to": 195,
+   "linea": "q1"
+  },
+  {
+   "w": "o",
+   "from": 197,
+   "to": 199,
+   "linea": "q1"
+  },
+  {
+   "w": "enchufe?",
+   "from": 200,
+   "to": 216,
+   "linea": "q1"
+  },
+  {
+   "w": "No.",
+   "from": 225,
+   "to": 231,
+   "linea": "q1"
+  },
+  {
+   "w": "El",
+   "from": 242,
+   "to": 245,
+   "linea": "q1"
+  },
+  {
+   "w": "chip",
+   "from": 246,
+   "to": 254,
+   "linea": "q1"
+  },
+  {
+   "w": "recibe",
+   "from": 255,
+   "to": 265,
+   "linea": "q1"
+  },
+  {
+   "w": "la",
+   "from": 266,
+   "to": 268,
+   "linea": "q1"
+  },
+  {
+   "w": "energía",
+   "from": 268,
+   "to": 281,
+   "linea": "q1"
+  },
+  {
+   "w": "del",
+   "from": 282,
+   "to": 285,
+   "linea": "q1"
+  },
+  {
+   "w": "propio",
+   "from": 285,
+   "to": 296,
+   "linea": "q1"
+  },
+  {
+   "w": "móvil",
+   "from": 297,
+   "to": 306,
+   "linea": "q1"
+  },
+  {
+   "w": "cuando",
+   "from": 308,
+   "to": 315,
+   "linea": "q1"
+  },
+  {
+   "w": "lo",
+   "from": 316,
+   "to": 318,
+   "linea": "q1"
+  },
+  {
+   "w": "acercas.",
+   "from": 319,
+   "to": 333,
+   "linea": "q1"
+  },
+  {
+   "w": "¿A",
+   "from": 349,
+   "to": 350,
+   "linea": "q2"
+  },
+  {
+   "w": "qué",
+   "from": 350,
+   "to": 354,
+   "linea": "q2"
+  },
+  {
+   "w": "distancia",
+   "from": 355,
+   "to": 368,
+   "linea": "q2"
+  },
+  {
+   "w": "funciona?",
+   "from": 369,
+   "to": 388,
+   "linea": "q2"
+  },
+  {
+   "w": "Muy",
+   "from": 395,
+   "to": 402,
+   "linea": "q2"
+  },
+  {
+   "w": "cerca:",
+   "from": 403,
+   "to": 414,
+   "linea": "q2"
+  },
+  {
+   "w": "unos",
+   "from": 420,
+   "to": 427,
+   "linea": "q2"
+  },
+  {
+   "w": "pocos",
+   "from": 429,
+   "to": 437,
+   "linea": "q2"
+  },
+  {
+   "w": "centímetros.",
+   "from": 439,
+   "to": 459,
+   "linea": "q2"
+  },
+  {
+   "w": "Por",
+   "from": 469,
+   "to": 472,
+   "linea": "q2"
+  },
+  {
+   "w": "eso",
+   "from": 473,
+   "to": 479,
+   "linea": "q2"
+  },
+  {
+   "w": "hay",
+   "from": 481,
+   "to": 485,
+   "linea": "q2"
+  },
+  {
+   "w": "que",
+   "from": 487,
+   "to": 489,
+   "linea": "q2"
+  },
+  {
+   "w": "acercar",
+   "from": 490,
+   "to": 504,
+   "linea": "q2"
+  },
+  {
+   "w": "el",
+   "from": 505,
+   "to": 507,
+   "linea": "q2"
+  },
+  {
+   "w": "móvil",
+   "from": 508,
+   "to": 516,
+   "linea": "q2"
+  },
+  {
+   "w": "casi",
+   "from": 517,
+   "to": 526,
+   "linea": "q2"
+  },
+  {
+   "w": "hasta",
+   "from": 527,
+   "to": 534,
+   "linea": "q2"
+  },
+  {
+   "w": "tocarla.",
+   "from": 535,
+   "to": 551,
+   "linea": "q2"
+  },
+  {
+   "w": "¿Funciona",
+   "from": 565,
+   "to": 578,
+   "linea": "q3"
+  },
+  {
+   "w": "con",
+   "from": 579,
+   "to": 583,
+   "linea": "q3"
+  },
+  {
+   "w": "iPhone?",
+   "from": 585,
+   "to": 597,
+   "linea": "q3"
+  },
+  {
+   "w": "Sí:",
+   "from": 603,
+   "to": 611,
+   "linea": "q3"
+  },
+  {
+   "w": "desde",
+   "from": 615,
+   "to": 623,
+   "linea": "q3"
+  },
+  {
+   "w": "el",
+   "from": 623,
+   "to": 627,
+   "linea": "q3"
+  },
+  {
+   "w": "iPhone",
+   "from": 627,
+   "to": 634,
+   "linea": "q3"
+  },
+  {
+   "w": "XS",
+   "from": 635,
+   "to": 649,
+   "linea": "q3"
+  },
+  {
+   "w": "se",
+   "from": 650,
+   "to": 654,
+   "linea": "q3"
+  },
+  {
+   "w": "lee",
+   "from": 655,
+   "to": 661,
+   "linea": "q3"
+  },
+  {
+   "w": "sin",
+   "from": 662,
+   "to": 667,
+   "linea": "q3"
+  },
+  {
+   "w": "abrir",
+   "from": 669,
+   "to": 676,
+   "linea": "q3"
+  },
+  {
+   "w": "ninguna",
+   "from": 678,
+   "to": 689,
+   "linea": "q3"
+  },
+  {
+   "w": "aplicación.",
+   "from": 690,
+   "to": 711,
+   "linea": "q3"
+  },
+  {
+   "w": "Y",
+   "from": 722,
+   "to": 728,
+   "linea": "q3"
+  },
+  {
+   "w": "en",
+   "from": 729,
+   "to": 731,
+   "linea": "q3"
+  },
+  {
+   "w": "Android,",
+   "from": 732,
+   "to": 743,
+   "linea": "q3"
+  },
+  {
+   "w": "basta",
+   "from": 746,
+   "to": 755,
+   "linea": "q3"
+  },
+  {
+   "w": "con",
+   "from": 756,
+   "to": 761,
+   "linea": "q3"
+  },
+  {
+   "w": "tener",
+   "from": 762,
+   "to": 772,
+   "linea": "q3"
+  },
+  {
+   "w": "el",
+   "from": 773,
+   "to": 775,
+   "linea": "q3"
+  },
+  {
+   "w": "NFC",
+   "from": 775,
+   "to": 787,
+   "linea": "q3"
+  },
+  {
+   "w": "activado.",
+   "from": 787,
+   "to": 803,
+   "linea": "q3"
+  },
+  {
+   "w": "¿Adónde",
+   "from": 819,
+   "to": 828,
+   "linea": "q4"
+  },
+  {
+   "w": "lleva?",
+   "from": 829,
+   "to": 839,
+   "linea": "q4"
+  },
+  {
+   "w": "Directamente",
+   "from": 848,
+   "to": 869,
+   "linea": "q4"
+  },
+  {
+   "w": "a",
+   "from": 870,
+   "to": 872,
+   "linea": "q4"
+  },
+  {
+   "w": "la",
+   "from": 872,
+   "to": 874,
+   "linea": "q4"
+  },
+  {
+   "w": "página",
+   "from": 875,
+   "to": 888,
+   "linea": "q4"
+  },
+  {
+   "w": "para",
+   "from": 889,
+   "to": 893,
+   "linea": "q4"
+  },
+  {
+   "w": "dejar",
+   "from": 895,
+   "to": 905,
+   "linea": "q4"
+  },
+  {
+   "w": "una",
+   "from": 906,
+   "to": 910,
+   "linea": "q4"
+  },
+  {
+   "w": "reseña",
+   "from": 911,
+   "to": 924,
+   "linea": "q4"
+  },
+  {
+   "w": "de",
+   "from": 926,
+   "to": 928,
+   "linea": "q4"
+  },
+  {
+   "w": "tu",
+   "from": 929,
+   "to": 931,
+   "linea": "q4"
+  },
+  {
+   "w": "negocio",
+   "from": 933,
+   "to": 943,
+   "linea": "q4"
+  },
+  {
+   "w": "en",
+   "from": 943,
+   "to": 945,
+   "linea": "q4"
+  },
+  {
+   "w": "Google.",
+   "from": 948,
+   "to": 958,
+   "linea": "q4"
+  },
+  {
+   "w": "¿Tienes",
+   "from": 973,
+   "to": 981,
+   "linea": "pregunta"
+  },
+  {
+   "w": "otra",
+   "from": 982,
+   "to": 989,
+   "linea": "pregunta"
+  },
+  {
+   "w": "pregunta?",
+   "from": 990,
+   "to": 1007,
+   "linea": "pregunta"
+  },
+  {
+   "w": "Déjala",
+   "from": 1016,
+   "to": 1028,
+   "linea": "pregunta"
+  },
+  {
+   "w": "en",
+   "from": 1029,
+   "to": 1031,
+   "linea": "pregunta"
+  },
+  {
+   "w": "comentarios",
+   "from": 1032,
+   "to": 1051,
+   "linea": "pregunta"
+  },
+  {
+   "w": "y",
+   "from": 1052,
+   "to": 1054,
+   "linea": "pregunta"
+  },
+  {
+   "w": "te",
+   "from": 1055,
+   "to": 1059,
+   "linea": "pregunta"
+  },
+  {
+   "w": "respondemos.",
+   "from": 1059,
+   "to": 1078,
+   "linea": "pregunta"
+  },
+  {
+   "w": "¿Quieres",
+   "from": 1098,
+   "to": 1106,
+   "linea": "cta"
+  },
+  {
+   "w": "la",
+   "from": 1107,
+   "to": 1109,
+   "linea": "cta"
+  },
+  {
+   "w": "tuya",
+   "from": 1111,
+   "to": 1119,
+   "linea": "cta"
+  },
+  {
+   "w": "en",
+   "from": 1121,
+   "to": 1123,
+   "linea": "cta"
+  },
+  {
+   "w": "tu",
+   "from": 1124,
+   "to": 1126,
+   "linea": "cta"
+  },
+  {
+   "w": "negocio?",
+   "from": 1127,
+   "to": 1141,
+   "linea": "cta"
+  },
+  {
+   "w": "Escríbenos:",
+   "from": 1148,
+   "to": 1166,
+   "linea": "cta"
+  },
+  {
+   "w": "el",
+   "from": 1172,
+   "to": 1175,
+   "linea": "cta"
+  },
+  {
+   "w": "número",
+   "from": 1176,
+   "to": 1184,
+   "linea": "cta"
+  },
+  {
+   "w": "está",
+   "from": 1185,
+   "to": 1191,
+   "linea": "cta"
+  },
+  {
+   "w": "en",
+   "from": 1192,
+   "to": 1194,
+   "linea": "cta"
+  },
+  {
+   "w": "pantalla.",
+   "from": 1195,
+   "to": 1210,
+   "linea": "cta"
+  },
+  {
+   "w": "Y",
+   "from": 1225,
+   "to": 1227,
+   "linea": "like"
+  },
+  {
+   "w": "dale",
+   "from": 1228,
+   "to": 1235,
+   "linea": "like"
+  },
+  {
+   "w": "like",
+   "from": 1238,
+   "to": 1247,
+   "linea": "like"
+  },
+  {
+   "w": "y",
+   "from": 1249,
+   "to": 1251,
+   "linea": "like"
+  },
+  {
+   "w": "síguenos",
+   "from": 1252,
+   "to": 1265,
+   "linea": "like"
+  },
+  {
+   "w": "si",
+   "from": 1266,
+   "to": 1269,
+   "linea": "like"
+  },
+  {
+   "w": "te",
+   "from": 1270,
+   "to": 1274,
+   "linea": "like"
+  },
+  {
+   "w": "gustan",
+   "from": 1274,
+   "to": 1284,
+   "linea": "like"
+  },
+  {
+   "w": "nuestros",
+   "from": 1284,
+   "to": 1294,
+   "linea": "like"
+  },
+  {
+   "w": "vídeos.",
+   "from": 1295,
+   "to": 1309,
+   "linea": "like"
+  }
+ ]
+}

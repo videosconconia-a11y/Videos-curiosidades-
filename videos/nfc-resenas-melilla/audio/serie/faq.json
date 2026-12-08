@@ -1,0 +1,205 @@
+{
+ "titulo": "PREGUNTAS FRECUENTES",
+ "voz": "ef_dora",
+ "velocidad": 0.98,
+ "musica": {
+  "estilo": "pop",
+  "bpm": 100,
+  "volumen": 0.5
+ },
+ "tema": {
+  "fondo": [
+   "#D8F3EC",
+   "#1D3557"
+  ],
+  "tinta": "#1D3557",
+  "claro": "#FFFFFF",
+  "acento": "#06A77D",
+  "acento2": "#FFB703",
+  "titulo": "bungee",
+  "texto": "spacegrotesk",
+  "decor": "limpio",
+  "entrada": "barrido",
+  "subs": "pastilla",
+  "camara": 0.8
+ },
+ "lineas": [
+  {
+   "id": "gancho",
+   "escena": "gancho",
+   "voz": "Lo que más nos preguntáis sobre las tarjetas NFC de reseñas. Respuestas rápidas.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "golpe",
+     "en": "preguntais",
+     "sfx": "impacto"
+    },
+    {
+     "tipo": "r",
+     "en": "rapidas",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "gancho",
+    "enfasis": [
+     "preguntais",
+     "rapidas"
+    ],
+    "emoji": "❓"
+   }
+  },
+  {
+   "id": "q1",
+   "escena": "q1",
+   "voz": "¿Necesita pilas o enchufe? No. El chip recibe la energía del propio móvil cuando lo acercas.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "respuesta",
+     "en": "no",
+     "sfx": "burbuja"
+    }
+   ],
+   "v": {
+    "layout": "pregunta",
+    "n": "1",
+    "q": "¿Necesita pilas o enchufe?",
+    "a": "No. La energía la pone el móvil",
+    "emoji": "🔋"
+   }
+  },
+  {
+   "id": "q2",
+   "escena": "q2",
+   "voz": "¿A qué distancia funciona? Muy cerca: unos pocos centímetros. Por eso hay que acercar el móvil casi hasta tocarla.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "respuesta",
+     "en": "cerca",
+     "sfx": "burbuja"
+    }
+   ],
+   "v": {
+    "layout": "pregunta",
+    "n": "2",
+    "q": "¿A qué distancia funciona?",
+    "a": "A pocos centímetros",
+    "emoji": "📏"
+   }
+  },
+  {
+   "id": "q3",
+   "escena": "q3",
+   "voz": "¿Funciona con iPhone? Sí: desde el iPhone XS se lee sin abrir ninguna aplicación. Y en Android, basta con tener el NFC activado.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "respuesta",
+     "en": "si",
+     "sfx": "burbuja"
+    }
+   ],
+   "v": {
+    "layout": "pregunta",
+    "n": "3",
+    "q": "¿Funciona con iPhone?",
+    "a": "Sí, desde el XS. Y en Android con NFC activado",
+    "emoji": "📱"
+   }
+  },
+  {
+   "id": "q4",
+   "escena": "q4",
+   "voz": "¿Adónde lleva? Directamente a la página para dejar una reseña de tu negocio en Google.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "respuesta",
+     "en": "directamente",
+     "sfx": "burbuja"
+    }
+   ],
+   "v": {
+    "layout": "pregunta",
+    "n": "4",
+    "q": "¿Adónde lleva?",
+    "a": "A la página de reseñas de tu negocio",
+    "emoji": "⭐"
+   }
+  },
+  {
+   "id": "pregunta",
+   "escena": "pregunta",
+   "voz": "¿Tienes otra pregunta? Déjala en comentarios y te respondemos.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "p",
+     "en": "pregunta",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "gancho",
+    "enfasis": [
+     "pregunta"
+    ],
+    "emoji": "💬"
+   }
+  },
+  {
+   "id": "cta",
+   "escena": "cta",
+   "voz": "¿Quieres la tuya en tu negocio? Escríbenos: el número está en pantalla.",
+   "pausa": 0.25,
+   "extra": 0.25,
+   "eventos": [
+    {
+     "tipo": "tarjeta",
+     "en": "tuya",
+     "sfx": "impacto"
+    },
+    {
+     "tipo": "telefono",
+     "en": "numero",
+     "sfx": "whoosh"
+    }
+   ],
+   "v": {
+    "layout": "cta",
+    "titulo": "¿QUIERES LA TUYA?"
+   }
+  },
+  {
+   "id": "like",
+   "escena": "like",
+   "voz": "Y dale like y síguenos si te gustan nuestros vídeos.",
+   "pausa": 0.2,
+   "extra": 1.3,
+   "eventos": [
+    {
+     "tipo": "like",
+     "en": "like",
+     "sfx": "like"
+    },
+    {
+     "tipo": "sigue",
+     "en": "siguenos",
+     "sfx": "sigue"
+    }
+   ],
+   "v": {
+    "layout": "like"
+   }
+  }
+ ]
+}

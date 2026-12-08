@@ -1,0 +1,260 @@
+{
+ "titulo": "NIVEL DESBLOQUEADO",
+ "voz": "em_alex",
+ "velocidad": 1.0,
+ "musica": {
+  "estilo": "chip",
+  "bpm": 140,
+  "volumen": 0.45
+ },
+ "tema": {
+  "fondo": [
+   "#0B0E2A",
+   "#1A0B3D"
+  ],
+  "tinta": "#FFFFFF",
+  "claro": "#FFFFFF",
+  "acento": "#FFE600",
+  "acento2": "#00F0FF",
+  "titulo": "pressstart",
+  "texto": "pressstart",
+  "decor": "pixel",
+  "entrada": "pixel",
+  "subs": "pixel",
+  "camara": 0.5
+ },
+ "lineas": [
+  {
+   "id": "gancho",
+   "escena": "gancho",
+   "voz": "Nivel uno: conseguir reseñas en Google. Dificultad… ¡imposible!",
+   "pausa": 0.15,
+   "extra": 0.55,
+   "eventos": [
+    {
+     "tipo": "golpe",
+     "en": "nivel",
+     "sfx": "moneda"
+    },
+    {
+     "tipo": "dificultad",
+     "en": "imposible",
+     "sfx": "error"
+    }
+   ],
+   "v": {
+    "layout": "hud",
+    "titulo": "NIVEL 1",
+    "texto": "CONSEGUIR RESEÑAS",
+    "sprite": "🏪",
+    "modo": "inicio"
+   }
+  },
+  {
+   "id": "e1",
+   "escena": "e1",
+   "voz": "Primer enemigo: el «ya si eso luego». El cliente quiere dejarla… pero se le olvida.",
+   "pausa": 0.15,
+   "extra": 0.55,
+   "eventos": [
+    {
+     "tipo": "aparece",
+     "en": "enemigo",
+     "sfx": "laser"
+    },
+    {
+     "tipo": "golpe",
+     "en": "olvida",
+     "sfx": "error"
+    }
+   ],
+   "v": {
+    "layout": "hud",
+    "titulo": "ENEMIGO 1",
+    "texto": "«YA SI ESO LUEGO»",
+    "sprite": "👻",
+    "modo": "enemigo"
+   }
+  },
+  {
+   "id": "e2",
+   "escena": "e2",
+   "voz": "Segundo enemigo: el laberinto. Abrir Google, buscar el negocio, encontrar el botón…",
+   "pausa": 0.15,
+   "extra": 0.55,
+   "eventos": [
+    {
+     "tipo": "aparece",
+     "en": "enemigo",
+     "sfx": "laser"
+    },
+    {
+     "tipo": "golpe",
+     "en": "boton",
+     "sfx": "error"
+    }
+   ],
+   "v": {
+    "layout": "hud",
+    "titulo": "ENEMIGO 2",
+    "texto": "EL LABERINTO",
+    "sprite": "🌀",
+    "modo": "laberinto"
+   }
+  },
+  {
+   "id": "power",
+   "escena": "power",
+   "voz": "¡Power-up! Tarjeta NFC de reseñas. El cliente acerca el móvil y aparece directamente la pantalla para valorar.",
+   "pausa": 0.15,
+   "extra": 0.55,
+   "eventos": [
+    {
+     "tipo": "power",
+     "en": "tarjeta",
+     "sfx": "moneda"
+    },
+    {
+     "tipo": "toque",
+     "en": "acerca",
+     "sfx": "toque"
+    }
+   ],
+   "v": {
+    "layout": "hud",
+    "titulo": "POWER-UP",
+    "texto": "TARJETA NFC",
+    "sprite": "tarjeta",
+    "modo": "power"
+   }
+  },
+  {
+   "id": "combo",
+   "escena": "combo",
+   "voz": "Combo: sin apps, sin buscar, sin pilas. Un toque y listo.",
+   "pausa": 0.15,
+   "extra": 0.55,
+   "eventos": [
+    {
+     "tipo": "combo",
+     "en": "apps",
+     "sfx": "moneda"
+    },
+    {
+     "tipo": "combo",
+     "en": "buscar",
+     "sfx": "moneda"
+    },
+    {
+     "tipo": "combo",
+     "en": "pilas",
+     "sfx": "moneda"
+    },
+    {
+     "tipo": "listo",
+     "en": "listo",
+     "sfx": "ding"
+    }
+   ],
+   "v": {
+    "layout": "hud",
+    "titulo": "COMBO x3",
+    "texto": "SIN APPS · SIN BUSCAR · SIN PILAS",
+    "sprite": "⭐",
+    "modo": "combo"
+   }
+  },
+  {
+   "id": "jefe",
+   "escena": "jefe",
+   "voz": "Jefe final: el cliente que no sabe qué escribir. Truco: que cuente en una frase lo que más le gustó.",
+   "pausa": 0.15,
+   "extra": 0.55,
+   "eventos": [
+    {
+     "tipo": "aparece",
+     "en": "jefe",
+     "sfx": "laser"
+    },
+    {
+     "tipo": "golpe",
+     "en": "truco",
+     "sfx": "moneda"
+    }
+   ],
+   "v": {
+    "layout": "hud",
+    "titulo": "JEFE FINAL",
+    "texto": "«NO SÉ QUÉ ESCRIBIR»",
+    "sprite": "🐲",
+    "modo": "jefe"
+   }
+  },
+  {
+   "id": "pregunta",
+   "escena": "pregunta",
+   "voz": "¿Qué nivel se te atraganta a ti en tu negocio? Comenta.",
+   "pausa": 0.15,
+   "extra": 0.55,
+   "eventos": [
+    {
+     "tipo": "n",
+     "en": "nivel",
+     "sfx": "moneda"
+    }
+   ],
+   "v": {
+    "layout": "gancho",
+    "enfasis": [
+     "nivel"
+    ],
+    "emoji": "🕹️"
+   }
+  },
+  {
+   "id": "cta",
+   "escena": "cta",
+   "voz": "Consigue tu power-up en Melilla. El número está en pantalla.",
+   "pausa": 0.25,
+   "extra": 0.55,
+   "eventos": [
+    {
+     "tipo": "tarjeta",
+     "en": "consigue",
+     "sfx": "impacto"
+    },
+    {
+     "tipo": "telefono",
+     "en": "numero",
+     "sfx": "whoosh"
+    }
+   ],
+   "v": {
+    "layout": "cta",
+    "titulo": "¡CONSIGUE TU POWER-UP!"
+   }
+  },
+  {
+   "id": "like",
+   "escena": "like",
+   "voz": "Y dale like y síguenos si te gustan nuestros vídeos.",
+   "pausa": 0.2,
+   "extra": 1.3,
+   "eventos": [
+    {
+     "tipo": "like",
+     "en": "like",
+     "sfx": "like"
+    },
+    {
+     "tipo": "sigue",
+     "en": "siguenos",
+     "sfx": "sigue"
+    }
+   ],
+   "v": {
+    "layout": "like"
+   }
+  }
+ ]
+}

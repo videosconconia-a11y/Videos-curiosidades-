@@ -1,0 +1,254 @@
+{
+ "titulo": "POV",
+ "voz": "em_alex",
+ "velocidad": 1.0,
+ "musica": {
+  "estilo": "trap",
+  "bpm": 140,
+  "volumen": 0.5
+ },
+ "tema": {
+  "fondo": [
+   "#0D0221",
+   "#26064F"
+  ],
+  "tinta": "#FFFFFF",
+  "claro": "#FFFFFF",
+  "acento": "#FF2E97",
+  "acento2": "#00E5FF",
+  "titulo": "bebas",
+  "texto": "spacegrotesk",
+  "decor": "neon",
+  "entrada": "corte",
+  "subs": "neon",
+  "camara": 1.2
+ },
+ "lineas": [
+  {
+   "id": "gancho",
+   "escena": "gancho",
+   "voz": "POV: acabas de cenar genial en Melilla… y en la mesa ves esta tarjeta.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "golpe",
+     "en": "pov",
+     "sfx": "impacto"
+    },
+    {
+     "tipo": "tarjeta",
+     "en": "tarjeta",
+     "sfx": "toque"
+    }
+   ],
+   "v": {
+    "layout": "pov",
+    "plano": "mesa",
+    "titulo": "POV"
+   }
+  },
+  {
+   "id": "s1",
+   "escena": "s1",
+   "voz": "La miras: «toca para calificar tu experiencia». Vale. Curiosidad.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "lee",
+     "en": "toca",
+     "sfx": "click"
+    },
+    {
+     "tipo": "vale",
+     "en": "vale",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "pov",
+    "plano": "cerca"
+   }
+  },
+  {
+   "id": "s2",
+   "escena": "s2",
+   "voz": "Acercas el móvil… y sin abrir nada, aparece la pantalla para dejar la reseña.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "toque",
+     "en": "acercas",
+     "sfx": "toque"
+    },
+    {
+     "tipo": "aparece",
+     "en": "aparece",
+     "sfx": "ding"
+    }
+   ],
+   "v": {
+    "layout": "pov",
+    "plano": "toque"
+   }
+  },
+  {
+   "id": "s3",
+   "escena": "s3",
+   "voz": "Cinco estrellas. Dos frases: «todo buenísimo, volveremos». Publicar. Menos de lo que tarda en llegar la cuenta.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "estrella",
+     "en": "cinco",
+     "sfx": "nota",
+     "n": 5,
+     "paso": 0.12
+    },
+    {
+     "tipo": "escribe",
+     "en": "frases",
+     "sfx": "click"
+    },
+    {
+     "tipo": "publicar",
+     "en": "publicar",
+     "sfx": "ding"
+    }
+   ],
+   "v": {
+    "layout": "pov",
+    "plano": "estrellas",
+    "texto": "Todo buenísimo, volveremos 🙌"
+   }
+  },
+  {
+   "id": "s4",
+   "escena": "s4",
+   "voz": "Y al día siguiente, el dueño te contesta dándote las gracias.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "respuesta",
+     "en": "contesta",
+     "sfx": "ding"
+    }
+   ],
+   "v": {
+    "layout": "pov",
+    "plano": "respuesta"
+   }
+  },
+  {
+   "id": "s5",
+   "escena": "s5",
+   "voz": "Tú te vas con buen sabor de boca… y el restaurante, con una reseña más.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "mas",
+     "en": "mas",
+     "sfx": "ding"
+    }
+   ],
+   "v": {
+    "layout": "pov",
+    "plano": "salida"
+   }
+  },
+  {
+   "id": "giro",
+   "escena": "giro",
+   "voz": "Ahora imagina esto… con cada cliente que entra en tu negocio.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "golpe",
+     "en": "imagina",
+     "sfx": "subida"
+    }
+   ],
+   "v": {
+    "layout": "gancho",
+    "enfasis": [
+     "cada",
+     "cliente"
+    ],
+    "emoji": "🤯"
+   }
+  },
+  {
+   "id": "pregunta",
+   "escena": "pregunta",
+   "voz": "¿Tú dejas reseñas cuando te gusta un sitio? Sí o no, en comentarios.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "p",
+     "en": "resenas",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "gancho",
+    "enfasis": [
+     "si",
+     "no"
+    ],
+    "emoji": "💬"
+   }
+  },
+  {
+   "id": "cta",
+   "escena": "cta",
+   "voz": "¿Quieres la tuya en tu negocio? Escríbenos: el número está en pantalla.",
+   "pausa": 0.25,
+   "extra": 0.25,
+   "eventos": [
+    {
+     "tipo": "tarjeta",
+     "en": "tuya",
+     "sfx": "impacto"
+    },
+    {
+     "tipo": "telefono",
+     "en": "numero",
+     "sfx": "whoosh"
+    }
+   ],
+   "v": {
+    "layout": "cta",
+    "titulo": "¿QUIERES LA TUYA?"
+   }
+  },
+  {
+   "id": "like",
+   "escena": "like",
+   "voz": "Y dale like y síguenos si te gustan nuestros vídeos.",
+   "pausa": 0.2,
+   "extra": 1.3,
+   "eventos": [
+    {
+     "tipo": "like",
+     "en": "like",
+     "sfx": "like"
+    },
+    {
+     "tipo": "sigue",
+     "en": "siguenos",
+     "sfx": "sigue"
+    }
+   ],
+   "v": {
+    "layout": "like"
+   }
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "titulo": "¿DÓNDE LA PONGO?",
+ "voz": "em_santa",
+ "velocidad": 0.95,
+ "musica": {
+  "estilo": "techno",
+  "bpm": 122,
+  "volumen": 0.45
+ },
+ "tema": {
+  "fondo": [
+   "#EDE7FF",
+   "#2D1B69"
+  ],
+  "tinta": "#2D1B69",
+  "claro": "#FFFFFF",
+  "acento": "#7B2FF7",
+  "acento2": "#00C9A7",
+  "titulo": "archivo",
+  "texto": "archivo",
+  "decor": "iso",
+  "entrada": "zoom",
+  "subs": "caja",
+  "camara": 1
+ },
+ "lineas": [
+  {
+   "id": "gancho",
+   "escena": "gancho",
+   "voz": "¿Dónde pongo la tarjeta de reseñas para que funcione de verdad? Te enseño cuatro sitios.",
+   "pausa": 0.15,
+   "extra": 0.5,
+   "eventos": [
+    {
+     "tipo": "golpe",
+     "en": "donde",
+     "sfx": "impacto"
+    },
+    {
+     "tipo": "cuatro",
+     "en": "cuatro",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "plano",
+    "foco": "todo",
+    "titulo": "¿DÓNDE LA PONGO?"
+   }
+  },
+  {
+   "id": "p1",
+   "escena": "p1",
+   "voz": "Uno: en la caja. Muchas veces el cliente ya tiene el móvil en la mano para pagar.",
+   "pausa": 0.15,
+   "extra": 0.5,
+   "eventos": [
+    {
+     "tipo": "pin",
+     "en": "caja",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "plano",
+    "foco": "caja",
+    "n": "1",
+    "titulo": "EN LA CAJA"
+   }
+  },
+  {
+   "id": "p2",
+   "escena": "p2",
+   "voz": "Dos: en la mesa. Mientras espera la cuenta, tiene tiempo… y curiosidad.",
+   "pausa": 0.15,
+   "extra": 0.5,
+   "eventos": [
+    {
+     "tipo": "pin",
+     "en": "mesa",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "plano",
+    "foco": "mesa",
+    "n": "2",
+    "titulo": "EN LA MESA"
+   }
+  },
+  {
+   "id": "p3",
+   "escena": "p3",
+   "voz": "Tres: en la barra o el mostrador, a la vista. Nunca escondida detrás de otras cosas.",
+   "pausa": 0.15,
+   "extra": 0.5,
+   "eventos": [
+    {
+     "tipo": "pin",
+     "en": "barra",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "plano",
+    "foco": "barra",
+    "n": "3",
+    "titulo": "EN LA BARRA"
+   }
+  },
+  {
+   "id": "p4",
+   "escena": "p4",
+   "voz": "Cuatro: junto a la puerta, al salir. Es lo último que ve el cliente.",
+   "pausa": 0.15,
+   "extra": 0.5,
+   "eventos": [
+    {
+     "tipo": "pin",
+     "en": "puerta",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "plano",
+    "foco": "puerta",
+    "n": "4",
+    "titulo": "EN LA PUERTA"
+   }
+  },
+  {
+   "id": "consejo",
+   "escena": "consejo",
+   "voz": "Y un consejo: al señalarla, di solo «un toque y ya está». Mejor una frase corta que una explicación larga.",
+   "pausa": 0.15,
+   "extra": 0.5,
+   "eventos": [
+    {
+     "tipo": "c",
+     "en": "consejo",
+     "sfx": "ding"
+    },
+    {
+     "tipo": "toque",
+     "en": "toque",
+     "sfx": "toque"
+    }
+   ],
+   "v": {
+    "layout": "dato",
+    "emoji": "🗣️",
+    "titulo": "«UN TOQUE Y YA ESTÁ»",
+    "texto": "Frase corta > explicación larga"
+   }
+  },
+  {
+   "id": "pregunta",
+   "escena": "pregunta",
+   "voz": "¿En qué sitio la pondrías tú? Te leo en comentarios.",
+   "pausa": 0.15,
+   "extra": 0.5,
+   "eventos": [
+    {
+     "tipo": "s",
+     "en": "sitio",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "gancho",
+    "enfasis": [
+     "sitio"
+    ],
+    "emoji": "📍"
+   }
+  },
+  {
+   "id": "cta",
+   "escena": "cta",
+   "voz": "¿Quieres la tuya en tu negocio? Escríbenos: el número está en pantalla.",
+   "pausa": 0.25,
+   "extra": 0.5,
+   "eventos": [
+    {
+     "tipo": "tarjeta",
+     "en": "tuya",
+     "sfx": "impacto"
+    },
+    {
+     "tipo": "telefono",
+     "en": "numero",
+     "sfx": "whoosh"
+    }
+   ],
+   "v": {
+    "layout": "cta",
+    "titulo": "¿QUIERES LA TUYA?"
+   }
+  },
+  {
+   "id": "like",
+   "escena": "like",
+   "voz": "Y dale like y síguenos si te gustan nuestros vídeos.",
+   "pausa": 0.2,
+   "extra": 1.3,
+   "eventos": [
+    {
+     "tipo": "like",
+     "en": "like",
+     "sfx": "like"
+    },
+    {
+     "tipo": "sigue",
+     "en": "siguenos",
+     "sfx": "sigue"
+    }
+   ],
+   "v": {
+    "layout": "like"
+   }
+  }
+ ]
+}

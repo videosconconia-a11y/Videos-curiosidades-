@@ -497,3 +497,39 @@ Es un recurso audiovisual para una exposición oral de Literatura Universal, pro
 - **El manuscrito de la escena 3** muestra los primeros versos reales de la canción 23 (dominio público).
 
 **Tipografías:** Cinzel y Cormorant Garamond (Google Fonts, licencia SIL OFL).
+
+# Serie de 7 · ideas distintas para NFC Melilla (9:16, 30 fps, 43–46 s)
+
+Hay un solo motor para los 7 vídeos.
+- **Audio:** `audio/make_audio_serie.py <nombre>` lee `audio/serie/<nombre>.json` y produce la voz Kokoro, los tiempos de palabra, la música (siete estilos sintetizados), los efectos y el *ducking*.
+- **Imagen:** `src/serie/Serie.tsx` pinta cada línea con su *layout* y aplica el tema del vídeo: paleta, tipografías, fondo, transición, subtítulos y cámara.
+- **Final común:** todos terminan con una pregunta para comentar, la tarjeta real con el teléfono (solo en pantalla, nunca en la voz) y el cierre **«dale like y síguenos»**.
+
+| Vídeo | Composición | Idea | Estética | Voz | Música | Transición |
+|---|---|---|---|---|---|---|
+| `antes_despues_9x16.mp4` | AntesDespues | Pantalla partida ANTES/DESPUÉS | Azul noche + naranja, Bebas, grano lo-fi | ef_dora | lo-fi 82 bpm con crepitar de vinilo | cortina |
+| `tres_mitos_9x16.mp4` | TresMitos | 3 mitos con sello de goma | Periódico: papel, tramado, Anton + máquina de escribir | em_santa | funk 108 bpm | zoom con desenfoque |
+| `la_receta_9x16.mp4` | LaReceta | Receta: ingredientes y pasos | Mantel de cuadros, Pacifico + Fraunces | ef_dora | swing 132 bpm (bajo caminante, piano pulsado) | giro 3D |
+| `nivel_desbloqueado_9x16.mp4` | NivelDesbloqueado | Videojuego: enemigos, power-up, combo y jefe final | Arcade 8 bits, Press Start 2P, rejilla en perspectiva | em_alex | chiptune 140 bpm | pixelado |
+| `preguntas_frecuentes_9x16.mp4` | PreguntasFrecuentes | FAQ con tarjetas que giran | Menta y azul marino, Bungee, manchas de color | ef_dora | pop con punteos 100 bpm | barrido |
+| `donde_la_pongo_9x16.mp4` | DondeLaPongo | Plano isométrico del local con 4 sitios | Violeta/turquesa, Archivo Expanded, cámara que vuela al sitio | em_santa | techno minimal 122 bpm | zoom |
+| `pov_cliente_9x16.mp4` | PovCliente | POV en primera persona en la mesa | Neón nocturno, Bebas con brillo | em_alex | trap 140 bpm | corte con destello RGB |
+
+## Datos que se usan y sus fuentes
+- **No hay que instalar nada:**
+  - Los iPhone XS y posteriores leen etiquetas NFC con URL en segundo plano.
+  - En Android hace falta tener el NFC activado.
+  - [Apple Developer, *Background Tag Reading*](https://developer.apple.com/documentation/corenfc/adding-support-for-background-tag-reading)
+- **Sin pilas, a pocos centímetros:**
+  - Las etiquetas NFC pasivas reciben la energía del campo del lector (el móvil).
+  - Funcionan a unos 4 cm o menos.
+  - [Wikipedia, Near-field communication](https://en.wikipedia.org/wiki/Near-field_communication) · [NXP, RFID/NFC](https://www.nxp.com/docs/en/brochure/make-your-products-smarter-with-RFID-NFC.pdf)
+- **Incentivos prohibidos:**
+  - Google prohíbe ofrecer incentivos (productos o descuentos gratis) a cambio de reseñas.
+  - Sí permite pedirlas compartiendo el enlace del negocio.
+  - [Google, Política de contenido de Perfil de Empresa](https://support.google.com/business/answer/3474122) · [Google, Consejos para conseguir reseñas](https://support.google.com/business/answer/7035772)
+- **Responder a las reseñas:** lo permite el Perfil de Empresa de Google ([Consejos para conseguir reseñas](https://support.google.com/business/answer/7035772)).
+
+No se usan estadísticas inventadas. Los ejemplos («mismo barrio, mismo café», el POV) son situaciones ilustrativas. La pantalla de reseña es una maqueta genérica («Tu Negocio»), sin marca de Google. El logo de Google solo aparece en la foto real de la tarjeta.
+
+**Tipografías nuevas** (Google Fonts, SIL OFL): Anton, Bebas Neue, Press Start 2P, Pacifico, Space Grotesk, Bungee y Caveat.

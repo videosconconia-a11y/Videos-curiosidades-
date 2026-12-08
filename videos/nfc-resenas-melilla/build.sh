@@ -57,4 +57,9 @@ npx remotion render VerdaderoOFalso verdadero_o_falso_9x16.mp4 --codec=h264 --cr
 npx remotion render SieteSenales siete_senales_9x16.mp4 --codec=h264 --crf=18 --audio-codec=aac --audio-bitrate=256k $BROWSER
 npx remotion render LaObra la_obra_9x16.mp4 --codec=h264 --crf=18 --audio-codec=aac --audio-bitrate=256k $BROWSER
 npx remotion render ApoloYDafne apolo_y_dafne_16x9.mp4 --codec=h264 --crf=18 --audio-codec=aac --audio-bitrate=256k $BROWSER
+# Serie de 7 (NFC Melilla)
+for n in antes_despues mitos receta arcade faq donde pov; do python3 audio/make_audio_serie.py $n voices/kokoro "$VOZ.onnx"; done
+for p in "AntesDespues antes_despues" "TresMitos tres_mitos" "LaReceta la_receta" "NivelDesbloqueado nivel_desbloqueado" "PreguntasFrecuentes preguntas_frecuentes" "DondeLaPongo donde_la_pongo" "PovCliente pov_cliente"; do
+  set -- $p; npx remotion render $1 ${2}_9x16.mp4 --codec=h264 --crf=20 --audio-codec=aac --audio-bitrate=256k
+done
 echo "Listo: final_9x16.mp4, final_9x16_v2.mp4, un_toque_9x16.mp4, a_quien_eligen_9x16.mp4, cuenta_los_pasos_9x16.mp4, jardin_resenas_9x16.mp4, tres_formas_9x16.mp4, tres_cosas_melilla_9x16.mp4, un_dia_en_un_bar_9x16.mp4, verdadero_o_falso_9x16.mp4, siete_senales_9x16.mp4, la_obra_9x16.mp4, apolo_y_dafne_16x9.mp4 y sus subtítulos"
