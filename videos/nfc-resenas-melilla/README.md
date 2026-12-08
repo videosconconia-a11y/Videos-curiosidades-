@@ -264,3 +264,45 @@ Del repositorio `calesthio/OpenMontage`. Se leyeron como referencia; no se insta
 - **Cuevas del Conventico:** excavadas en la roca de Melilla la Vieja. Fueron refugio durante los asedios y conservan nichos excavados por los soldados para dormir entre ataques.
   - spain.info: https://www.spain.info/es/lugares-interes/cuevas-conventico/
   - Lonely Planet: https://www.lonelyplanet.com/pois/1144836
+
+---
+
+# Vídeo 9 · «UN DÍA EN UN BAR DE MELILLA» — `UnDiaEnUnBar`
+
+Historia tranquila de 46 s, del amanecer a la noche:
+1. **7:00:** Lola sube la persiana de su bar frente al mar.
+2. **Desayuno:** café, tostada con tomate y charla.
+3. **Cliente nuevo:** entra alguien, prueba el café y sonríe… pero se va y nadie se entera.
+4. **La tarjeta NFC:** junto a la caja está la tarjeta; el cliente acerca el móvil y deja cinco estrellas.
+5. **Por la tarde:** alguien que pasea por el puerto encuentra el bar con esa reseña.
+6. **Cierre:** NFC Melilla, el teléfono en pantalla y una pregunta para comentar.
+
+«Bar Lola» y su reseña son ficticios, parte del cuento.
+
+**Voz:**
+- **Kokoro (`em_alex`):** modelo neuronal más reciente y mucho más natural que Piper (más entonación y ritmo de habla real), a velocidad normal.
+- **Tratamiento:** cadena cálida (paso alto, cuerpo, compresión suave y sala pequeña).
+- **Subtítulos:** Kokoro no da tiempos de palabra, así que se alinean con DTW sobre MFCC contra una lectura de referencia de Piper. El teléfono no se dice en voz alta: aparece en pantalla.
+
+**Audio:**
+- **Música:** lo-fi a 78 bpm (Rhodes con trémolo, escobillas, bajo y crepitar de vinilo).
+- **Ambiente:** olas al principio y al final, murmullo de bar en el centro.
+- **Efectos suaves:** persiana, cucharilla, crujido de tostada, campanilla de puerta, campanitas NFC y estrellas.
+- **Ducking:** la música y el ambiente bajan suavemente bajo la voz.
+
+**Diseño y movimiento** (`src/bar/Bar.tsx`):
+- **Estética:** degradados malla que cambian con la hora del día, tarjetas de cristal líquido (`backdrop-filter`) y grano de película.
+- **Tipografía:** Bricolage Grotesque con Instrument Serif cursiva.
+- **Movimiento:** cámara que respira (push-in lento) y entradas con desenfoque a nítido.
+- **Transiciones:**
+  - `@remotion/transitions` en `TransitionSeries`: `slide` con `springTiming`, `fade` y `wipe`.
+  - Destellos de luz cálida (fuga de luz) como `TransitionSeries.Overlay` en el paso del amanecer al desayuno y de la tarjeta al atardecer.
+  - El `lightLeak` de `@remotion/effects` necesita WebGPU y en el render sin GPU salía en blanco, así que el destello se hace con degradados en modo *screen*.
+
+## Skills consultadas para este vídeo
+- **`remotion-best-practices`** (instalada en el proyecto): reglas `transitions`, `light-leaks` y `motion-blur`. Recomiendan `TransitionSeries`, transiciones y overlays alternados, y `springTiming` para un movimiento orgánico.
+- **`frontend-design`** de Anthropic (leída antes): una dirección estética clara y tipografía con carácter en vez de fuentes genéricas.
+- **`launch-video`** (estética *Liquid Glass*, solo como referencia de búsqueda): cristal esmerilado y entradas con muelle, nunca lineales.
+
+## Datos
+No hay datos ni estadísticas: es una historia de ficción para enseñar cómo funciona la tarjeta.

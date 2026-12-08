@@ -1,0 +1,11 @@
+{"lineas": [
+ {"id": "s1", "escena": "amanecer", "pausa": 0.15, "extra": 0.35, "voz": "Siete de la mañana en Melilla. El mar todavía está en calma, y Lola sube la persiana de su bar.", "eventos": [{"tipo": "persiana", "palabra": 14}]},
+ {"id": "s2", "escena": "cafe", "pausa": 0.1, "extra": 0.45, "voz": "Primer café, tostada con tomate, y los de siempre hablando del tiempo.", "eventos": [{"tipo": "taza", "palabra": 0}, {"tipo": "tostada", "palabra": 2}]},
+ {"id": "s3", "escena": "cliente", "pausa": 0.1, "extra": 0.3, "voz": "A media mañana entra alguien nuevo. Prueba el café... y sonríe.", "eventos": [{"tipo": "campanilla", "palabra": 3}, {"tipo": "sorbo", "palabra": 6}, {"tipo": "sonrisa", "palabra": 10}]},
+ {"id": "s4", "escena": "cliente", "pausa": 0.05, "extra": 0.35, "voz": "Lola sabe que le ha encantado. Pero también sabe lo que pasa siempre: se va, y nadie se entera.", "eventos": [{"tipo": "sevan", "palabra": 14}]},
+ {"id": "s5", "escena": "tarjeta", "pausa": 0.1, "extra": 0.1, "voz": "Por eso, junto a la caja, tiene una tarjeta pequeñita.", "eventos": [{"tipo": "tarjeta", "palabra": 8}]},
+ {"id": "s6", "escena": "tarjeta", "pausa": 0.05, "extra": 0.35, "voz": "Él acerca el móvil, se abre la ficha del bar, y deja sus cinco estrellas en unos segundos.", "eventos": [{"tipo": "nfc", "palabra": 3}, {"tipo": "estrella", "palabra": 11, "n": 5, "paso": 0.12}, {"tipo": "check", "t": 0.15, "desde_fin": true}]},
+ {"id": "s7", "escena": "atardecer", "pausa": 0.1, "extra": 0.4, "voz": "Por la tarde, alguien que pasea por el puerto busca dónde tomar algo... y aparece el bar de Lola, con esa reseña nueva.", "eventos": [{"tipo": "busca", "palabra": 9}, {"tipo": "pin", "palabra": 14}]},
+ {"id": "s8", "escena": "cierre", "pausa": 0.1, "extra": 0.3, "voz": "Estas tarjetas te las prepara NFC Melilla. El número lo tienes aquí, en pantalla.", "eventos": [{"tipo": "marca", "palabra": 5}, {"tipo": "telefono", "palabra": 8}]},
+ {"id": "s9", "escena": "cierre", "pausa": 0.1, "extra": 1.8, "voz": "Y tú, ¿con qué desayuno empiezas el día?", "eventos": [{"tipo": "pregunta", "t": 0}]}
+]}

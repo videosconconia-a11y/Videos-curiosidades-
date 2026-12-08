@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:05,620
+Siete de la mañana en Melilla. El mar todavía está en calma, y Lola sube la persiana de su bar.
+
+2
+00:00:05,970 --> 00:00:10,179
+Primer café, tostada con tomate, y los de siempre hablando del tiempo.
+
+3
+00:00:10,629 --> 00:00:14,350
+A media mañana entra alguien nuevo. Prueba el café... y sonríe.
+
+4
+00:00:14,600 --> 00:00:20,091
+Lola sabe que le ha encantado. Pero también sabe lo que pasa siempre: se va, y nadie se entera.
+
+5
+00:00:20,441 --> 00:00:23,649
+Por eso, junto a la caja, tiene una tarjeta pequeñita.
+
+6
+00:00:23,699 --> 00:00:28,870
+Él acerca el móvil, se abre la ficha del bar, y deja sus cinco estrellas en unos segundos.
+
+7
+00:00:29,220 --> 00:00:35,897
+Por la tarde, alguien que pasea por el puerto busca dónde tomar algo... y aparece el bar de Lola, con esa reseña nueva.
+
+8
+00:00:36,297 --> 00:00:41,425
+Estas tarjetas te las prepara NFC Melilla. El número lo tienes aquí, en pantalla.
+
+9
+00:00:41,725 --> 00:00:44,144
+Y tú, ¿con qué desayuno empiezas el día?
+
