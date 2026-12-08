@@ -1,0 +1,147 @@
+{
+"lineas": [
+{
+"id": "d1",
+"escena": "roma",
+"pausa": 1.2,
+"extra": 0.9,
+"voz": "Roma, mil seiscientos veinticinco. Bernini termina un milagro de mármol: unos dedos que se convierten en hojas, una piel que empieza a ser corteza.",
+"eventos": [
+{
+"tipo": "dedos",
+"palabra": 11
+},
+{
+"tipo": "corteza",
+"palabra": 23
+}
+]
+},
+{
+"id": "d2",
+"escena": "apolo",
+"pausa": 0.2,
+"extra": 0.9,
+"voz": "Apolo llega tarde. La alcanza justo cuando ya no puede ser suya. Y esa idea, desear lo que se escapa, no nace aquí: tiene casi tres siglos de historia literaria.",
+"eventos": [
+{
+"tipo": "alcanza",
+"palabra": 4
+},
+{
+"tipo": "siglos",
+"palabra": 26
+}
+]
+},
+{
+"id": "d3",
+"escena": "avinon",
+"pausa": 0.2,
+"extra": 0.9,
+"voz": "Aviñón, mil trescientos veintisiete. Francesco Petrarca ve por primera vez a una joven llamada Laura. Nunca será correspondido. Durante el resto de su vida escribe el Cancionero: trescientos sesenta y seis poemas para una mujer inalcanzable.",
+"eventos": [
+{
+"tipo": "laura",
+"palabra": 14
+},
+{
+"tipo": "cancionero",
+"palabra": 26
+},
+{
+"tipo": "poemas",
+"palabra": 31
+}
+]
+},
+{
+"id": "d4",
+"escena": "clave",
+"pausa": 0.2,
+"extra": 0.9,
+"voz": "Y aquí está la clave. Laura… y lauro, que en italiano significa laurel. Petrarca juega con su nombre: Laura es el laurel, es la brisa, l'aura, y es el oro de sus cabellos, l'auro. Como Apolo, el poeta persigue a alguien que se le convierte en símbolo.",
+"eventos": [
+{
+"tipo": "laura",
+"palabra": 5
+},
+{
+"tipo": "lauro",
+"palabra": 7
+},
+{
+"tipo": "brisa",
+"palabra": 24
+},
+{
+"tipo": "oro",
+"palabra": 29
+},
+{
+"tipo": "simbolo",
+"palabra": 46
+}
+]
+},
+{
+"id": "d5",
+"escena": "metamorfosis",
+"pausa": 0.2,
+"extra": 0.9,
+"voz": "En una de sus canciones va todavía más lejos: el amor lo transforma a él mismo, de hombre vivo, en un laurel verde. Igual que Dafne. El amor imposible no se pierde: se convierte en poesía.",
+"eventos": [
+{
+"tipo": "transforma",
+"palabra": 12
+},
+{
+"tipo": "dafne",
+"palabra": 25
+},
+{
+"tipo": "poesia",
+"palabra": 35
+}
+]
+},
+{
+"id": "d6",
+"escena": "corona",
+"pausa": 0.2,
+"extra": 0.9,
+"voz": "En mil trescientos cuarenta y uno lo coronan poeta en el Capitolio de Roma… con una corona de laurel. El árbol de la derrota de Apolo es ya el símbolo de la gloria del poeta.",
+"eventos": [
+{
+"tipo": "capitolio",
+"palabra": 11
+},
+{
+"tipo": "corona",
+"palabra": 16
+},
+{
+"tipo": "gloria",
+"palabra": 32
+}
+]
+},
+{
+"id": "d7",
+"escena": "cierre",
+"pausa": 0.3,
+"extra": 2.6,
+"voz": "Por eso, cuando miramos esta escultura, no vemos solo un final trágico: vemos el nacimiento de un símbolo. Lo que no se puede alcanzar… se vuelve eterno.",
+"eventos": [
+{
+"tipo": "simbolo",
+"palabra": 17
+},
+{
+"tipo": "eterno",
+"palabra": 26
+}
+]
+}
+]
+}

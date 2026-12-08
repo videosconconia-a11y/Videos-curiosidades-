@@ -433,3 +433,39 @@ El mes de la «última reseña», el gráfico y las estrellas son ilustrativos.
   - Apple, «Apple Pay security and privacy overview».
   - Google, «Google Wallet: pagar sin contacto».
 - **Lo ilustrativo:** el cliente, el dueño, la competencia y las estrellas son ficción, parte de la obra.
+
+---
+
+# Extra · APOLO Y DAFNE: DEL LAUREL AL MÁRMOL (proyecto de clase, 16:9)
+
+`npx remotion render ApoloYDafne apolo_y_dafne_16x9.mp4` · 1:29 · 1920×1080 · 30 fps · subtítulos aparte en `subtitulos_dafne.srt` (no van incrustados, para dejar la imagen limpia).
+
+Es un recurso audiovisual para una exposición oral de Literatura Universal, proyectado en la pizarra digital. Relaciona *Apolo y Dafne* de Bernini con el *Cancionero* de Petrarca.
+
+- **Hilo conductor:** el amor imposible que se convierte en laurel, y el laurel convertido en símbolo de la gloria poética.
+- **Estructura encuadrada:** empieza y termina en la escultura.
+- **Texto en pantalla mínimo:** lugar y fecha, el juego *Laura / lauro / l'aura / l'auro*, una cita y la frase final.
+- **Imágenes:** ilustraciones animadas de estilo museo.
+  - Dafne de mármol sobre un pedestal, con laurel que brota y corteza que sube.
+  - Apolo como boceto dorado que se dibuja solo.
+  - Petrarca de perfil con su capucha roja, un manuscrito iluminado, el Capitolio dibujado a línea y la corona de laurel.
+  - No hay fotos porque Wikimedia limitó las descargas (error 429). La foto real de la escultura puede ir en las diapositivas de la exposición.
+- **Voz:** Kokoro `em_alex` a 0,92, serena.
+- **Música:** barroca sintetizada en re menor (clavecín, cuerdas y bajo), con *ducking*.
+
+## Fuentes de los datos
+- **Bernini, *Apolo y Dafne*:**
+  - Hecha entre 1622 y 1625 para el cardenal Scipione Borghese. Está en la Galleria Borghese de Roma.
+  - El dístico moralizante de la base es de Maffeo Barberini.
+  - [Galleria Borghese, ficha de la obra](https://www.collezionegalleriaborghese.it/en/opere/apollo-and-daphne) · [Wikipedia](https://en.wikipedia.org/wiki/Apollo_and_Daphne_(Bernini)) · [Finestre sull'Arte](https://www.finestresullarte.info/en/works-and-artists/gian-lorenzo-bernini-s-apollo-and-daphne-the-most-spectacular-of-the-bourgeois-groups)
+- **Petrarca:**
+  - Vio a Laura por primera vez el 6 de abril de 1327 en la iglesia de Santa Clara de Aviñón.
+  - Fue coronado poeta con laurel en el Capitolio el 8 de abril de 1341.
+  - El *Cancionero* tiene 366 poemas.
+  - [Britannica](https://www.britannica.com/biography/Petrarch) · [EBSCO Research Starters](https://ebsco.com/research-starters/history/petrarch-meets-laura) · [Università di Milano, Carte Romanze](https://riviste.unimi.it/index.php/carteromanze/article/download/29601/25350/90291)
+- **Canción 23, la «canción de las metamorfosis»:**
+  - El poeta se transforma en laurel: «facendomi d'uom vivo un lauro verde».
+  - [ICI Berlin, «Shape of desire»](https://press.ici-berlin.org/doi/10.37050/ci-18/shape-of-desire.html) (cita el verso) · [Manifold, *The Complete Canzoniere*](https://cuny.manifoldapp.org/read/the-complete-canzoniere/section/19896f8f-7f69-433a-88cf-2b09be0db631) · [Wikisource, traducción española](https://es.wikisource.org/wiki/Cancionero_(Petrarca)/Al_dulce_tiempo_de_la_edad_primera)
+- **El manuscrito de la escena 3** muestra los primeros versos reales de la canción 23 (dominio público).
+
+**Tipografías:** Cinzel y Cormorant Garamond (Google Fonts, licencia SIL OFL).
