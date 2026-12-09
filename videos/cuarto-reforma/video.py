@@ -163,7 +163,7 @@ def scene_img(sc, u):
         return segs(u, dur, [(0, lambda v: kb(plan("op1"), v, 1.0, 1.06, cy0=0.45, cy1=0.45)),
                              (0.45, lambda v: kb(rnd("op1_techo"), v, 1.0, 1.1))])
     if k == "op1b":
-        return segs(u, dur, [(0, lambda v: dolly(v)),
+        return segs(u, dur, [(0, lambda v: dolly(v * 0.62)),
                              (0.6, lambda v: kb(rnd("op1_ventana"), v, 1.0, 1.1, 0.5, 0.5, 0.65, 0.45))])
     if k == "op1c":
         return kb(rnd("op1_puerta"), u, 1.12, 1.0, 0.6, 0.55, 0.5, 0.5)

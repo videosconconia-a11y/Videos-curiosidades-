@@ -203,7 +203,7 @@ def scene_img(sc, u):
     if n and k.endswith("b"):
         s = SCN[n]
         if n == 1:
-            return segs(u, dur, [(0, lambda v: dolly(v)), (0.4, lambda v: kb(rnd("op1_ventana"), v, 1.0, 1.1)),
+            return segs(u, dur, [(0, lambda v: dolly(v * 0.62)), (0.4, lambda v: kb(rnd("op1_ventana"), v, 1.0, 1.1)),
                                  (0.72, lambda v: kb(rnd("op1_puerta"), v, 1.08, 1.0))])
         return segs(u, dur, [(0, lambda v: kb(rnd(f"{s}_puerta"), v, 1.0, 1.1)),
                              (0.36, lambda v: kb(rnd(f"{s}_ventana"), v, 1.08, 1.0)),
