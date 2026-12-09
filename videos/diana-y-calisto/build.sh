@@ -6,7 +6,7 @@ cd "$(dirname "$0")"
 python3 voice.py "$KOKORO_MODEL" "$KOKORO_VOICES" em_alex 0.93
 python3 audio.py
 python3 render.py video
-ffmpeg -y -loglevel error -i video_only.mp4 -i audio_mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k \
+ffmpeg -y -loglevel error -i video_only.mp4 -i audio_mix.wav -map 0:v -map 1:a -c:v libx264 -preset slow -crf 22 -maxrate 10M -bufsize 20M -pix_fmt yuv420p -c:a aac -b:a 192k \
   -shortest -movflags +faststart final_16x9.mp4
 rm -f video_only.mp4
 echo "Listo: final_16x9.mp4"
