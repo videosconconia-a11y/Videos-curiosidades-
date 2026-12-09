@@ -1,0 +1,5 @@
+prev/
+__pycache__/
+video_only.mp4
+mezcla.wav
+renders/log.txt
