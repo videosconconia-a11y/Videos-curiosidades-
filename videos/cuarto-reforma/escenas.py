@@ -168,6 +168,90 @@ def op3():
 
 SCENES = dict(actual=actual, op1=op1, op2=op2, op3=op3)
 
+
+# ------------------------------------------------------------------ vídeo de 5 opciones
+def bed_x(s, x0, y0, x1, y1, duvet="duvet"):
+    """Cama atravesada (cabecero en x1)."""
+    s.box(x0, y0, 0.0, x1, y1, 0.32, "white", panels=2, rows=(0.04, 0.30))
+    s.box(x0 + 0.02, y0 + 0.03, 0.32, x1 - 0.03, y1 - 0.01, 0.50, duvet)
+    s.box(x0 + 0.02, y0 + 0.02, 0.32, x0 + 0.35, y1, 0.53, duvet)
+    s.box(x1 - 0.42, y0 + 0.10, 0.50, x1 - 0.06, y1 - 0.08, 0.64, "pillow")
+    s.box(x1 - 0.58, y0 + 0.18, 0.50, x1 - 0.44, y0 + 0.55, 0.70, "cushion")
+
+
+def pared():
+    """Pared entera de armario (2,70 m) + cama atravesada bajo la ventana + escritorio en la pared izquierda."""
+    s = base()
+    wardrobe_y(s, 1.65, 0.0, 2.25, 2.70, H, panels=5, top=2.12)
+    s.box(1.635, 0.06, 0.10, 1.65, 0.52, 2.06, "mirror")
+    bed_x(s, 0.25, 2.78, 2.25, 3.70)
+    s.box(2.20, 2.78, 0.30, 2.25, 3.70, 1.05, "oak")
+    s.box(0.0, 2.78, 0, 0.25, 3.70, 0.50, "white", panels=1, rows=(0.25,))   # mesilla
+    s.box(0.05, 3.30, 0.50, 0.17, 3.42, 0.62, "pot"); s.sphere((0.11, 3.36, 0.70), 0.08, "green")
+    # escritorio en la pared izquierda (mira a +x)
+    s.box(0.0, 1.15, 0.72, 0.60, 2.55, 0.76, "oak")
+    s.box(0.0, 1.15, 0, 0.58, 1.18, 0.72, "white"); s.box(0.0, 2.12, 0, 0.58, 2.55, 0.72, "white", panels=1, rows=(0.24, 0.48))
+    s.box(0.12, 1.55, 1.02, 0.15, 2.11, 1.36, "black"); s.box(0.15, 1.57, 1.04, 0.155, 2.09, 1.34, "screen")
+    s.box(0.12, 1.80, 0.76, 0.18, 1.86, 1.03, "dark"); s.box(0.30, 1.61, 0.76, 0.44, 2.05, 0.785, "dark")
+    cx, cy = 0.78, 1.83
+    s.box(cx - 0.22, cy - 0.24, 0.44, cx + 0.22, cy + 0.24, 0.52, "black")
+    s.box(cx + 0.24, cy - 0.22, 0.55, cx + 0.30, cy + 0.22, 1.10, "black")
+    s.box(cx - 0.03, cy - 0.03, 0.08, cx + 0.03, cy + 0.03, 0.44, "dark")
+    s.box(cx - 0.28, cy - 0.03, 0.04, cx + 0.28, cy + 0.03, 0.08, "dark"); s.box(cx - 0.03, cy - 0.28, 0.04, cx + 0.03, cy + 0.28, 0.08, "dark")
+    shelf(s, 1.25, 2.45, 1.50); shelf(s, 1.25, 2.45, 1.90, books=False)
+    s.box(0, 0.25, 1.62, 0.04, 0.95, 1.70, "oak")
+    s.box(0.75, 0.95, 0, 1.55, 2.65, 0.012, "rug")
+    return s
+
+
+def vestidor():
+    """Pasillo vestidor: armario de 3,15 m en la pared derecha, cama en la pared izquierda."""
+    s = base()
+    wardrobe_y(s, 1.65, 0.0, 2.25, 3.15, H, panels=6, top=2.12)
+    s.box(1.635, 0.06, 0.10, 1.65, 0.50, 2.06, "mirror")
+    bed(s, 0.0, 1.15, 0.95, 3.10)
+    s.box(0.0, 1.15, 0.30, 0.04, 3.10, 0.95, "oak")
+    s.box(0.0, 1.12, 0.0, 0.95, 1.15, 0.75, "white")
+    desk(s, 0.98, 2.25)
+    shelf(s, 1.5, 2.9, 1.45)
+    s.box(0.02, 1.6, 1.35, 0.05, 2.7, 1.37, "led")
+    return s
+
+
+def alta():
+    """Cama alta con escritorio debajo + armario en L + rincón de lectura bajo la ventana."""
+    s = base()
+    wardrobe_y(s, 1.65, 0.0, 2.25, 1.62, H, panels=3, top=2.12)
+    s.box(1.18, 0.0, 0, 1.65, 0.60, H, "white", panels=1, rows=(0.06, 2.12))
+    s.box(1.20, 0.60, 0.10, 1.63, 0.61, 2.08, "mirror")
+    # estructura de la cama alta
+    for x in (1.25, 2.20):
+        for y in (1.68, 3.65):
+            s.box(x, y, 0, x + 0.05, y + 0.05, 1.95, "white")
+    s.box(1.25, 1.68, 1.40, 2.25, 3.70, 1.52, "white", rows=(1.46,))
+    s.box(1.28, 1.71, 1.52, 2.23, 3.67, 1.70, "duvet")
+    s.box(1.36, 3.25, 1.70, 2.15, 3.62, 1.84, "pillow")
+    s.box(1.25, 2.45, 1.52, 1.30, 3.70, 1.95, "white")               # barandilla
+    for z in (0.30, 0.60, 0.90, 1.20):                                 # escalera
+        s.box(1.18, 1.73, z, 1.25, 2.13, z + 0.04, "oak")
+    s.box(1.18, 1.68, 0, 1.25, 1.73, 1.95, "oak"); s.box(1.18, 2.13, 0, 1.25, 2.18, 1.95, "oak")
+    # escritorio bajo la cama
+    s.box(1.62, 2.30, 0.72, 2.25, 3.65, 0.76, "oak")
+    s.box(2.05, 2.55, 1.00, 2.08, 3.25, 1.30, "black"); s.box(2.045, 2.57, 1.02, 2.05, 3.23, 1.28, "screen")
+    s.box(1.62, 2.30, 1.38, 2.25, 3.65, 1.40, "led")
+    s.box(1.40, 2.75, 0.44, 1.80, 3.15, 0.52, "black"); s.box(1.34, 2.77, 0.55, 1.40, 3.13, 1.05, "black")
+    s.box(1.57, 2.92, 0.08, 1.63, 2.98, 0.44, "dark")
+    # rincón de lectura bajo la ventana
+    s.box(0.0, 3.15, 0, 1.15, 3.70, 0.42, "white", panels=2, rows=(0.04,))
+    s.box(0.02, 3.17, 0.42, 1.13, 3.68, 0.52, "cushion")
+    s.box(0.05, 3.50, 0.52, 0.40, 3.68, 0.85, "pillow")
+    shelf(s, 1.9, 3.0, 1.30); shelf(s, 1.9, 3.0, 1.70, books=False)
+    s.box(0.25, 1.0, 0, 1.05, 2.6, 0.012, "rug")
+    return s
+
+
+SCENES.update(pared=pared, vestidor=vestidor, alta=alta)
+
 # cámaras: (posición, punto de mira, fov vertical)
 CAMS = {
     "puerta": ((0.72, 0.12, 1.62), (1.20, 3.70, 0.80), 80),
