@@ -5,14 +5,14 @@ La introducción y el desarrollo ya están hechos en Canva. Aquí están el rest
 
 | Parte del índice | Archivo | Tiempo |
 |---|---|---|
-| Vídeo sobre la obra | `final_16x9.mp4` (16:9, 2 min 28 s, con voz, música y subtítulos) · `subtitulos.srt` | 2:28 |
+| Vídeo sobre la obra | `final_16x9.mp4` (16:9, 1 min 57 s, con voz, música y efectos visuales, sin subtítulos) | 1:57 |
 | Relación con una obra literaria | `diapositivas/relacion_literaria.png` + texto de abajo | 2:00 |
 | Conclusión | `diapositivas/conclusion.png` + texto de abajo | 1:15 |
 | Pregunta al público (recurso interactivo) | Última imagen del vídeo: «¿Fue justa Diana?» | 1:00–1:30 |
 
 Si la introducción y el desarrollo duran unos 3 min 30 s, la exposición completa dura unos 10 minutos.
 
-⚠️ Las instrucciones del proyecto piden vídeos de **máximo dos minutos**. Este dura 2:28 porque así se pidió: 2:20 más la frase de presentación inicial. Si el profesor es estricto, se puede quitar la presentación y cortar antes de «Una historia que viajó de Ovidio…».
+El vídeo dura menos de 2 minutos, como piden las instrucciones del proyecto.
 Las imágenes PNG se suben a Canva como diapositiva o como imagen de fondo (Subidos, luego arrastrar).
 
 ---
@@ -74,15 +74,16 @@ una historia»). Por eso la exposición tiene **estructura encuadrada**. Mezcla 
 4. Pero Júpiter, el rey de los dioses, se disfrazó de la propia Diana para acercarse a ella, y la forzó.
 5. Calisto quedó embarazada, y lo escondió durante meses. Hasta el día en que Diana y sus ninfas se bañaron en un manantial.
 6. Ese es el instante que pinta Rubens. A la derecha, las compañeras desnudan a Calisto a la fuerza, y su secreto queda al descubierto. A la izquierda, Diana extiende los brazos: la expulsa para siempre.
-7. Fijaos en los detalles: el agua que brota de una fuente de piedra, los perros de caza que saltan entre los árboles, y en el suelo, el carcaj con las flechas y el cuerno. Todo nos recuerda que estamos en el mundo de Diana, la cazadora.
-8. Es puro Barroco: cuerpos en movimiento, líneas en diagonal, la luz resbalando sobre la piel, y el rojo y el azul de las telas, que hacen saltar la vista de un lado a otro del cuadro.
+7. Fijaos en los detalles: la fuente de piedra, los perros de caza entre los árboles, y en el suelo, el carcaj con las flechas. Es el mundo de Diana, la cazadora.
+8. Es puro Barroco: cuerpos en movimiento, la luz sobre la piel, y el rojo y el azul de las telas.
 9. Rubens lo pintó hacia 1635, para el rey Felipe IV, pocos años antes de morir. Mide más de tres metros de ancho, y hoy se puede ver en el Museo del Prado.
-10. No era el primero en pintarlo. Casi ochenta años antes, Tiziano había pintado este mismo mito para Felipe II, y Rubens, que lo admiraba, quiso darle su propia versión.
-11. Pero el mito no acaba en el bosque. Juno, la esposa de Júpiter, celosa, convierte a Calisto en una osa. Años después, su propio hijo, Arcas, está a punto de matarla en una cacería.
-12. Pero, en el último momento, Júpiter detiene la flecha, y los sube al cielo, convertidos en estrellas. Calisto es la Osa Mayor.
-13. Y Juno aún tuvo su última venganza: que la Osa nunca pudiera bañarse en el mar. Por eso, decían los antiguos, la Osa Mayor gira toda la noche alrededor de la Estrella Polar, sin hundirse jamás en el océano.
-14. Una historia que viajó de Ovidio a Dante, que la recordó en la Divina Comedia, y de Tiziano a Rubens.
-15. Un baño, un secreto, y un castigo que dura para siempre. Y tú, ¿crees que Diana fue justa con Calisto?
+10. Pero el mito no acaba en el bosque. Juno, la esposa de Júpiter, celosa, convierte a Calisto en una osa. Años después, su propio hijo, Arcas, está a punto de matarla en una cacería.
+11. Pero, en el último momento, Júpiter detiene la flecha, y los sube al cielo, convertidos en estrellas. Calisto es la Osa Mayor.
+12. Y Juno se vengó una vez más: la Osa nunca podría bañarse en el mar. Por eso, decían los antiguos, gira alrededor de la Estrella Polar, sin hundirse jamás.
+13. Un baño, un secreto, y un castigo que dura para siempre. Y tú, ¿crees que Diana fue justa con Calisto?
+
+Efectos visuales: barrido de luz sobre el título, polvo dorado y destellos de luz cálida sobre el cuadro, zoom de entrada en cada plano,
+destello entre escenas, rayo de Júpiter, luciérnagas en el bosque, estrellas fugaces y destellos en las estrellas, grano de película.
 
 ## Cómo regenerarlo
 

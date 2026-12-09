@@ -103,7 +103,9 @@ def sky(t, rot, cx, cy, scale, lines_p=0.0, label_p=0.0, horizon=None, trails=0.
         dg.ellipse([x - 16, y - 16, x + 16, y + 16], fill=(200, 210, 255))
     img = Image.fromarray(np.clip(np.asarray(img, float) + np.asarray(glow.filter(ImageFilter.GaussianBlur(14)), float) * 0.8, 0, 255).astype(np.uint8))
     d = ImageDraw.Draw(img)
-    for (x, y) in pts + [(px, py)]:
+    for j, (x, y) in enumerate(pts + [(px, py)]):
+        L = 14 + 10 * (0.5 + 0.5 * math.sin(t * 2.5 + j * 1.7))
+        d.line([x - L, y, x + L, y], fill=(200, 215, 255), width=2); d.line([x, y - L, x, y + L], fill=(200, 215, 255), width=2)
         d.ellipse([x - 5, y - 5, x + 5, y + 5], fill=(255, 255, 255))
     if label_p > 0:
         al = int(255 * label_p)
@@ -175,8 +177,14 @@ def shot(name, t, p):
         al = int(255 * ease(p * 3))
         lay = Image.new("RGBA", (W, H)); dl = ImageDraw.Draw(lay)
         text_c(dl, (W / 2, H / 2 - 70), "DIANA Y CALISTO", F_TITLE, CREAM + (al,))
+        # barrido de luz sobre el título
+        sx = lerp(-400, W + 400, (p * 1.6) % 1.0)
+        band = Image.new("L", (W, H)); db = ImageDraw.Draw(band)
+        db.polygon([(sx - 60, 0), (sx + 60, 0), (sx - 140, H), (sx - 260, H)], fill=255)
+        band = band.filter(ImageFilter.GaussianBlur(30))
+        shine = Image.new("RGBA", (W, H), (255, 240, 200, 0)); shine.putalpha(Image.fromarray((np.asarray(band, np.float32) * np.asarray(lay.split()[3], np.float32) / 255 * 0.9).astype(np.uint8)))
         text_c(dl, (W / 2, H / 2 + 60), "Pedro Pablo Rubens · hacia 1635 · Museo del Prado", F_ITAL, GOLD + (al,))
-        img.paste(lay, (0, 0), lay); return vignette(img)
+        img.paste(lay, (0, 0), lay); img.paste(shine, (0, 0), shine); return vignette(img)
     if name == "card_jupiter":
         img = Image.fromarray(np.clip(np.zeros((H, W, 3)) + np.array([20, 16, 30]), 0, 255).astype(np.uint8))
         if CARD is None: pass
@@ -303,12 +311,90 @@ def draw_caption(img, t):
         d.text((x, y), s, font=F_CAP, fill=(GOLD if h else (255, 255, 255)) + (int(255 * al),), anchor="lm"); x += w
     img = img.convert("RGB"); img.paste(lay, (0, 0), lay); return img
 
+# ---------------------------------------------------------------- efectos visuales
+from script_data import timings as _timings
+SCENE_STARTS = [a for (a, b, v0, d) in _timings()][1:]
+_fr = np.random.default_rng(9)
+def _sprite(r, soft=0.55):
+    yy, xx = np.mgrid[-r:r + 1, -r:r + 1]; d = np.sqrt(xx ** 2 + yy ** 2) / r
+    return np.clip(1 - d, 0, 1) ** (1 / soft) * (0.75 + 0.25 * (d > 0.8))
+SPRITES = {r: _sprite(r) for r in (3, 5, 8, 12, 18, 26)}
+DUST = [dict(x=_fr.uniform(0, W), y=_fr.uniform(0, H), vx=_fr.uniform(-14, 14), vy=_fr.uniform(-30, -6),
+             r=int(_fr.choice(list(SPRITES), p=[.3, .25, .2, .12, .08, .05])), ph=_fr.uniform(0, 6.28),
+             a=_fr.uniform(0.25, 0.8)) for _ in range(70)]
+GRAIN = [(_fr.normal(0, 1, (H // 2, W // 2)) * 6).astype(np.float32) for _ in range(6)]
+
+def add_particles(a, t, color, n=70, gain=1.0, fireflies=False):
+    col = np.array(color, np.float32)
+    for q in DUST[:n]:
+        x = (q["x"] + q["vx"] * t + 40 * np.sin(t * 0.5 + q["ph"])) % (W + 60) - 30
+        y = (q["y"] + q["vy"] * t) % (H + 60) - 30
+        tw = 0.5 + 0.5 * np.sin(t * (3.5 if fireflies else 1.3) + q["ph"] * 3)
+        if fireflies: tw = tw ** 3
+        sp = SPRITES[q["r"]]; r = q["r"]; x0, y0 = int(x) - r, int(y) - r
+        xa, ya = max(x0, 0), max(y0, 0); xb, yb = min(x0 + 2 * r + 1, W), min(y0 + 2 * r + 1, H)
+        if xa >= xb or ya >= yb: continue
+        s_ = sp[ya - y0:yb - y0, xa - x0:xb - x0, None]
+        a[ya:yb, xa:xb] += s_ * col * q["a"] * tw * gain
+
+def light_leak(a, t, strength=0.22):
+    yy, xx = np.mgrid[0:27, 0:48] / np.array([27, 48])[:, None, None]
+    f = np.zeros((27, 48, 3), np.float32)
+    for k, (c, sp) in enumerate([((255, 170, 80), 0.07), ((255, 120, 60), 0.05), ((255, 225, 160), 0.09)]):
+        cx = 0.5 + 0.55 * np.sin(t * sp * 6.28 + k * 2.1); cy = 0.3 + 0.35 * np.cos(t * sp * 4 + k)
+        g = np.exp(-(((xx - cx) * 1.7) ** 2 + (yy - cy) ** 2) / 0.09)
+        f += g[..., None] * np.array(c, np.float32)
+    big = np.asarray(Image.fromarray(np.clip(f, 0, 255).astype(np.uint8)).resize((W, H), Image.BICUBIC), np.float32)
+    a += big * strength * (0.75 + 0.25 * np.sin(t * 0.9))
+
+def shooting_star(a, t, period=4.5):
+    k = int(t // period); ph = (t % period) / 1.1
+    if ph > 1: return
+    r = np.random.default_rng(100 + k)
+    x0, y0 = r.uniform(200, W - 300), r.uniform(60, 500); ang = r.uniform(0.25, 0.6); L = 900
+    hx, hy = x0 + L * ph * np.cos(ang), y0 + L * ph * np.sin(ang)
+    lay = Image.new("L", (W, H)); d = ImageDraw.Draw(lay)
+    for i in range(12):
+        f0 = i / 12; tx, ty = hx - 260 * f0 * np.cos(ang), hy - 260 * f0 * np.sin(ang)
+        tx1, ty1 = hx - 260 * (f0 + 1 / 12) * np.cos(ang), hy - 260 * (f0 + 1 / 12) * np.sin(ang)
+        d.line([tx, ty, tx1, ty1], fill=int(255 * (1 - f0) * (1 - ph * 0.6)), width=3)
+    m = np.asarray(lay.filter(ImageFilter.GaussianBlur(1.2)), np.float32)[..., None] / 255
+    a += m * np.array([255, 245, 225], np.float32)
+
+def fx(img, t, name, p):
+    a = np.asarray(img, np.float32)
+    painting = name.startswith("p_") or name == "forest_title"
+    if painting:
+        light_leak(a, t, 0.28); add_particles(a, t, (255, 215, 150), 70, 1.5)
+    elif name in ("bear", "hunt"):
+        add_particles(a, t, (200, 255, 120), 40, 1.3, fireflies=True)
+    elif name in ("stars", "ursa", "ursa_spin", "sea"):
+        shooting_star(a, t)
+    elif name.startswith("card") or name == "end_card":
+        add_particles(a, t, (180, 120, 60), 30, 0.35)
+    # destello suave al empezar cada escena
+    for s0 in SCENE_STARTS:
+        dt = t - s0
+        if 0 <= dt < 0.45:
+            a += (1 - dt / 0.45) ** 2 * 85
+    g = GRAIN[int(t * 24) % len(GRAIN)]
+    a += np.repeat(np.repeat(g, 2, 0), 2, 1)[..., None]
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+
+def punch(img, x, amt=0.05):
+    """zoom de entrada: empieza un poco más cerca y se abre."""
+    z = 1 + amt * (1 - ease(x))
+    if z <= 1.0005: return img
+    w, h = W / z, H / z; x0, y0 = (W - w) / 2, (H - h) / 2
+    return img.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + w, y0 + h))
+
 def frame(t):
     TOT = total()
     for k, (a, b, name) in enumerate(SHOTS):
         if a <= t < b or k == len(SHOTS) - 1: break
     p = (t - a) / (b - a)
     img = shot(name, t, p)
+    if t - a < 0.8: img = punch(img, (t - a) / 0.8)
     # fundido cruzado corto entre planos
     XF = 0.35
     if k > 0 and t - a < XF:
@@ -317,7 +403,7 @@ def frame(t):
         img = Image.blend(prev, img, ease((t - a) / XF))
     if t < 0.5: img = Image.blend(Image.new("RGB", (W, H)), img, t / 0.5)
     if TOT - t < 1.0: img = Image.blend(Image.new("RGB", (W, H)), img, max(0, (TOT - t) / 1.0))
-    return draw_caption(img, t)
+    return fx(img, t, name, p)
 
 def render_range(args):
     i0, i1, path = args
