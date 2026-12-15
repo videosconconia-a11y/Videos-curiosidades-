@@ -533,3 +533,28 @@ Hay un solo motor para los 7 vídeos.
 No se usan estadísticas inventadas. Los ejemplos («mismo barrio, mismo café», el POV) son situaciones ilustrativas. La pantalla de reseña es una maqueta genérica («Tu Negocio»), sin marca de Google. El logo de Google solo aparece en la foto real de la tarjeta.
 
 **Tipografías nuevas** (Google Fonts, SIL OFL): Anton, Bebas Neue, Press Start 2P, Pacifico, Space Grotesk, Bungee y Caveat.
+
+---
+
+# Campaña por sectores: 7 vídeos animados (uno por sector)
+
+Basados en los guiones de [`campana_21_guiones.md`](campana_21_guiones.md). De cada sector se ha animado el concepto más visual. Duran entre 25 y 31 s: el briefing pedía 15–25 s y se suman el CTA y el cierre de like. Se generan con el mismo motor (`src/serie/Serie.tsx` + `audio/make_audio_serie.py`), al que se han añadido escenas, fondos, subtítulos, transiciones y ritmos nuevos.
+
+| Vídeo | Composición | Sector · concepto | Escena nueva | Estética | Voz | Música | Transición |
+|---|---|---|---|---|---|---|---|
+| `sector_hosteleria_9x16.mp4` | SectorHosteleria | Hostelería · «La cuenta y la reseña» | Carrera con cronómetro: buscar a mano vs. un toque; notificaciones en pantalla de bloqueo | Pizarra de bar con marco de madera, Permanent Marker, subtítulos de tiza | em_alex | rumba (cajón, palmas, rasgueo, cadencia andaluza) 104 bpm | persiana |
+| `sector_estetica_9x16.mp4` | SectorEstetica | Centro de uñas · «El toque final» | Plano macro a cámara lenta con visor REC, destello y purpurina | Rosa con brillos, Lobster | ef_dora | house 122 bpm | iris |
+| `sector_autoescuela_9x16.mp4` | SectorAutoescuela | Autoescuela · «¡Aprobado!» | Volante que gira, sello y confeti | Asfalto con líneas de carretera, Russo One, subtítulos tipo matrícula | em_santa | dembow 96 bpm | volante (giro) |
+| `sector_moviles_9x16.mp4` | SectorMoviles | Reparación de móviles · «30 móviles, 0 reseñas» | Contadores; búsqueda con dos fichas (ejemplo ficticio) | Placa de circuito con pulsos de luz, Orbitron, subtítulos LCD | em_alex | techno 124 bpm | corte RGB |
+| `sector_turismo_9x16.mp4` | SectorTurismo | Alquiler de coches/alojamiento · «Melilla en 10 segundos» | Ruta en un esquema de Melilla (no a escala) con paradas | Postal de correo aéreo, Abril Fatface | ef_dora | pop 112 bpm | barrido |
+| `sector_servicios_9x16.mp4` | SectorServicios | Servicios a domicilio · «La cartera» | Cartera de cuero que se abre y deja salir la tarjeta | Cuero con costuras, Bebas | em_santa | funk 104 bpm | giro 3D |
+| `sector_padel_9x16.mp4` | SectorPadel | Pádel · «Punto de oro» | Marcador de pádel: 40-40, punto de oro, juego | Pista azul con red y líneas, Russo One | em_alex | trap 140 bpm | zoom |
+
+**Normas de Google respetadas** (detalle en la sección 0 de los guiones):
+- No se promete ninguna puntuación: el cliente elige las estrellas.
+- No hay incentivos.
+- No se pide reseña solo a los contentos: la autoescuela dice expresamente «aprueben o no».
+- No sale competencia real; las fichas son genéricas y llevan la etiqueta «Ejemplo ficticio».
+- Las notificaciones son genéricas, sin la interfaz de Google.
+
+**Tipografías nuevas** (Google Fonts, SIL OFL): Permanent Marker, Russo One y Lobster.

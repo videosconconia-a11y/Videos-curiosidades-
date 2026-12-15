@@ -1,0 +1,217 @@
+{
+ "titulo": "30 móviles, 0 reseñas",
+ "voz": "em_alex",
+ "velocidad": 1.05,
+ "musica": {
+  "estilo": "techno",
+  "bpm": 124,
+  "volumen": 0.45
+ },
+ "tema": {
+  "fondo": [
+   "#06281A",
+   "#0A3322"
+  ],
+  "tinta": "#06281A",
+  "claro": "#FFFFFF",
+  "acento": "#19E68C",
+  "acento2": "#4DF0FF",
+  "titulo": "orbitron",
+  "texto": "spacegrotesk",
+  "decor": "circuito",
+  "entrada": "corte",
+  "subs": "lcd",
+  "camara": 1.0
+ },
+ "lineas": [
+  {
+   "id": "cuenta",
+   "escena": "cuenta",
+   "voz": "Arreglo treinta móviles a la semana. Reseñas nuevas: cero.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "cuenta",
+     "en": "treinta",
+     "sfx": "moneda"
+    },
+    {
+     "tipo": "cuenta",
+     "en": "cero",
+     "sfx": "error"
+    }
+   ],
+   "v": {
+    "layout": "contador",
+    "cifras": [
+     {
+      "n": 30,
+      "etiqueta": "móviles arreglados",
+      "emoji": "📱"
+     },
+     {
+      "n": 0,
+      "etiqueta": "reseñas nuevas",
+      "emoji": "⭐"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ficha",
+   "escena": "ficha",
+   "voz": "Se van felices… y el siguiente busca «reparar móvil» y elige por las opiniones.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "elige",
+     "en": "elige",
+     "sfx": "click"
+    }
+   ],
+   "v": {
+    "layout": "ficha",
+    "busqueda": "reparar móvil Melilla",
+    "fichas": [
+     {
+      "nombre": "Tu tienda",
+      "resenas": "Pocas reseñas",
+      "ultima": "hace meses",
+      "reciente": false,
+      "emoji": "🔧",
+      "color": "#D9E2EC"
+     },
+     {
+      "nombre": "Otra tienda",
+      "resenas": "Muchas reseñas",
+      "ultima": "ayer",
+      "reciente": true,
+      "emoji": "📲",
+      "color": "#CFF5E4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "toque",
+   "escena": "toque",
+   "voz": "Ahora, al entregar, el móvil recién arreglado toca la tarjeta.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "toque",
+     "en": "toca",
+     "sfx": "toque"
+    }
+   ],
+   "v": {
+    "layout": "toque",
+    "titulo": "Al entregar el móvil"
+   }
+  },
+  {
+   "id": "estrellas",
+   "escena": "estrellas",
+   "voz": "Y la primera prueba de que funciona… es dejar la reseña.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "estrella",
+     "en": "prueba",
+     "sfx": "nota",
+     "n": 5,
+     "paso": 0.12
+    },
+    {
+     "tipo": "escribe",
+     "en": "funciona",
+     "sfx": "click"
+    },
+    {
+     "tipo": "publicar",
+     "en": "reseña",
+     "sfx": "ding"
+    }
+   ],
+   "v": {
+    "layout": "pov",
+    "plano": "estrellas",
+    "texto": "Pantalla como nueva 📱"
+   }
+  },
+  {
+   "id": "qr",
+   "escena": "qr",
+   "voz": "¿Móvil sin NFC? La tarjeta lleva también un código QR.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "a",
+     "en": "nfc",
+     "sfx": "pop"
+    },
+    {
+     "tipo": "b",
+     "en": "codigo",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "dato",
+    "emoji": "🔳",
+    "titulo": "También QR",
+    "texto": "Para móviles sin NFC"
+   }
+  },
+  {
+   "id": "cta",
+   "escena": "cta",
+   "voz": "Tiendas de Melilla: te la llevamos y te la dejamos configurada.",
+   "pausa": 0.25,
+   "extra": 0.25,
+   "eventos": [
+    {
+     "tipo": "tarjeta",
+     "en": "tiendas",
+     "sfx": "impacto"
+    },
+    {
+     "tipo": "telefono",
+     "en": "llevamos",
+     "sfx": "whoosh"
+    }
+   ],
+   "v": {
+    "layout": "cta",
+    "titulo": "¿TIENES UNA TIENDA?"
+   }
+  },
+  {
+   "id": "like",
+   "escena": "like",
+   "voz": "Y dale like y síguenos si te gustan nuestros vídeos.",
+   "pausa": 0.2,
+   "extra": 1.3,
+   "eventos": [
+    {
+     "tipo": "like",
+     "en": "like",
+     "sfx": "like"
+    },
+    {
+     "tipo": "sigue",
+     "en": "siguenos",
+     "sfx": "sigue"
+    }
+   ],
+   "v": {
+    "layout": "like"
+   }
+  }
+ ]
+}

@@ -35,6 +35,11 @@ const FUENTES: Record<string, string> = {
   bungee: "bungee.ttf",
   archivo: "archivo-900-expanded.ttf",
   caveat: "caveat-700.ttf",
+  permanent: "permanent.ttf",
+  russo: "russo.ttf",
+  lobster: "lobster.ttf",
+  orbitron: "orbitron-900.ttf",
+  abril: "abril.ttf",
 };
 const fam = (k: string) => `Serie ${k}`;
 if (typeof document !== "undefined") {
@@ -165,6 +170,87 @@ const Fondo: React.FC = () => {
             <div key={k} style={{ position: "absolute", left: random(`nx${k}`) * 1080 - 60, top: random(`ny${k}`) * 1200 - 60, width: 120, height: 120, borderRadius: "50%", background: `radial-gradient(circle, ${k % 2 ? a : a2}55, transparent 70%)`, opacity: 0.5 + 0.5 * Math.sin(frame / 20 + k) }} />
           ))}
           {capa({ backgroundImage: "repeating-linear-gradient(0deg, rgba(0,0,0,0.18) 0 2px, transparent 2px 5px)" })}
+        </>
+      ) : null}
+      {d === "pizarra" ? (
+        <>
+          {capa({ background: `radial-gradient(ellipse at 30% 25%, rgba(255,255,255,0.10), transparent 50%), radial-gradient(ellipse at 75% 70%, rgba(255,255,255,0.07), transparent 55%)` })}
+          {["TAPAS", "MENÚ DEL DÍA", "☕ CAFÉ", "RACIONES", "POSTRES", "PINCHOS"].map((t, k) => (
+            <div key={k} style={{ position: "absolute", left: 40 + (k % 2) * 560 + random(`pz${k}`) * 80, top: 120 + k * 290, fontFamily: fam("permanent"), fontSize: 64, color: "rgba(255,255,255,0.09)", rotate: `${random(`pr${k}`) * 16 - 8}deg` }}>{t}</div>
+          ))}
+          {capa({ border: "26px solid #6B4423", boxShadow: "inset 0 0 0 6px #4A2E16, inset 0 0 80px rgba(0,0,0,0.6)" })}
+          <Grano fuerza={0.07} />
+        </>
+      ) : null}
+      {d === "rosa" ? (
+        <>
+          {capa({ background: `linear-gradient(160deg, ${bg}, ${a2}55 60%, ${a}44)` })}
+          {[a, a2, "#FFFFFF"].map((c, k) => (
+            <div key={k} style={{ position: "absolute", width: 640, height: 640, borderRadius: "50%", background: c, opacity: 0.3, filter: "blur(100px)", left: 540 + Math.sin(frame / 60 + k * 2) * 360 - 320, top: 900 + Math.cos(frame / 80 + k * 2.4) * 640 - 320 }} />
+          ))}
+          {Array.from({ length: 40 }).map((_, k) => (
+            <div key={k} style={{ position: "absolute", left: random(`rx${k}`) * 1080, top: random(`ry${k}`) * 1920, fontSize: 18 + random(`rs${k}`) * 34, color: k % 3 ? "#FFFFFF" : "#FFD54A", opacity: 0.2 + 0.8 * Math.max(0, Math.sin(frame / 9 + k * 1.7)), textShadow: "0 0 10px #FFF" }}>✦</div>
+          ))}
+        </>
+      ) : null}
+      {d === "asfalto" ? (
+        <>
+          {capa({ background: `radial-gradient(ellipse at 50% 40%, #4A4D52, ${bg} 75%)` })}
+          {capa({ left: 60, width: 18, background: "#F2C230", opacity: 0.85 })}
+          {capa({ left: "auto", right: 60, width: 18, background: "#F2C230", opacity: 0.85 })}
+          {Array.from({ length: 8 }).map((_, k) => (
+            <div key={k} style={{ position: "absolute", left: 525, width: 30, height: 150, top: ((k * 280 + frame * 14) % 2240) - 280, background: "#F5F5F5", opacity: 0.8 }} />
+          ))}
+          <Grano fuerza={0.12} />
+        </>
+      ) : null}
+      {d === "circuito" ? (
+        <>
+          {capa({ background: `radial-gradient(ellipse at 50% 40%, ${bg}, #03140C 80%)` })}
+          <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+            {Array.from({ length: 22 }).map((_, k) => {
+              const x0 = Math.floor(random(`cx0${k}`) * 12) * 90;
+              const y0 = Math.floor(random(`cy0${k}`) * 21) * 90;
+              const x1 = x0 + (random(`cx1${k}`) > 0.5 ? 1 : -1) * 270;
+              const y1 = y0 + 360;
+              const dpath = `M${x0},${y0} L${x0},${y0 + 180} L${x1},${y0 + 180} L${x1},${y1}`;
+              const t = ((frame * 6 + k * 97) % 900) / 900;
+              return (
+                <g key={k}>
+                  <path d={dpath} stroke={`${a2}55`} strokeWidth={6} fill="none" />
+                  <path d={dpath} stroke={a2} strokeWidth={8} fill="none" strokeDasharray="40 900" strokeDashoffset={-t * 940} style={{ filter: `drop-shadow(0 0 8px ${a2})` }} />
+                  <circle cx={x0} cy={y0} r={12} fill="none" stroke={`${a2}88`} strokeWidth={5} />
+                  <circle cx={x1} cy={y1} r={12} fill="none" stroke={`${a2}88`} strokeWidth={5} />
+                </g>
+              );
+            })}
+          </svg>
+        </>
+      ) : null}
+      {d === "postal" ? (
+        <>
+          {capa({ backgroundImage: "radial-gradient(rgba(120,90,50,0.10) 2px, transparent 2.5px)", backgroundSize: "26px 26px" })}
+          {capa({ border: "34px solid transparent", borderImage: `repeating-linear-gradient(45deg, ${a} 0 40px, #FFFFFF 40px 70px, ${a2} 70px 110px, #FFFFFF 110px 140px) 34` })}
+          <div style={{ position: "absolute", right: 70, top: 1620, width: 150, height: 180, background: "#FFF", border: `6px dashed ${a}`, rotate: "6deg", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: EMOJI, fontSize: 80 }}>🌊</div>
+          <Grano fuerza={0.07} />
+        </>
+      ) : null}
+      {d === "cuero" ? (
+        <>
+          {capa({ background: `radial-gradient(ellipse at 40% 30%, ${a}55, transparent 60%), radial-gradient(ellipse at 70% 90%, rgba(0,0,0,0.5), transparent 60%)` })}
+          {capa({ inset: 40, border: "6px dashed rgba(255,226,190,0.35)", borderRadius: 30 })}
+          <Grano fuerza={0.14} />
+        </>
+      ) : null}
+      {d === "pista" ? (
+        <>
+          {capa({ background: `linear-gradient(${bg}, ${oscuro(bg) ? "#0B2B66" : "#1E5BB8"})` })}
+          {capa({ inset: "120px 90px", border: "12px solid rgba(255,255,255,0.75)" })}
+          {capa({ top: 620, bottom: "auto", height: 12, left: 90, right: 90, background: "rgba(255,255,255,0.75)" })}
+          {capa({ top: 1300, bottom: "auto", height: 12, left: 90, right: 90, background: "rgba(255,255,255,0.75)" })}
+          {capa({ left: 534, right: "auto", width: 12, top: 620, bottom: 620, background: "rgba(255,255,255,0.75)" })}
+          {capa({ top: 950, bottom: "auto", height: 26, backgroundImage: "repeating-linear-gradient(90deg, rgba(20,20,20,0.7) 0 4px, transparent 4px 18px)", borderTop: "6px solid #EEE" })}
+          {capa({ background: `linear-gradient(115deg, transparent 30%, rgba(255,255,255,${0.06 + 0.03 * Math.sin(frame / 30)}) 45%, transparent 60%)` })}
         </>
       ) : null}
     </AbsoluteFill>
@@ -819,7 +905,441 @@ const Like: React.FC = () => {
   );
 };
 
-const LAYOUTS: Record<string, React.FC> = { gancho: Gancho, split: Split, sello: Sello, lista: Lista, paso: Paso, toque: Toque, pregunta: Pregunta, plano: Plano, hud: Hud, pov: Pov, dato: Dato, cta: Cta, like: Like };
+// ------------------------------------------------------------------ campaña por sectores: layouts nuevos
+/** Visor de cámara (REC, fps, esquinas) para planos «grabados». */
+const Visor: React.FC<{ fps?: string; color?: string }> = ({ fps: f = "120 FPS · SLOW MO", color = "#FFFFFF" }) => {
+  const frame = useCurrentFrame();
+  const esq = (st: React.CSSProperties) => <div style={{ position: "absolute", width: 90, height: 90, borderColor: color, borderStyle: "solid", borderWidth: 0, opacity: 0.85, ...st }} />;
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      {esq({ left: 50, top: 50, borderLeftWidth: 8, borderTopWidth: 8 })}
+      {esq({ right: 50, top: 50, borderRightWidth: 8, borderTopWidth: 8 })}
+      {esq({ left: 50, bottom: 50, borderLeftWidth: 8, borderBottomWidth: 8 })}
+      {esq({ right: 50, bottom: 50, borderRightWidth: 8, borderBottomWidth: 8 })}
+      <div style={{ position: "absolute", left: 90, top: 80, display: "flex", alignItems: "center", gap: 14, fontFamily: fam("spacegrotesk"), fontSize: 38, color }}>
+        <div style={{ width: 30, height: 30, borderRadius: 15, background: "#FF3040", opacity: Math.floor(frame / 15) % 2 ? 0.25 : 1 }} />
+        REC
+      </div>
+      <div style={{ position: "absolute", right: 90, top: 84, fontFamily: fam("spacegrotesk"), fontSize: 34, color }}>{f}</div>
+    </AbsoluteFill>
+  );
+};
+
+/** Carrera: buscar a mano (arriba, con cronómetro) frente a un toque (abajo). */
+const Crono: React.FC = () => {
+  const { ev1, tema, dur } = useC();
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const esc = ev1("escribe", 6);
+  const cansa = ev1("cansa", dur * 0.45);
+  const toque = ev1("toque", dur * 0.7);
+  const abre = ev1("abre", toque + 12);
+  const fase2 = toque - 36;
+  const seg = (Math.max(0, Math.min(frame, cansa) - esc) / fps) * 4;
+  const estados: string[] = [];
+  let s = "";
+  for (const meta of ["bar de taps", "bar de tapas cent"]) {
+    while (!meta.startsWith(s)) {
+      s = s.slice(0, -1);
+      estados.push(s);
+    }
+    while (s.length < meta.length) {
+      s = meta.slice(0, s.length + 1);
+      estados.push(s);
+    }
+  }
+  const k = Math.floor((frame - esc) / 2);
+  const texto = k < 0 ? "" : estados[Math.min(k, estados.length - 1)];
+  const finTeclea = esc + estados.length * 2;
+  const scroll = ip(frame, [finTeclea, cansa], [0, 900], (t) => t);
+  const muerto = frame >= cansa;
+  const p2 = muelle(frame, fase2, fps, 13, 150);
+  const panel = (top: number, fondo: string): React.CSSProperties => ({ position: "absolute", left: 0, right: 0, top, height: 940, background: fondo, overflow: "hidden" });
+  return (
+    <AbsoluteFill>
+      <div style={{ ...panel(0, "rgba(20,14,12,0.78)"), filter: muerto && frame >= fase2 ? "grayscale(1) brightness(0.55)" : "none" }}>
+        <div style={{ position: "absolute", left: 60, top: 70, fontFamily: fam(tema.titulo), fontSize: 92, color: "#F3EDE2" }}>SIN TARJETA</div>
+        <Movil ancho={320} style={{ left: 90, top: 210 }}>
+          <div style={{ position: "absolute", inset: 0, background: "#F4F4F6" }}>
+            <div style={{ position: "absolute", left: 14, right: 14, top: 70, height: 56, borderRadius: 28, background: "#FFF", boxShadow: "0 3px 10px rgba(0,0,0,0.15)", display: "flex", alignItems: "center", padding: "0 18px", fontFamily: "Inter, Arial", fontSize: 24, color: "#222", gap: 8 }}>
+              🔍 {texto}
+              <span style={{ width: 3, height: 28, background: "#2563EB", opacity: Math.floor(frame / 8) % 2 }} />
+            </div>
+            <div style={{ position: "absolute", left: 14, right: 14, top: 150, translate: `0 ${-scroll}px` }}>
+              {Array.from({ length: 14 }).map((_, r) => (
+                <div key={r} style={{ height: 110, marginBottom: 14, borderRadius: 16, background: "#FFF", padding: 14, display: "flex", gap: 12, opacity: frame >= finTeclea ? 1 : 0 }}>
+                  <div style={{ width: 80, height: 80, borderRadius: 12, background: ["#E6D3C2", "#CFE0D8", "#D8D2E8"][r % 3] }} />
+                  <div style={{ flex: 1 }}>
+                    <div style={{ height: 16, width: `${60 + random(`cr${r}`) * 35}%`, background: "#BBB", borderRadius: 8 }} />
+                    <div style={{ height: 12, width: "40%", background: "#DDD", borderRadius: 6, marginTop: 14 }} />
+                    <div style={{ height: 12, width: "70%", background: "#E5E5E5", borderRadius: 6, marginTop: 10 }} />
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </Movil>
+        <div style={{ position: "absolute", left: 470, top: 250, width: 520, textAlign: "center" }}>
+          <div style={{ fontSize: 120, fontFamily: EMOJI, rotate: `${muerto ? 0 : Math.sin(frame / 3) * 8}deg` }}>⏱️</div>
+          <div style={{ fontFamily: fam("orbitron"), fontSize: 120, color: muerto ? "#FF5A5A" : "#FFD166", textShadow: `0 0 24px ${muerto ? "#FF5A5A" : "#FFD166"}` }}>{`00:${String(Math.floor(seg)).padStart(2, "0")}`}</div>
+          <div style={{ fontFamily: fam("spacegrotesk"), fontSize: 34, color: "#BBB", marginTop: 8 }}>⏩ cámara rápida</div>
+        </div>
+        {muerto ? (
+          <Pop en={cansa} style={{ left: 470, top: 640, width: 520, display: "flex", justifyContent: "center" }} rot={-6}>
+            <div style={{ background: "#FF5A5A", color: "#FFF", fontFamily: fam(tema.titulo), fontSize: 52, padding: "10px 26px", borderRadius: 16, whiteSpace: "nowrap" }}>❌ Se cansa y se va</div>
+          </Pop>
+        ) : null}
+      </div>
+      <div style={{ ...panel(960, tema.acento), translate: `0 ${(1 - p2) * 960}px` }}>
+        <div style={{ position: "absolute", left: 60, top: 50, fontFamily: fam(tema.titulo), fontSize: 92, color: oscuro(tema.acento) ? "#FFF" : "#1B1B1B" }}>CON TARJETA</div>
+        <Tarjeta ancho={330} rx={24} ry={-10} style={{ left: 90, top: 180 }} />
+        <Ondas en={toque} x={255} y={340} color="#FFFFFF" />
+        <Movil ancho={210} pantalla={frame >= abre ? "pantallas/resena.png" : "pantallas/bloqueo.png"} brillo={frame >= abre ? ip(frame, [abre, abre + 12], [1, 0]) : 0} style={{ left: interpolate(ip(frame, [fase2 + 10, toque], [0, 1]), [0, 1], [760, 330]), top: interpolate(ip(frame, [fase2 + 10, toque], [0, 1]), [0, 1], [300, 150]), rotate: "-8deg" }} />
+        {frame >= abre ? (
+          <Pop en={abre} style={{ left: 600, top: 230, display: "flex", flexDirection: "column", alignItems: "center", gap: 10 }}>
+            <div style={{ width: 170, height: 170, borderRadius: "50%", background: "#1FA855", color: "#FFF", fontSize: 120, display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 0 0 14px rgba(255,255,255,0.35)" }}>✓</div>
+            <div style={{ fontFamily: fam(tema.titulo), fontSize: 60, color: oscuro(tema.acento) ? "#FFF" : "#1B1B1B" }}>1 toque</div>
+          </Pop>
+        ) : null}
+      </div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 936, height: 48, background: "#FFF8EE", scale: `${p2} 1`, boxShadow: "0 0 30px rgba(255,248,238,0.8)" }} />
+    </AbsoluteFill>
+  );
+};
+
+/** Pantalla de bloqueo con notificaciones genéricas de «Nueva reseña» que se apilan. */
+const Notifs: React.FC = () => {
+  const { linea, ev, tema, fg } = useC();
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const es = ev("notif");
+  const items = linea.v.items as string[];
+  const vistas = es.filter((e) => frame >= e).length;
+  const vib = es.some((e) => frame >= e && frame < e + 10) ? Math.sin(frame * 2.6) * 9 : 0;
+  return (
+    <AbsoluteFill>
+      {linea.v.titulo ? <Titulo tam={92} style={{ position: "absolute", left: 40, right: 40, top: 130, color: fg }}>{linea.v.titulo}</Titulo> : null}
+      <div style={{ position: "absolute", left: 260, top: linea.v.titulo ? 380 : 250, translate: `${vib}px 0`, rotate: `${vib * 0.3}deg` }}>
+        <Movil ancho={560} style={{ left: 0, top: 0 }}>
+          <div style={{ position: "absolute", inset: 0, background: `linear-gradient(170deg, ${tema.acento2}, ${tema.acento} 70%, #111)` }} />
+          <div style={{ position: "absolute", left: 0, right: 0, top: 110, textAlign: "center", fontFamily: fam("spacegrotesk"), fontSize: 130, color: "#FFF", letterSpacing: -2 }}>21:47</div>
+          <div style={{ position: "absolute", left: 0, right: 0, top: 270, textAlign: "center", fontFamily: fam("spacegrotesk"), fontSize: 30, color: "rgba(255,255,255,0.85)" }}>viernes</div>
+          <div style={{ position: "absolute", left: 18, right: 18, top: 360, display: "flex", flexDirection: "column", gap: 16 }}>
+            {items
+              .slice(0, vistas)
+              .map((txt, k) => ({ txt, k }))
+              .reverse()
+              .map(({ txt, k }) => {
+                const p = muelle(frame, es[k], fps, 12, 220);
+                return (
+                  <div key={k} style={{ background: "rgba(255,255,255,0.9)", borderRadius: 30, padding: "18px 20px", display: "flex", gap: 16, alignItems: "center", translate: `0 ${(1 - p) * -80}px`, opacity: Math.min(1, p * 1.5), boxShadow: "0 10px 24px rgba(0,0,0,0.2)" }}>
+                    <div style={{ width: 76, height: 76, borderRadius: 20, background: tema.acento, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: EMOJI, fontSize: 44, flexShrink: 0 }}>⭐</div>
+                    <div style={{ flex: 1, fontFamily: fam("spacegrotesk"), color: "#1B1B1B" }}>
+                      <div style={{ display: "flex", justifyContent: "space-between", fontSize: 28 }}>
+                        <span>Nueva reseña</span>
+                        <span style={{ color: "#777", fontSize: 22 }}>ahora</span>
+                      </div>
+                      <div style={{ fontSize: 26, color: "#444", marginTop: 4 }}>{txt}</div>
+                    </div>
+                  </div>
+                );
+              })}
+          </div>
+        </Movil>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+/** Plano macro a cámara lenta: el objeto (emoji) se acerca a la tarjeta; destello y purpurina. */
+const Macro: React.FC = () => {
+  const { linea, ev1, tema, dur } = useC();
+  const frame = useCurrentFrame();
+  const t = ev1("toque", dur * 0.45);
+  const ab = ev1("abre", t + 20);
+  const a = ip(frame, [0, t], [0, 1], Easing.inOut(Easing.sin));
+  const colores = [tema.acento, tema.acento2, "#FFD54A", "#FFFFFF"];
+  return (
+    <AbsoluteFill>
+      <Tarjeta ancho={560} rx={18} ry={16} style={{ left: 110, top: 470, scale: String(1 + 0.04 * a) }} />
+      <Ondas en={t} x={390} y={750} color={tema.acento} />
+      <Emoji e={linea.v.emoji ?? "💅"} tam={520} style={{ position: "absolute", left: interpolate(a, [0, 1], [720, 420]), top: interpolate(a, [0, 1], [1250, 600]), rotate: `${interpolate(a, [0, 1], [25, -8])}deg`, filter: "drop-shadow(0 40px 40px rgba(0,0,0,0.35))" }} />
+      {frame >= t
+        ? Array.from({ length: 46 }).map((_, k) => {
+            const ang = random(`ma${k}`) * Math.PI * 2;
+            const p = ip(frame, [t, t + 34], [0, 1]);
+            const d = (150 + random(`md${k}`) * 520) * p;
+            return <div key={k} style={{ position: "absolute", left: 400 + Math.cos(ang) * d, top: 760 + Math.sin(ang) * d + p * p * 120, fontSize: 30 + random(`ms${k}`) * 50, color: colores[k % 4], opacity: 1 - p, rotate: `${p * 300}deg`, textShadow: `0 0 12px ${colores[k % 4]}` }}>✦</div>;
+          })
+        : null}
+      {frame >= t ? <AbsoluteFill style={{ background: "#FFF", opacity: ip(frame, [t, t + 9], [0.85, 0]) }} /> : null}
+      <Pop en={ab} style={{ left: 0, right: 0, top: 1290, display: "flex", justifyContent: "center" }}>
+        <div style={{ background: "#FFFFFF", color: "#1B1B1B", fontFamily: fam(tema.titulo), fontSize: 70, padding: "14px 46px", borderRadius: 80, boxShadow: `0 0 50px ${tema.acento}` }}>✓ {linea.v.texto ?? "Reseña abierta"}</div>
+      </Pop>
+      <Visor />
+    </AbsoluteFill>
+  );
+};
+
+/** ¡Aprobado!: volante que gira, sello y confeti. */
+const Volante: React.FC<{ giro: number }> = ({ giro }) => (
+  <svg width={560} height={560} viewBox="-140 -140 280 280" style={{ rotate: `${giro}deg` }}>
+    <circle r={120} fill="none" stroke="#1C1C1C" strokeWidth={30} />
+    <circle r={120} fill="none" stroke="#3A3A3A" strokeWidth={8} strokeDasharray="6 10" />
+    <circle r={38} fill="#2A2A2A" stroke="#111" strokeWidth={6} />
+    {[90, 210, 330].map((a) => (
+      <rect key={a} x={-14} y={30} width={28} height={82} rx={10} fill="#262626" transform={`rotate(${a - 90})`} />
+    ))}
+    <circle r={14} fill="#C9C9C9" />
+  </svg>
+);
+const Aprobado: React.FC = () => {
+  const { linea, ev1, tema, dur, fg } = useC();
+  const frame = useCurrentFrame();
+  const ap = ev1("aprobado", 10);
+  const giro = frame < ap ? ip(frame, [0, ap], [-260, 0], Easing.out(Easing.cubic)) : Math.sin((frame - ap) / 6) * 6 * Math.exp(-(frame - ap) / 30);
+  const ps = frame >= ap ? ip(frame, [ap, ap + 6], [3, 1], Easing.in(Easing.quad)) : 0;
+  const golpe = frame >= ap ? Math.exp(-(frame - ap) / 4) * Math.sin((frame - ap) * 2.2) * 16 : 0;
+  const col = [tema.acento, tema.acento2, "#FFFFFF", "#FF4D6D", "#4DD4FF"];
+  return (
+    <AbsoluteFill style={{ translate: `${golpe}px ${-golpe}px` }}>
+      <div style={{ position: "absolute", left: 260, top: 300 }}>
+        <Volante giro={giro} />
+      </div>
+      {frame >= ap ? (
+        <div style={{ position: "absolute", left: 0, right: 0, top: 940, display: "flex", justifyContent: "center", scale: String(ps), rotate: "-6deg" }}>
+          <div style={{ border: `14px solid ${tema.acento}`, borderRadius: 26, padding: "4px 44px", fontFamily: fam(tema.titulo), fontSize: 120, whiteSpace: "nowrap", color: tema.acento, background: "rgba(0,0,0,0.35)", textShadow: "0 6px 0 rgba(0,0,0,0.4)" }}>{linea.v.sello ?? "¡APROBADO!"}</div>
+        </div>
+      ) : null}
+      {frame >= ap
+        ? Array.from({ length: 90 }).map((_, k) => {
+            const t0 = ap + random(`cd${k}`) * 20;
+            const y = -60 + (frame - t0) * (9 + random(`cv${k}`) * 9);
+            if (frame < t0 || y > 2000) return null;
+            return <div key={k} style={{ position: "absolute", left: random(`cx${k}`) * 1080 + Math.sin((frame - t0) / 6 + k) * 40, top: y, width: 22, height: 36, background: col[k % 5], rotate: `${(frame - t0) * (5 + k % 7)}deg`, borderRadius: 4 }} />;
+          })
+        : null}
+      {linea.v.titulo ? <Titulo tam={84} style={{ position: "absolute", left: 40, right: 40, top: 1230, color: fg, opacity: ip(frame, [ap + 12, ap + 22], [0, 1]) }}>{linea.v.titulo}</Titulo> : null}
+      <div style={{ position: "absolute", left: 0, top: 0, width: 1, height: dur }} />
+    </AbsoluteFill>
+  );
+};
+
+/** Contadores grandes que suben (o se quedan en cero). */
+const Contador: React.FC = () => {
+  const { linea, ev, tema } = useC();
+  const frame = useCurrentFrame();
+  const es = ev("cuenta");
+  const cifras = linea.v.cifras as { n: number; etiqueta: string; emoji: string }[];
+  return (
+    <AbsoluteFill>
+      {cifras.map((c, k) => {
+        const en = es[k] ?? 1e9;
+        const val = Math.round(ip(frame, [en, en + 26], [0, c.n], Easing.out(Easing.quad)));
+        const cero = c.n === 0;
+        const sh = cero && frame >= en ? Math.sin((frame - en) * 2) * Math.exp(-(frame - en) / 10) * 22 : 0;
+        const color = cero ? "#FF4D4D" : tema.acento2;
+        return (
+          <div key={k} style={{ position: "absolute", left: 70, right: 70, top: 200 + k * 640, height: 580, borderRadius: 40, background: cero ? "rgba(60,8,14,0.85)" : "rgba(0,0,0,0.55)", border: `6px solid ${color}`, boxShadow: `0 0 40px ${color}66, inset 0 0 40px ${color}33`, opacity: ip(frame, [en - 8, en + 2], [0, 1]), translate: `${sh}px ${(1 - ip(frame, [en - 8, en + 4], [0, 1])) * 80}px`, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 6 }}>
+            <Emoji e={c.emoji} tam={120} />
+            <div style={{ fontFamily: fam("russo"), fontSize: 250, lineHeight: 1, color, textShadow: `0 0 30px ${color}` }}>{val}</div>
+            <div style={{ fontFamily: fam(tema.texto), fontSize: 58, color: "#FFFFFF", textAlign: "center" }}>{c.etiqueta}</div>
+          </div>
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+
+/** Búsqueda local con dos fichas genéricas (ejemplo ficticio): el cliente elige la que tiene reseñas recientes. */
+const Ficha: React.FC = () => {
+  const { linea, ev1, tema, dur } = useC();
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const v = linea.v;
+  const el = ev1("elige", dur * 0.7);
+  const q = String(v.busqueda);
+  const n = Math.floor(ip(frame, [2, 2 + q.length * 1.4], [0, q.length], (t) => t));
+  const fichas = v.fichas as { nombre: string; resenas: string; ultima: string; reciente: boolean; emoji: string; color: string }[];
+  const gana = fichas.findIndex((f) => f.reciente);
+  const cur = ip(frame, [el - 22, el - 2], [0, 1], Easing.inOut(Easing.cubic));
+  const yGana = 470 + gana * 430 + 170;
+  return (
+    <AbsoluteFill>
+      <div style={{ position: "absolute", left: 70, right: 70, top: 220, height: 120, borderRadius: 60, background: "#FFFFFF", boxShadow: "0 14px 30px rgba(0,0,0,0.3)", display: "flex", alignItems: "center", padding: "0 40px", gap: 20, fontFamily: "Inter, Arial", fontSize: 50, color: "#222" }}>
+        <span style={{ fontFamily: EMOJI }}>🔍</span>
+        {q.slice(0, n)}
+        <span style={{ width: 4, height: 56, background: tema.acento, opacity: Math.floor(frame / 8) % 2 }} />
+      </div>
+      {fichas.map((f, k) => {
+        const en = 2 + q.length * 1.4 + k * 6;
+        const p = muelle(frame, en, fps, 13, 180);
+        const elegida = frame >= el && k === gana;
+        const apagada = frame >= el && k !== gana;
+        return (
+          <div key={k} style={{ position: "absolute", left: 70, right: 70, top: 470 + k * 430, height: 380, borderRadius: 34, background: "#FFFFFF", padding: 30, display: "flex", gap: 30, boxShadow: elegida ? `0 0 0 10px ${tema.acento2}, 0 20px 50px rgba(0,0,0,0.35)` : "0 20px 40px rgba(0,0,0,0.3)", opacity: Math.min(1, p) * (apagada ? 0.45 : 1), scale: String((0.9 + 0.1 * Math.min(1, p)) * (elegida ? 1 + 0.04 * ip(frame, [el, el + 8], [0, 1]) : 1)), filter: apagada ? "grayscale(1)" : "none" }}>
+            <div style={{ width: 300, height: 320, borderRadius: 24, background: f.color, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: EMOJI, fontSize: 150, flexShrink: 0 }}>{f.emoji}</div>
+            <div style={{ display: "flex", flexDirection: "column", justifyContent: "center", gap: 16, fontFamily: fam("spacegrotesk"), color: "#1B1B1B" }}>
+              <div style={{ fontSize: 56 }}>{f.nombre}</div>
+              <div style={{ fontSize: 40, color: "#555" }}>{f.resenas}</div>
+              <div style={{ fontSize: 38, padding: "8px 18px", borderRadius: 14, background: f.reciente ? "#DFF6E6" : "#FDE2E2", color: f.reciente ? "#137A3A" : "#B3261E", alignSelf: "flex-start" }}>Última: {f.ultima}</div>
+            </div>
+          </div>
+        );
+      })}
+      <div style={{ position: "absolute", left: interpolate(cur, [0, 1], [900, 620]), top: interpolate(cur, [0, 1], [1500, yGana]), fontFamily: EMOJI, fontSize: 130, opacity: frame >= el - 24 ? 1 : 0, scale: frame >= el && frame < el + 6 ? "0.85" : "1" }}>👆</div>
+      <div style={{ position: "absolute", right: 80, top: 1360, fontFamily: fam("spacegrotesk"), fontSize: 30, color: "rgba(255,255,255,0.75)" }}>Ejemplo ficticio</div>
+    </AbsoluteFill>
+  );
+};
+
+/** Ruta por un esquema de Melilla (no a escala): coche que recorre paradas. */
+const RUTA: [number, number][] = [
+  [260, 1290],
+  [690, 1080],
+  [805, 610],
+  [430, 760],
+  [600, 1330],
+];
+const Ruta: React.FC = () => {
+  const { linea, ev, tema } = useC();
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const es = ev("parada");
+  const paradas = linea.v.paradas as { e: string; t: string }[];
+  let x = RUTA[0][0];
+  let y = RUTA[0][1];
+  for (let k = 0; k < paradas.length; k++) {
+    const desde = k === 0 ? Math.max(0, es[0] - 30) : es[k - 1];
+    const p = ip(frame, [desde, es[k] ?? 1e9], [0, 1], Easing.inOut(Easing.cubic));
+    if (p <= 0) break;
+    x = interpolate(p, [0, 1], [RUTA[k][0], RUTA[k + 1][0]]);
+    y = interpolate(p, [0, 1], [RUTA[k][1], RUTA[k + 1][1]]);
+  }
+  const tierra = "M0,0 L600,0 C680,200 640,430 740,520 C890,540 900,700 760,760 C670,880 720,1080 700,1240 C690,1360 650,1460 630,1600 L0,1600 Z";
+  return (
+    <AbsoluteFill>
+      <svg width={1080} height={1600} style={{ position: "absolute", left: 0, top: 120 }}>
+        <defs>
+          <linearGradient id="mar" x1="0" x2="1">
+            <stop offset="0" stopColor="#3FA7D6" />
+            <stop offset="1" stopColor="#1D6FA3" />
+          </linearGradient>
+        </defs>
+        <rect width={1080} height={1600} fill="url(#mar)" />
+        {Array.from({ length: 12 }).map((_, k) => (
+          <path key={k} d={`M${760 + (k % 3) * 100 + ((frame * 0.6) % 40)},${100 + k * 130} q20,-14 40,0 t40,0`} stroke="rgba(255,255,255,0.5)" strokeWidth={5} fill="none" />
+        ))}
+        <path d={tierra} fill="#F2E3C6" stroke="#FFFFFF" strokeWidth={10} />
+        {Array.from({ length: 18 }).map((_, k) => (
+          <rect key={k} x={60 + (k % 6) * 90} y={300 + Math.floor(k / 6) * 260} width={60} height={60} rx={8} fill="#E5D2AE" />
+        ))}
+        <polyline points={RUTA.map((p) => p.join(",")).join(" ")} fill="none" stroke={tema.acento} strokeWidth={12} strokeDasharray="4 26" strokeLinecap="round" />
+      </svg>
+      {paradas.map((pa, k) => (
+        <Pop key={k} en={es[k] ?? 1e9} style={RUTA[k + 1][0] > 650 ? { right: 1080 - RUTA[k + 1][0] - 60, top: RUTA[k + 1][1] + 120 - 150 } : { left: RUTA[k + 1][0] - 60, top: RUTA[k + 1][1] + 120 - 150 }}>
+          <div style={{ display: "flex", flexDirection: "column", alignItems: RUTA[k + 1][0] > 650 ? "flex-end" : "flex-start" }}>
+            <div style={{ background: "#FFFFFF", borderRadius: 26, padding: "10px 22px", display: "flex", alignItems: "center", gap: 12, boxShadow: "0 12px 24px rgba(0,0,0,0.3)", whiteSpace: "nowrap", border: `5px solid ${tema.acento}` }}>
+              <span style={{ fontFamily: EMOJI, fontSize: 60 }}>{pa.e}</span>
+              <span style={{ fontFamily: fam(tema.texto), fontSize: 44, color: "#1B1B1B" }}>{pa.t}</span>
+            </div>
+            <div style={{ width: 0, height: 0, borderLeft: "18px solid transparent", borderRight: "18px solid transparent", borderTop: `24px solid ${tema.acento}` }} />
+          </div>
+        </Pop>
+      ))}
+      <div style={{ position: "absolute", left: x - 70, top: y + 120 - 70, fontFamily: EMOJI, fontSize: 130, filter: "drop-shadow(0 10px 10px rgba(0,0,0,0.35))", translate: `0 ${Math.sin(frame / 2) * 2}px` }}>🚗</div>
+      <div style={{ position: "absolute", right: 60, top: 160, width: 120, height: 120, borderRadius: 60, background: "rgba(255,255,255,0.9)", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: fam("russo"), fontSize: 46, color: "#1D6FA3" }}>N↑</div>
+      <div style={{ position: "absolute", left: 40, top: 1420, fontFamily: fam("spacegrotesk"), fontSize: 30, color: "#5B4A2E", background: "rgba(255,255,255,0.75)", padding: "6px 16px", borderRadius: 10 }}>Esquema · no a escala</div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: fps * 0 }} />
+    </AbsoluteFill>
+  );
+};
+
+/** Cartera de cuero que se abre y deja salir la tarjeta. */
+const Cartera: React.FC = () => {
+  const { linea, ev1, fg } = useC();
+  const frame = useCurrentFrame();
+  const ab = ev1("abre", 15);
+  const sa = ev1("sale", ab + 25);
+  const giro = ip(frame, [ab - 2, ab + 18], [0, -168], Easing.inOut(Easing.cubic));
+  const sube = ip(frame, [sa - 4, sa + 22], [0, 1]);
+  const cuero = (c1: string, c2: string): React.CSSProperties => ({ background: `radial-gradient(circle at 30% 20%, ${c1}, ${c2})`, borderRadius: 34, boxShadow: "0 30px 60px rgba(0,0,0,0.45)" });
+  const costura: React.CSSProperties = { position: "absolute", inset: 18, border: "4px dashed rgba(255,226,190,0.55)", borderRadius: 22 };
+  return (
+    <AbsoluteFill style={{ perspective: 2200 }}>
+      <div style={{ position: "absolute", left: 150, top: 640, width: 780, height: 520, transformStyle: "preserve-3d", transform: "rotateX(14deg)" }}>
+        <div style={{ position: "absolute", inset: 0, ...cuero("#7A4A2A", "#3E2414") }}>
+          <div style={costura} />
+          {[0, 1, 2].map((k) => (
+            <div key={k} style={{ position: "absolute", left: 60, right: 60, top: 70 + k * 40, height: 70, borderRadius: 12, background: ["#2D5DA8", "#C8A24A", "#8A8A8A"][k], opacity: 0.85 }} />
+          ))}
+        </div>
+        <div style={{ position: "absolute", left: 160, top: 40, translate: `0 ${-sube * 640}px`, scale: String(1 + sube * 0.35), zIndex: sube > 0.4 ? 5 : 1 }}>
+          <Tarjeta ancho={460} rx={0} ry={0} style={{ position: "relative" }} />
+        </div>
+        <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 300, ...cuero("#8A5532", "#4A2C18"), zIndex: 3 }}>
+          <div style={costura} />
+        </div>
+        <div style={{ position: "absolute", inset: 0, transformOrigin: "0% 50%", transform: `rotateY(${giro}deg)`, zIndex: giro > -90 ? 6 : 0, ...cuero(giro > -90 ? "#94603A" : "#5A361E", giro > -90 ? "#4E2E19" : "#2E1A0E") }}>
+          <div style={costura} />
+          {giro > -90 ? <div style={{ position: "absolute", right: 60, top: "50%", width: 70, height: 70, borderRadius: 35, background: "#C9A15A", translate: "0 -50%", boxShadow: "inset 0 0 0 8px #8B6A30" }} /> : null}
+        </div>
+      </div>
+      {linea.v.titulo ? <Titulo tam={96} style={{ position: "absolute", left: 40, right: 40, top: 1250, color: fg, opacity: ip(frame, [sa + 10, sa + 20], [0, 1]) }}>{linea.v.titulo}</Titulo> : null}
+    </AbsoluteFill>
+  );
+};
+
+/** Marcador de pádel: 40-40, punto de oro, juego. */
+const Marcador: React.FC = () => {
+  const { linea, ev, ev1, tema, dur } = useC();
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const es = ev("punto");
+  const oro = es[1] ?? dur * 0.4;
+  const gana = ev1("gana", oro + 30);
+  const ganado = frame >= gana;
+  const fila = (nombre: string, sets: number, juegos: number, pts: string, luz: boolean) => (
+    <div style={{ display: "flex", alignItems: "center", height: 150, borderTop: "4px solid #1F2B44", padding: "0 30px", gap: 20 }}>
+      <div style={{ flex: 1, fontFamily: fam("russo"), fontSize: 60, color: "#E8EEF9" }}>{nombre}</div>
+      <div style={{ width: 90, textAlign: "center", fontFamily: fam("orbitron"), fontSize: 70, color: "#8FA3C8" }}>{sets}</div>
+      <div style={{ width: 90, textAlign: "center", fontFamily: fam("orbitron"), fontSize: 70, color: "#8FA3C8" }}>{juegos}</div>
+      <div style={{ width: 250, textAlign: "center", fontFamily: fam("orbitron"), fontSize: pts.length > 2 ? 56 : 90, color: luz ? "#7CFF6B" : "#FFD54A", textShadow: `0 0 20px ${luz ? "#7CFF6B" : "#FFD54A"}`, opacity: frame >= es[0] && !ganado && Math.floor(frame / 6) % 2 ? 0.5 : 1 }}>{pts}</div>
+    </div>
+  );
+  const tb = ip(frame, [oro - 20, gana], [0, 1], (t) => t);
+  const bx = interpolate(tb, [0, 1], [120, 860]);
+  const by = 1250 - Math.abs(Math.sin(tb * Math.PI * 3)) * 260;
+  return (
+    <AbsoluteFill>
+      <div style={{ position: "absolute", left: 70, right: 70, top: 230, borderRadius: 30, background: "#0A1020", border: "8px solid #2C3A55", boxShadow: "0 30px 60px rgba(0,0,0,0.5)", overflow: "hidden" }}>
+        <div style={{ display: "flex", alignItems: "center", height: 100, padding: "0 30px", gap: 20, fontFamily: fam("russo"), fontSize: 38, color: "#8FA3C8" }}>
+          <div style={{ flex: 1 }}>SET 3 · {linea.v.club ?? "CLUB"}</div>
+          <div style={{ width: 90, textAlign: "center" }}>S</div>
+          <div style={{ width: 90, textAlign: "center" }}>J</div>
+          <div style={{ width: 250, textAlign: "center" }}>PUNTOS</div>
+        </div>
+        {fila("NOSOTROS", 1, ganado ? 6 : 5, ganado ? "JUEGO" : "40", ganado)}
+        {fila("RIVALES", 1, 5, "40", false)}
+      </div>
+      {frame >= oro && !ganado ? (
+        <Pop en={oro} style={{ left: 0, right: 0, top: 820, display: "flex", justifyContent: "center" }} rot={-4}>
+          <div style={{ background: "#FFD54A", color: "#1B1B1B", fontFamily: fam("russo"), fontSize: 100, padding: "10px 50px", borderRadius: 20, boxShadow: "0 0 50px #FFD54A" }}>PUNTO DE ORO</div>
+        </Pop>
+      ) : null}
+      {ganado ? (
+        <Pop en={gana} style={{ left: 0, right: 0, top: 820, display: "flex", justifyContent: "center" }} rot={3}>
+          <div style={{ background: tema.acento2, color: "#1B1B1B", fontFamily: fam("russo"), fontSize: 70, whiteSpace: "nowrap", padding: "10px 40px", borderRadius: 20 }}>¡JUEGO Y PARTIDO!</div>
+        </Pop>
+      ) : null}
+      {frame >= oro - 20 && frame < gana + 4 ? <div style={{ position: "absolute", left: bx - 60, top: by - 60, fontFamily: EMOJI, fontSize: 120, rotate: `${frame * 12}deg` }}>🎾</div> : null}
+      {ganado ? <Ondas en={gana} x={860} y={1250} color="#7CFF6B" /> : null}
+      <div style={{ position: "absolute", width: 1, height: fps * 0 }} />
+    </AbsoluteFill>
+  );
+};
+
+const LAYOUTS: Record<string, React.FC> = { crono: Crono, notifs: Notifs, macro: Macro, aprobado: Aprobado, contador: Contador, ficha: Ficha, ruta: Ruta, cartera: Cartera, marcador: Marcador, gancho: Gancho, split: Split, sello: Sello, lista: Lista, paso: Paso, toque: Toque, pregunta: Pregunta, plano: Plano, hud: Hud, pov: Pov, dato: Dato, cta: Cta, like: Like };
 const SIN_SUBS = ["gancho", "like", "cta"];
 
 // ------------------------------------------------------------------ subtítulos palabra a palabra
@@ -836,7 +1356,7 @@ const Subs: React.FC = () => {
   const g = grupos.find((gr, k) => frame >= gr[0].from - 3 && frame < (grupos[k + 1]?.[0].from ?? gr[gr.length - 1].to + 20) - 3);
   if (!g) return null;
   const st = tema.subs;
-  const base: React.CSSProperties = { position: "absolute", left: 60, right: 60, top: linea.v.layout === "split" ? 1520 : 1560, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "4px 16px", textAlign: "center" };
+  const base: React.CSSProperties = { position: "absolute", left: 60, right: 60, top: linea.v.layout === "split" ? 1520 : linea.v.layout === "pov" && linea.v.plano === "estrellas" ? 1690 : 1560, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "4px 16px", textAlign: "center" };
   const caja: Record<string, React.CSSProperties> = {
     pastilla: { background: "rgba(255,255,255,0.95)", borderRadius: 60, padding: "14px 36px", boxShadow: "0 12px 30px rgba(0,0,0,0.25)" },
     subrayado: { background: "#111", padding: "10px 26px" },
@@ -844,10 +1364,14 @@ const Subs: React.FC = () => {
     pixel: { background: "#000", border: "6px solid #FFF", padding: "18px 22px" },
     caja: { background: tema.tinta, borderRadius: 18, padding: "12px 30px" },
     neon: { background: "rgba(13,2,33,0.55)", borderRadius: 20, padding: "6px 26px" },
+    tiza: { background: "rgba(20,30,24,0.75)", borderRadius: 14, padding: "8px 26px", border: "3px solid rgba(255,255,255,0.35)" },
+    brillo: { background: "rgba(255,255,255,0.92)", borderRadius: 60, padding: "12px 36px", boxShadow: `0 0 40px ${tema.acento}` },
+    matricula: { background: "#F7F7F2", border: "6px solid #111", borderRadius: 14, padding: "8px 28px 8px 90px", position: "relative", backgroundImage: "linear-gradient(90deg, #1846B0 0 64px, transparent 64px)" },
+    lcd: { background: "rgba(0,0,0,0.8)", border: `4px solid ${tema.acento2}`, borderRadius: 10, padding: "10px 26px", boxShadow: `0 0 24px ${tema.acento2}66` },
   };
-  const colorBase: Record<string, string> = { pastilla: "#1B1B1B", subrayado: "#FFFFFF", etiqueta: "#3B1F12", pixel: "#FFFFFF", caja: "#FFFFFF", neon: "#FFFFFF" };
-  const font = st === "pixel" ? fam("pressstart") : st === "etiqueta" ? fam("fraunces") : st === "subrayado" ? fam("anton") : st === "neon" ? fam("bebas") : fam("spacegrotesk");
-  const tam = st === "pixel" ? 34 : st === "neon" ? 92 : st === "subrayado" ? 70 : 60;
+  const colorBase: Record<string, string> = { tiza: "#F3F1E8", brillo: "#2B1B2E", matricula: "#111111", lcd: "#B8FFD0", pastilla: "#1B1B1B", subrayado: "#FFFFFF", etiqueta: "#3B1F12", pixel: "#FFFFFF", caja: "#FFFFFF", neon: "#FFFFFF" };
+  const font = st === "tiza" ? fam("permanent") : st === "matricula" ? fam("russo") : st === "lcd" ? fam("orbitron") : st === "brillo" ? fam("spacegrotesk") : st === "pixel" ? fam("pressstart") : st === "etiqueta" ? fam("fraunces") : st === "subrayado" ? fam("anton") : st === "neon" ? fam("bebas") : fam("spacegrotesk");
+  const tam = st === "lcd" ? 46 : st === "tiza" || st === "matricula" ? 58 : st === "pixel" ? 34 : st === "neon" ? 92 : st === "subrayado" ? 70 : 60;
   return (
     <div style={base}>
       <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "4px 16px", ...caja[st] }}>
@@ -874,6 +1398,17 @@ const Entrada: React.FC<{ tipo: string; children: React.ReactNode }> = ({ tipo, 
   if (tipo === "cortina") return <AbsoluteFill style={{ clipPath: `inset(0 0 0 ${(1 - p) * 100}%)` }}>{children}<AbsoluteFill style={{ background: tema.acento, clipPath: `inset(0 ${p * 100}% 0 0)`, opacity: 1 - p }} /></AbsoluteFill>;
   if (tipo === "zoom") return <AbsoluteFill style={{ scale: String(interpolate(p, [0, 1], [1.5, 1])), filter: `blur(${(1 - p) * 16}px)`, opacity: Math.min(1, p * 2) }}>{children}</AbsoluteFill>;
   if (tipo === "giro") return <AbsoluteFill style={{ perspective: 2400 }}><AbsoluteFill style={{ transform: `rotateY(${(1 - p) * -90}deg)`, transformOrigin: "0% 50%" }}>{children}</AbsoluteFill></AbsoluteFill>;
+  if (tipo === "iris") return <AbsoluteFill style={{ clipPath: `circle(${p * 120}% at 50% 45%)` }}>{children}</AbsoluteFill>;
+  if (tipo === "persiana")
+    return (
+      <AbsoluteFill>
+        {children}
+        {Array.from({ length: 10 }).map((_, k) => (
+          <div key={k} style={{ position: "absolute", left: 0, right: 0, top: k * 192, height: 192 * (1 - ip(frame, [k * 0.5, 7 + k * 0.5], [0, 1])), background: tema.acento }} />
+        ))}
+      </AbsoluteFill>
+    );
+  if (tipo === "volante") return <AbsoluteFill style={{ rotate: `${(1 - p) * -120}deg`, scale: String(0.4 + 0.6 * p), opacity: Math.min(1, p * 2), filter: `blur(${(1 - p) * 10}px)` }}>{children}</AbsoluteFill>;
   if (tipo === "barrido") return <AbsoluteFill style={{ translate: `${(1 - p) * 1080}px 0`, rotate: `${(1 - p) * 6}deg` }}>{children}</AbsoluteFill>;
   if (tipo === "pixel") {
     const n = 12;

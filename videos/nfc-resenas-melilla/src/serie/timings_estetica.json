@@ -1,0 +1,718 @@
+{
+ "fps": 30,
+ "total": 899,
+ "escenas": [
+  {
+   "id": "gancho",
+   "from": 0,
+   "dur": 97
+  },
+  {
+   "id": "macro",
+   "from": 97,
+   "dur": 137
+  },
+  {
+   "id": "estrellas",
+   "from": 234,
+   "dur": 120
+  },
+  {
+   "id": "antes",
+   "from": 354,
+   "dur": 145
+  },
+  {
+   "id": "dato",
+   "from": 499,
+   "dur": 115
+  },
+  {
+   "id": "cta",
+   "from": 614,
+   "dur": 157
+  },
+  {
+   "id": "like",
+   "from": 771,
+   "dur": 128
+  }
+ ],
+ "eventos": [
+  {
+   "escena": "gancho",
+   "linea": "gancho",
+   "tipo": "golpe",
+   "k": 0,
+   "f": 8
+  },
+  {
+   "escena": "macro",
+   "linea": "macro",
+   "tipo": "toque",
+   "k": 0,
+   "f": 136
+  },
+  {
+   "escena": "macro",
+   "linea": "macro",
+   "tipo": "abre",
+   "k": 0,
+   "f": 203
+  },
+  {
+   "escena": "estrellas",
+   "linea": "estrellas",
+   "tipo": "estrella",
+   "k": 0,
+   "f": 237
+  },
+  {
+   "escena": "estrellas",
+   "linea": "estrellas",
+   "tipo": "estrella",
+   "k": 1,
+   "f": 241
+  },
+  {
+   "escena": "estrellas",
+   "linea": "estrellas",
+   "tipo": "estrella",
+   "k": 2,
+   "f": 244
+  },
+  {
+   "escena": "estrellas",
+   "linea": "estrellas",
+   "tipo": "estrella",
+   "k": 3,
+   "f": 248
+  },
+  {
+   "escena": "estrellas",
+   "linea": "estrellas",
+   "tipo": "estrella",
+   "k": 4,
+   "f": 252
+  },
+  {
+   "escena": "estrellas",
+   "linea": "estrellas",
+   "tipo": "escribe",
+   "k": 0,
+   "f": 272
+  },
+  {
+   "escena": "estrellas",
+   "linea": "estrellas",
+   "tipo": "publicar",
+   "k": 0,
+   "f": 327
+  },
+  {
+   "escena": "antes",
+   "linea": "antes",
+   "tipo": "despues",
+   "k": 0,
+   "f": 452
+  },
+  {
+   "escena": "dato",
+   "linea": "dato",
+   "tipo": "a",
+   "k": 0,
+   "f": 508
+  },
+  {
+   "escena": "dato",
+   "linea": "dato",
+   "tipo": "b",
+   "k": 0,
+   "f": 552
+  },
+  {
+   "escena": "cta",
+   "linea": "cta",
+   "tipo": "tarjeta",
+   "k": 0,
+   "f": 618
+  },
+  {
+   "escena": "cta",
+   "linea": "cta",
+   "tipo": "telefono",
+   "k": 0,
+   "f": 696
+  },
+  {
+   "escena": "like",
+   "linea": "like",
+   "tipo": "like",
+   "k": 0,
+   "f": 788
+  },
+  {
+   "escena": "like",
+   "linea": "like",
+   "tipo": "sigue",
+   "k": 0,
+   "f": 802
+  }
+ ],
+ "lineas": [
+  {
+   "id": "gancho",
+   "escena": "gancho",
+   "from": 4,
+   "to": 88
+  },
+  {
+   "id": "macro",
+   "escena": "macro",
+   "from": 101,
+   "to": 224
+  },
+  {
+   "id": "estrellas",
+   "escena": "estrellas",
+   "from": 237,
+   "to": 345
+  },
+  {
+   "id": "antes",
+   "escena": "antes",
+   "from": 358,
+   "to": 489
+  },
+  {
+   "id": "dato",
+   "escena": "dato",
+   "from": 503,
+   "to": 602
+  },
+  {
+   "id": "cta",
+   "escena": "cta",
+   "from": 618,
+   "to": 761
+  },
+  {
+   "id": "like",
+   "escena": "like",
+   "from": 775,
+   "to": 860
+  }
+ ],
+ "palabras": [
+  {
+   "w": "El",
+   "from": 4,
+   "to": 7,
+   "linea": "gancho"
+  },
+  {
+   "w": "toque",
+   "from": 8,
+   "to": 15,
+   "linea": "gancho"
+  },
+  {
+   "w": "final",
+   "from": 17,
+   "to": 26,
+   "linea": "gancho"
+  },
+  {
+   "w": "de",
+   "from": 28,
+   "to": 30,
+   "linea": "gancho"
+  },
+  {
+   "w": "cada",
+   "from": 31,
+   "to": 38,
+   "linea": "gancho"
+  },
+  {
+   "w": "manicura…",
+   "from": 40,
+   "to": 63,
+   "linea": "gancho"
+  },
+  {
+   "w": "no",
+   "from": 65,
+   "to": 68,
+   "linea": "gancho"
+  },
+  {
+   "w": "es",
+   "from": 69,
+   "to": 72,
+   "linea": "gancho"
+  },
+  {
+   "w": "el",
+   "from": 74,
+   "to": 85,
+   "linea": "gancho"
+  },
+  {
+   "w": "brillo.",
+   "from": 85,
+   "to": 87,
+   "linea": "gancho"
+  },
+  {
+   "w": "Es",
+   "from": 101,
+   "to": 104,
+   "linea": "macro"
+  },
+  {
+   "w": "este:",
+   "from": 105,
+   "to": 113,
+   "linea": "macro"
+  },
+  {
+   "w": "la",
+   "from": 119,
+   "to": 123,
+   "linea": "macro"
+  },
+  {
+   "w": "clienta",
+   "from": 124,
+   "to": 135,
+   "linea": "macro"
+  },
+  {
+   "w": "acerca",
+   "from": 136,
+   "to": 149,
+   "linea": "macro"
+  },
+  {
+   "w": "el",
+   "from": 149,
+   "to": 151,
+   "linea": "macro"
+  },
+  {
+   "w": "móvil",
+   "from": 152,
+   "to": 160,
+   "linea": "macro"
+  },
+  {
+   "w": "a",
+   "from": 161,
+   "to": 163,
+   "linea": "macro"
+  },
+  {
+   "w": "la",
+   "from": 164,
+   "to": 166,
+   "linea": "macro"
+  },
+  {
+   "w": "tarjeta…",
+   "from": 168,
+   "to": 189,
+   "linea": "macro"
+  },
+  {
+   "w": "y",
+   "from": 190,
+   "to": 192,
+   "linea": "macro"
+  },
+  {
+   "w": "se",
+   "from": 194,
+   "to": 200,
+   "linea": "macro"
+  },
+  {
+   "w": "abre",
+   "from": 203,
+   "to": 207,
+   "linea": "macro"
+  },
+  {
+   "w": "su",
+   "from": 208,
+   "to": 222,
+   "linea": "macro"
+  },
+  {
+   "w": "reseña.",
+   "from": 222,
+   "to": 224,
+   "linea": "macro"
+  },
+  {
+   "w": "Elige",
+   "from": 237,
+   "to": 245,
+   "linea": "estrellas"
+  },
+  {
+   "w": "sus",
+   "from": 247,
+   "to": 251,
+   "linea": "estrellas"
+  },
+  {
+   "w": "estrellas,",
+   "from": 252,
+   "to": 268,
+   "linea": "estrellas"
+  },
+  {
+   "w": "escribe:",
+   "from": 272,
+   "to": 284,
+   "linea": "estrellas"
+  },
+  {
+   "w": "«me",
+   "from": 291,
+   "to": 294,
+   "linea": "estrellas"
+  },
+  {
+   "w": "encanta,",
+   "from": 295,
+   "to": 309,
+   "linea": "estrellas"
+  },
+  {
+   "w": "repito».",
+   "from": 312,
+   "to": 323,
+   "linea": "estrellas"
+  },
+  {
+   "w": "Publicar.",
+   "from": 327,
+   "to": 343,
+   "linea": "estrellas"
+  },
+  {
+   "w": "Antes:",
+   "from": 358,
+   "to": 368,
+   "linea": "antes"
+  },
+  {
+   "w": "«luego",
+   "from": 370,
+   "to": 378,
+   "linea": "antes"
+  },
+  {
+   "w": "te",
+   "from": 381,
+   "to": 384,
+   "linea": "antes"
+  },
+  {
+   "w": "la",
+   "from": 385,
+   "to": 388,
+   "linea": "antes"
+  },
+  {
+   "w": "pongo»…",
+   "from": 389,
+   "to": 400,
+   "linea": "antes"
+  },
+  {
+   "w": "y",
+   "from": 401,
+   "to": 408,
+   "linea": "antes"
+  },
+  {
+   "w": "nunca",
+   "from": 410,
+   "to": 425,
+   "linea": "antes"
+  },
+  {
+   "w": "llegaba.",
+   "from": 435,
+   "to": 447,
+   "linea": "antes"
+  },
+  {
+   "w": "Ahora:",
+   "from": 452,
+   "to": 454,
+   "linea": "antes"
+  },
+  {
+   "w": "la",
+   "from": 456,
+   "to": 464,
+   "linea": "antes"
+  },
+  {
+   "w": "deja",
+   "from": 465,
+   "to": 473,
+   "linea": "antes"
+  },
+  {
+   "w": "antes",
+   "from": 474,
+   "to": 476,
+   "linea": "antes"
+  },
+  {
+   "w": "de",
+   "from": 478,
+   "to": 487,
+   "linea": "antes"
+  },
+  {
+   "w": "irse.",
+   "from": 487,
+   "to": 489,
+   "linea": "antes"
+  },
+  {
+   "w": "Sin",
+   "from": 503,
+   "to": 507,
+   "linea": "dato"
+  },
+  {
+   "w": "pilas",
+   "from": 508,
+   "to": 519,
+   "linea": "dato"
+  },
+  {
+   "w": "y",
+   "from": 522,
+   "to": 523,
+   "linea": "dato"
+  },
+  {
+   "w": "sin",
+   "from": 525,
+   "to": 529,
+   "linea": "dato"
+  },
+  {
+   "w": "apps:",
+   "from": 531,
+   "to": 541,
+   "linea": "dato"
+  },
+  {
+   "w": "la",
+   "from": 549,
+   "to": 551,
+   "linea": "dato"
+  },
+  {
+   "w": "energía",
+   "from": 552,
+   "to": 566,
+   "linea": "dato"
+  },
+  {
+   "w": "se",
+   "from": 567,
+   "to": 570,
+   "linea": "dato"
+  },
+  {
+   "w": "la",
+   "from": 571,
+   "to": 573,
+   "linea": "dato"
+  },
+  {
+   "w": "da",
+   "from": 574,
+   "to": 575,
+   "linea": "dato"
+  },
+  {
+   "w": "el",
+   "from": 576,
+   "to": 578,
+   "linea": "dato"
+  },
+  {
+   "w": "propio",
+   "from": 579,
+   "to": 588,
+   "linea": "dato"
+  },
+  {
+   "w": "móvil.",
+   "from": 589,
+   "to": 600,
+   "linea": "dato"
+  },
+  {
+   "w": "Centros",
+   "from": 618,
+   "to": 629,
+   "linea": "cta"
+  },
+  {
+   "w": "de",
+   "from": 629,
+   "to": 634,
+   "linea": "cta"
+  },
+  {
+   "w": "uñas",
+   "from": 635,
+   "to": 643,
+   "linea": "cta"
+  },
+  {
+   "w": "y",
+   "from": 644,
+   "to": 649,
+   "linea": "cta"
+  },
+  {
+   "w": "estética",
+   "from": 650,
+   "to": 661,
+   "linea": "cta"
+  },
+  {
+   "w": "de",
+   "from": 662,
+   "to": 664,
+   "linea": "cta"
+  },
+  {
+   "w": "Melilla:",
+   "from": 666,
+   "to": 679,
+   "linea": "cta"
+  },
+  {
+   "w": "te",
+   "from": 691,
+   "to": 693,
+   "linea": "cta"
+  },
+  {
+   "w": "la",
+   "from": 694,
+   "to": 696,
+   "linea": "cta"
+  },
+  {
+   "w": "llevamos",
+   "from": 696,
+   "to": 709,
+   "linea": "cta"
+  },
+  {
+   "w": "con",
+   "from": 711,
+   "to": 714,
+   "linea": "cta"
+  },
+  {
+   "w": "tus",
+   "from": 715,
+   "to": 720,
+   "linea": "cta"
+  },
+  {
+   "w": "colores",
+   "from": 721,
+   "to": 734,
+   "linea": "cta"
+  },
+  {
+   "w": "y",
+   "from": 736,
+   "to": 738,
+   "linea": "cta"
+  },
+  {
+   "w": "configurada.",
+   "from": 738,
+   "to": 760,
+   "linea": "cta"
+  },
+  {
+   "w": "Y",
+   "from": 775,
+   "to": 777,
+   "linea": "like"
+  },
+  {
+   "w": "dale",
+   "from": 777,
+   "to": 787,
+   "linea": "like"
+  },
+  {
+   "w": "like",
+   "from": 788,
+   "to": 798,
+   "linea": "like"
+  },
+  {
+   "w": "y",
+   "from": 799,
+   "to": 801,
+   "linea": "like"
+  },
+  {
+   "w": "síguenos",
+   "from": 802,
+   "to": 815,
+   "linea": "like"
+  },
+  {
+   "w": "si",
+   "from": 816,
+   "to": 819,
+   "linea": "like"
+  },
+  {
+   "w": "te",
+   "from": 820,
+   "to": 824,
+   "linea": "like"
+  },
+  {
+   "w": "gustan",
+   "from": 824,
+   "to": 833,
+   "linea": "like"
+  },
+  {
+   "w": "nuestros",
+   "from": 834,
+   "to": 845,
+   "linea": "like"
+  },
+  {
+   "w": "vídeos.",
+   "from": 845,
+   "to": 858,
+   "linea": "like"
+  }
+ ]
+}

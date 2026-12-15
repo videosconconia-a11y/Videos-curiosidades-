@@ -1,0 +1,28 @@
+1
+00:00:00,150 --> 00:00:03,359
+Esto es lo que tarda tu cliente en dejarte una reseña.
+
+2
+00:00:03,709 --> 00:00:09,114
+Sin tarjeta: buscar el bar, acertar con el nombre, bajar, encontrar el botón… y a mitad, se cansa.
+
+3
+00:00:09,464 --> 00:00:12,822
+Con tarjeta: un toque, y la reseña se abre sola. Sin apps.
+
+4
+00:00:13,172 --> 00:00:17,298
+Va junto a la cuenta o en cada mesa, y quien quiere, la usa en segundos.
+
+5
+00:00:17,648 --> 00:00:21,219
+Y tú, detrás de la barra, vas viendo llegar opiniones nuevas.
+
+6
+00:00:21,669 --> 00:00:26,605
+Bares y restaurantes de Melilla: te la llevamos al local y te la dejamos configurada.
+
+7
+00:00:26,955 --> 00:00:29,907
+Y dale like y síguenos si te gustan nuestros vídeos.
+

@@ -1,0 +1,28 @@
+1
+00:00:00,150 --> 00:00:03,693
+Arreglo treinta móviles a la semana. Reseñas nuevas: cero.
+
+2
+00:00:04,043 --> 00:00:08,659
+Se van felices… y el siguiente busca «reparar móvil» y elige por las opiniones.
+
+3
+00:00:09,009 --> 00:00:12,581
+Ahora, al entregar, el móvil recién arreglado toca la tarjeta.
+
+4
+00:00:12,931 --> 00:00:16,139
+Y la primera prueba de que funciona… es dejar la reseña.
+
+5
+00:00:16,489 --> 00:00:20,167
+¿Móvil sin NFC? La tarjeta lleva también un código QR.
+
+6
+00:00:20,617 --> 00:00:24,145
+Tiendas de Melilla: te la llevamos y te la dejamos configurada.
+
+7
+00:00:24,495 --> 00:00:27,448
+Y dale like y síguenos si te gustan nuestros vídeos.
+

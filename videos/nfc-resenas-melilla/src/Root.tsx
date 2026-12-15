@@ -13,6 +13,20 @@ import g_donde from "../audio/serie/donde.json";
 import t_donde from "./serie/timings_donde.json";
 import g_pov from "../audio/serie/pov.json";
 import t_pov from "./serie/timings_pov.json";
+import g_hosteleria from "../audio/serie/hosteleria.json";
+import t_hosteleria from "./serie/timings_hosteleria.json";
+import g_estetica from "../audio/serie/estetica.json";
+import t_estetica from "./serie/timings_estetica.json";
+import g_autoescuela from "../audio/serie/autoescuela.json";
+import t_autoescuela from "./serie/timings_autoescuela.json";
+import g_moviles from "../audio/serie/moviles.json";
+import t_moviles from "./serie/timings_moviles.json";
+import g_turismo from "../audio/serie/turismo.json";
+import t_turismo from "./serie/timings_turismo.json";
+import g_cartera from "../audio/serie/cartera.json";
+import t_cartera from "./serie/timings_cartera.json";
+import g_padel from "../audio/serie/padel.json";
+import t_padel from "./serie/timings_padel.json";
 import { Composition, Still } from "remotion";
 import { Anuncio } from "./Anuncio";
 import { AnuncioV2 } from "./AnuncioV2";
@@ -81,6 +95,13 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="PreguntasFrecuentes" component={Serie} defaultProps={{ g: g_faq as unknown as Guion, T: t_faq as Tiempos, audio: "mezcla_faq.wav" }} durationInFrames={t_faq.total} fps={t_faq.fps} width={1080} height={1920} />
       <Composition id="DondeLaPongo" component={Serie} defaultProps={{ g: g_donde as unknown as Guion, T: t_donde as Tiempos, audio: "mezcla_donde.wav" }} durationInFrames={t_donde.total} fps={t_donde.fps} width={1080} height={1920} />
       <Composition id="PovCliente" component={Serie} defaultProps={{ g: g_pov as unknown as Guion, T: t_pov as Tiempos, audio: "mezcla_pov.wav" }} durationInFrames={t_pov.total} fps={t_pov.fps} width={1080} height={1920} />
+      <Composition id="SectorHosteleria" component={Serie} defaultProps={{ g: g_hosteleria as unknown as Guion, T: t_hosteleria as Tiempos, audio: "mezcla_hosteleria.wav" }} durationInFrames={t_hosteleria.total} fps={t_hosteleria.fps} width={1080} height={1920} />
+      <Composition id="SectorEstetica" component={Serie} defaultProps={{ g: g_estetica as unknown as Guion, T: t_estetica as Tiempos, audio: "mezcla_estetica.wav" }} durationInFrames={t_estetica.total} fps={t_estetica.fps} width={1080} height={1920} />
+      <Composition id="SectorAutoescuela" component={Serie} defaultProps={{ g: g_autoescuela as unknown as Guion, T: t_autoescuela as Tiempos, audio: "mezcla_autoescuela.wav" }} durationInFrames={t_autoescuela.total} fps={t_autoescuela.fps} width={1080} height={1920} />
+      <Composition id="SectorMoviles" component={Serie} defaultProps={{ g: g_moviles as unknown as Guion, T: t_moviles as Tiempos, audio: "mezcla_moviles.wav" }} durationInFrames={t_moviles.total} fps={t_moviles.fps} width={1080} height={1920} />
+      <Composition id="SectorTurismo" component={Serie} defaultProps={{ g: g_turismo as unknown as Guion, T: t_turismo as Tiempos, audio: "mezcla_turismo.wav" }} durationInFrames={t_turismo.total} fps={t_turismo.fps} width={1080} height={1920} />
+      <Composition id="SectorServicios" component={Serie} defaultProps={{ g: g_cartera as unknown as Guion, T: t_cartera as Tiempos, audio: "mezcla_cartera.wav" }} durationInFrames={t_cartera.total} fps={t_cartera.fps} width={1080} height={1920} />
+      <Composition id="SectorPadel" component={Serie} defaultProps={{ g: g_padel as unknown as Guion, T: t_padel as Tiempos, audio: "mezcla_padel.wav" }} durationInFrames={t_padel.total} fps={t_padel.fps} width={1080} height={1920} />
     </>
   );
 };

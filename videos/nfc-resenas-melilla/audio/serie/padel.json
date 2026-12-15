@@ -1,0 +1,166 @@
+{
+ "titulo": "Punto de oro",
+ "voz": "em_alex",
+ "velocidad": 1.05,
+ "musica": {
+  "estilo": "trap",
+  "bpm": 140,
+  "volumen": 0.5
+ },
+ "tema": {
+  "fondo": [
+   "#1E5BB8",
+   "#174A99"
+  ],
+  "tinta": "#0B2B66",
+  "claro": "#FFFFFF",
+  "acento": "#C6F432",
+  "acento2": "#FF7A3D",
+  "titulo": "russo",
+  "texto": "spacegrotesk",
+  "decor": "pista",
+  "entrada": "zoom",
+  "subs": "pastilla",
+  "camara": 1.1
+ },
+ "lineas": [
+  {
+   "id": "marcador",
+   "escena": "marcador",
+   "voz": "Cuarenta iguales. Punto de oro… ¡y partido!",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "punto",
+     "en": "cuarenta",
+     "sfx": "impacto"
+    },
+    {
+     "tipo": "punto",
+     "en": "oro",
+     "sfx": "subida"
+    },
+    {
+     "tipo": "gana",
+     "en": "partido",
+     "sfx": "sello"
+    }
+   ],
+   "v": {
+    "layout": "marcador",
+    "club": "MELILLA"
+   }
+  },
+  {
+   "id": "gancho",
+   "escena": "gancho",
+   "voz": "Pero el mejor golpe del día… no es ese.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "golpe",
+     "en": "golpe",
+     "sfx": "impacto"
+    }
+   ],
+   "v": {
+    "layout": "gancho",
+    "enfasis": [
+     "mejor",
+     "golpe"
+    ],
+    "emoji": "🎾"
+   }
+  },
+  {
+   "id": "toque",
+   "escena": "toque",
+   "voz": "Es este: salir de la pista, tocar la tarjeta y contar qué tal el club.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "toque",
+     "en": "tocar",
+     "sfx": "toque"
+    }
+   ],
+   "v": {
+    "layout": "toque",
+    "titulo": "A la salida de la pista"
+   }
+  },
+  {
+   "id": "antes",
+   "escena": "antes",
+   "voz": "Sin tarjeta: ducha, cena, lunes… y la reseña nunca llega. Con tarjeta: la dejan sin quitarse las zapatillas.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "despues",
+     "en": "con",
+     "sfx": "impacto"
+    }
+   ],
+   "v": {
+    "layout": "split",
+    "antes": {
+     "emoji": "🚿",
+     "texto": "Ducha, cena, lunes… y nada"
+    },
+    "despues": {
+     "emoji": "👟",
+     "texto": "Sin quitarse las zapatillas"
+    }
+   }
+  },
+  {
+   "id": "cta",
+   "escena": "cta",
+   "voz": "Clubes de pádel y gimnasios de Melilla: te la llevamos configurada.",
+   "pausa": 0.25,
+   "extra": 0.25,
+   "eventos": [
+    {
+     "tipo": "tarjeta",
+     "en": "clubes",
+     "sfx": "impacto"
+    },
+    {
+     "tipo": "telefono",
+     "en": "llevamos",
+     "sfx": "whoosh"
+    }
+   ],
+   "v": {
+    "layout": "cta",
+    "titulo": "¿TIENES UN CLUB?"
+   }
+  },
+  {
+   "id": "like",
+   "escena": "like",
+   "voz": "Y dale like y síguenos si te gustan nuestros vídeos.",
+   "pausa": 0.2,
+   "extra": 1.3,
+   "eventos": [
+    {
+     "tipo": "like",
+     "en": "like",
+     "sfx": "like"
+    },
+    {
+     "tipo": "sigue",
+     "en": "siguenos",
+     "sfx": "sigue"
+    }
+   ],
+   "v": {
+    "layout": "like"
+   }
+  }
+ ]
+}

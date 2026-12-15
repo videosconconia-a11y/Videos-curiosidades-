@@ -198,7 +198,17 @@ def env(x, a=0.005, dec=6.0):
     return np.minimum(1, x / a) * np.exp(-x * dec)
 
 
+_KS = {}
+
+
 def ks(f, d, brillo=0.5, decae=0.996):
+    clave = (round(f, 2), round(d, 3), brillo, decae)
+    if clave not in _KS:
+        _KS[clave] = _ks(f, d, brillo, decae)
+    return _KS[clave]
+
+
+def _ks(f, d, brillo=0.5, decae=0.996):
     n = int(d * SR)
     p = max(2, int(SR / f))
     buf = rng.uniform(-1, 1, p)
@@ -254,6 +264,9 @@ PROGS = {
     "techno": [(45, [69, 72, 76]), (45, [69, 72, 76]), (41, [69, 72, 77]), (43, [67, 71, 74])],
     "pop": [(48, [64, 67, 72]), (43, [62, 67, 71]), (45, [64, 69, 72]), (41, [65, 69, 72])],
     "trap": [(44, [68, 71, 75]), (40, [64, 68, 71]), (47, [66, 71, 75]), (42, [66, 69, 73])],
+    "rumba": [(45, [57, 60, 64, 69]), (43, [55, 59, 62, 67]), (41, [53, 57, 60, 65]), (40, [52, 56, 59, 64])],  # cadencia andaluza
+    "house": [(41, [65, 68, 72]), (37, [65, 68, 73]), (39, [67, 70, 75]), (36, [67, 72, 75])],
+    "dembow": [(45, [69, 72, 76]), (41, [65, 69, 72]), (43, [67, 71, 74]), (40, [64, 67, 71])],
 }
 PROG = PROGS[ESTILO]
 b, i = 0.0, 0
@@ -358,6 +371,49 @@ while b < TOTAL - 0.2:
             put(mus, pad([m + 12 for m in ch], B * 4) * 1.4, b, 1)
             for h, m in enumerate(ch):
                 put(mus, np.sin(2 * np.pi * hz(m + 24) * x_(0.4)) * env(x_(0.4), 0.003, 7) * 0.05, b + h * B / 2 + B, 1)
+    elif ESTILO == "rumba":
+        # cajón (grave en 1 y 3, golpe agudo en 2 y 4), palmas a contratiempo y rasgueo de guitarra
+        if cmp in (0, 2):
+            put(mus, kick(70, 140, 18), b, 0.5)
+        if cmp in (1, 3):
+            put(mus, hp(snare(0.5), 900), b, 0.8)
+        for h in (0.5, 0.75):
+            put(mus, clap(), b + h * B, 0.22 if h == 0.5 else 0.12)
+        for h, (dirn, g) in enumerate(((1, 0.10), (-1, 0.06), (1, 0.08), (1, 0.05))):
+            notas = ch if dirn > 0 else ch[::-1]
+            for j, m in enumerate(notas):
+                put(mus, ks(hz(m), B * 0.9, 0.55, 0.993) * g, b + h * B / 4 + j * 0.012, 1)
+        if cmp == 0:
+            put(mus, lp(ks(hz(raiz - 12), B * 2, 0.2, 0.996), 500) * 0.6, b, 1)
+    elif ESTILO == "house":
+        put(mus, kick(50, 150, 12), b, 0.7)
+        duck_kick(b, 0.55)
+        put(mus, hat(True, 0.13), b + B / 2, 1)
+        put(mus, hat(g=0.06), b + B / 4, 1)
+        put(mus, hat(g=0.06), b + 3 * B / 4, 1)
+        if cmp in (1, 3):
+            put(mus, clap(), b, 0.45)
+        if cmp in (0, 2):
+            xb = x_(B / 3)
+            put(mus, sum(ks(hz(m + 12), B / 3, 0.8, 0.99) for m in ch) * 0.06 + lp(sum(sq(hz(m), xb) for m in ch), 1800) * env(xb, 0.002, 12) * 0.02, b + B / 2, 1)
+        xb = x_(B / 2)
+        put(mus, lp(saw(hz(raiz - 12), xb), 300) * env(xb, 0.005, 6) * 0.45, b + B / 2, 1)
+        if cmp == 0:
+            put(mus, pad(ch, B * 4) * 0.7, b, 1)
+    elif ESTILO == "dembow":
+        put(mus, kick(50, 130, 9), b, 0.65)
+        duck_kick(b, 0.4)
+        for h in (0.75, 1.5) if cmp % 2 == 0 else ():
+            put(mus, snare(0.55), b + h * B, 0.9)
+        for h in range(2):
+            put(mus, hat(g=0.09), b + h * B / 2, 1)
+        if cmp == 0:
+            x8 = x_(B * 3.6)
+            put(mus, np.sin(2 * np.pi * hz(raiz - 12) * x8) * np.exp(-x8 * 0.7) * 0.45, b, 1)
+            put(mus, pad([m + 12 for m in ch], B * 4), b, 1)
+        if cmp in (1, 3):
+            for j, m in enumerate(ch):
+                put(mus, np.sin(2 * np.pi * hz(m + 12) * x_(0.25)) * env(x_(0.25), 0.003, 10) * 0.05, b + B / 2 + j * 0.04, 1)
     b += B
     i += 1
 mus *= side
@@ -462,7 +518,7 @@ SFX = {"impacto": lambda e: put(sfx, impacto(), e["t"], 0.6),
 for e in eventos:
     if e["sfx"] in SFX:
         SFX[e["sfx"]](e)
-TRANS = {"lofi": "whoosh", "funk": "whoosh", "chip": "laser", "swing": "whoosh", "techno": "whoosh", "pop": "burbuja", "trap": "whoosh"}[ESTILO]
+TRANS = {"lofi": "whoosh", "funk": "whoosh", "chip": "laser", "swing": "whoosh", "techno": "whoosh", "pop": "burbuja", "trap": "whoosh", "rumba": "whoosh", "house": "whoosh", "dembow": "whoosh"}[ESTILO]
 for e in escenas[1:]:
     if TRANS == "laser":
         put(sfx, laser(), e["ini"] - 0.05, 0.35)

@@ -1,0 +1,577 @@
+{
+ "fps": 30,
+ "total": 752,
+ "escenas": [
+  {
+   "id": "gancho",
+   "from": 0,
+   "dur": 92
+  },
+  {
+   "id": "ruta",
+   "from": 92,
+   "dur": 145
+  },
+  {
+   "id": "toque",
+   "from": 237,
+   "dur": 149
+  },
+  {
+   "id": "notifs",
+   "from": 386,
+   "dur": 97
+  },
+  {
+   "id": "cta",
+   "from": 483,
+   "dur": 144
+  },
+  {
+   "id": "like",
+   "from": 627,
+   "dur": 125
+  }
+ ],
+ "eventos": [
+  {
+   "escena": "gancho",
+   "linea": "gancho",
+   "tipo": "golpe",
+   "k": 0,
+   "f": 4
+  },
+  {
+   "escena": "ruta",
+   "linea": "ruta",
+   "tipo": "parada",
+   "k": 0,
+   "f": 95
+  },
+  {
+   "escena": "ruta",
+   "linea": "ruta",
+   "tipo": "parada",
+   "k": 0,
+   "f": 141
+  },
+  {
+   "escena": "ruta",
+   "linea": "ruta",
+   "tipo": "parada",
+   "k": 0,
+   "f": 156
+  },
+  {
+   "escena": "ruta",
+   "linea": "ruta",
+   "tipo": "parada",
+   "k": 0,
+   "f": 191
+  },
+  {
+   "escena": "toque",
+   "linea": "toque",
+   "tipo": "toque",
+   "k": 0,
+   "f": 339
+  },
+  {
+   "escena": "notifs",
+   "linea": "notifs",
+   "tipo": "notif",
+   "k": 0,
+   "f": 410
+  },
+  {
+   "escena": "notifs",
+   "linea": "notifs",
+   "tipo": "notif",
+   "k": 1,
+   "f": 425
+  },
+  {
+   "escena": "notifs",
+   "linea": "notifs",
+   "tipo": "notif",
+   "k": 2,
+   "f": 440
+  },
+  {
+   "escena": "cta",
+   "linea": "cta",
+   "tipo": "tarjeta",
+   "k": 0,
+   "f": 486
+  },
+  {
+   "escena": "cta",
+   "linea": "cta",
+   "tipo": "telefono",
+   "k": 0,
+   "f": 583
+  },
+  {
+   "escena": "like",
+   "linea": "like",
+   "tipo": "like",
+   "k": 0,
+   "f": 644
+  },
+  {
+   "escena": "like",
+   "linea": "like",
+   "tipo": "sigue",
+   "k": 0,
+   "f": 657
+  }
+ ],
+ "lineas": [
+  {
+   "id": "gancho",
+   "escena": "gancho",
+   "from": 4,
+   "to": 82
+  },
+  {
+   "id": "ruta",
+   "escena": "ruta",
+   "from": 95,
+   "to": 227
+  },
+  {
+   "id": "toque",
+   "escena": "toque",
+   "from": 240,
+   "to": 376
+  },
+  {
+   "id": "notifs",
+   "escena": "notifs",
+   "from": 389,
+   "to": 470
+  },
+  {
+   "id": "cta",
+   "escena": "cta",
+   "from": 486,
+   "to": 617
+  },
+  {
+   "id": "like",
+   "escena": "like",
+   "from": 631,
+   "to": 713
+  }
+ ],
+ "palabras": [
+  {
+   "w": "Melilla",
+   "from": 4,
+   "to": 14,
+   "linea": "gancho"
+  },
+  {
+   "w": "en",
+   "from": 16,
+   "to": 17,
+   "linea": "gancho"
+  },
+  {
+   "w": "diez",
+   "from": 18,
+   "to": 24,
+   "linea": "gancho"
+  },
+  {
+   "w": "segundos…",
+   "from": 25,
+   "to": 47,
+   "linea": "gancho"
+  },
+  {
+   "w": "y",
+   "from": 48,
+   "to": 55,
+   "linea": "gancho"
+  },
+  {
+   "w": "cómo",
+   "from": 57,
+   "to": 64,
+   "linea": "gancho"
+  },
+  {
+   "w": "acaba",
+   "from": 66,
+   "to": 68,
+   "linea": "gancho"
+  },
+  {
+   "w": "el",
+   "from": 69,
+   "to": 80,
+   "linea": "gancho"
+  },
+  {
+   "w": "viaje.",
+   "from": 80,
+   "to": 82,
+   "linea": "gancho"
+  },
+  {
+   "w": "Paseo",
+   "from": 95,
+   "to": 104,
+   "linea": "ruta"
+  },
+  {
+   "w": "Marítimo.",
+   "from": 105,
+   "to": 123,
+   "linea": "ruta"
+  },
+  {
+   "w": "Melilla",
+   "from": 125,
+   "to": 136,
+   "linea": "ruta"
+  },
+  {
+   "w": "la",
+   "from": 138,
+   "to": 140,
+   "linea": "ruta"
+  },
+  {
+   "w": "Vieja.",
+   "from": 141,
+   "to": 151,
+   "linea": "ruta"
+  },
+  {
+   "w": "Centro",
+   "from": 156,
+   "to": 166,
+   "linea": "ruta"
+  },
+  {
+   "w": "modernista.",
+   "from": 167,
+   "to": 186,
+   "linea": "ruta"
+  },
+  {
+   "w": "Atardecer",
+   "from": 191,
+   "to": 206,
+   "linea": "ruta"
+  },
+  {
+   "w": "en",
+   "from": 207,
+   "to": 209,
+   "linea": "ruta"
+  },
+  {
+   "w": "la",
+   "from": 209,
+   "to": 211,
+   "linea": "ruta"
+  },
+  {
+   "w": "playa.",
+   "from": 212,
+   "to": 225,
+   "linea": "ruta"
+  },
+  {
+   "w": "Al",
+   "from": 241,
+   "to": 242,
+   "linea": "toque"
+  },
+  {
+   "w": "devolver",
+   "from": 243,
+   "to": 255,
+   "linea": "toque"
+  },
+  {
+   "w": "el",
+   "from": 256,
+   "to": 258,
+   "linea": "toque"
+  },
+  {
+   "w": "coche,",
+   "from": 259,
+   "to": 270,
+   "linea": "toque"
+  },
+  {
+   "w": "la",
+   "from": 275,
+   "to": 278,
+   "linea": "toque"
+  },
+  {
+   "w": "tarjeta",
+   "from": 279,
+   "to": 291,
+   "linea": "toque"
+  },
+  {
+   "w": "espera",
+   "from": 293,
+   "to": 302,
+   "linea": "toque"
+  },
+  {
+   "w": "en",
+   "from": 303,
+   "to": 304,
+   "linea": "toque"
+  },
+  {
+   "w": "el",
+   "from": 305,
+   "to": 307,
+   "linea": "toque"
+  },
+  {
+   "w": "mostrador:",
+   "from": 308,
+   "to": 324,
+   "linea": "toque"
+  },
+  {
+   "w": "un",
+   "from": 334,
+   "to": 338,
+   "linea": "toque"
+  },
+  {
+   "w": "toque,",
+   "from": 339,
+   "to": 348,
+   "linea": "toque"
+  },
+  {
+   "w": "y",
+   "from": 353,
+   "to": 355,
+   "linea": "toque"
+  },
+  {
+   "w": "cuenta",
+   "from": 353,
+   "to": 361,
+   "linea": "toque"
+  },
+  {
+   "w": "qué",
+   "from": 362,
+   "to": 365,
+   "linea": "toque"
+  },
+  {
+   "w": "tal.",
+   "from": 365,
+   "to": 375,
+   "linea": "toque"
+  },
+  {
+   "w": "Y",
+   "from": 389,
+   "to": 391,
+   "linea": "notifs"
+  },
+  {
+   "w": "el",
+   "from": 392,
+   "to": 394,
+   "linea": "notifs"
+  },
+  {
+   "w": "próximo",
+   "from": 394,
+   "to": 408,
+   "linea": "notifs"
+  },
+  {
+   "w": "turista",
+   "from": 410,
+   "to": 424,
+   "linea": "notifs"
+  },
+  {
+   "w": "que",
+   "from": 425,
+   "to": 430,
+   "linea": "notifs"
+  },
+  {
+   "w": "busque",
+   "from": 431,
+   "to": 441,
+   "linea": "notifs"
+  },
+  {
+   "w": "en",
+   "from": 442,
+   "to": 444,
+   "linea": "notifs"
+  },
+  {
+   "w": "Melilla…",
+   "from": 444,
+   "to": 459,
+   "linea": "notifs"
+  },
+  {
+   "w": "lo",
+   "from": 460,
+   "to": 468,
+   "linea": "notifs"
+  },
+  {
+   "w": "lee.",
+   "from": 468,
+   "to": 470,
+   "linea": "notifs"
+  },
+  {
+   "w": "Alquiler",
+   "from": 486,
+   "to": 496,
+   "linea": "cta"
+  },
+  {
+   "w": "de",
+   "from": 496,
+   "to": 498,
+   "linea": "cta"
+  },
+  {
+   "w": "coches,",
+   "from": 499,
+   "to": 512,
+   "linea": "cta"
+  },
+  {
+   "w": "hoteles",
+   "from": 517,
+   "to": 528,
+   "linea": "cta"
+  },
+  {
+   "w": "y",
+   "from": 529,
+   "to": 532,
+   "linea": "cta"
+  },
+  {
+   "w": "apartamentos",
+   "from": 533,
+   "to": 551,
+   "linea": "cta"
+  },
+  {
+   "w": "de",
+   "from": 551,
+   "to": 553,
+   "linea": "cta"
+  },
+  {
+   "w": "Melilla:",
+   "from": 555,
+   "to": 566,
+   "linea": "cta"
+  },
+  {
+   "w": "te",
+   "from": 577,
+   "to": 579,
+   "linea": "cta"
+  },
+  {
+   "w": "la",
+   "from": 580,
+   "to": 582,
+   "linea": "cta"
+  },
+  {
+   "w": "llevamos",
+   "from": 583,
+   "to": 595,
+   "linea": "cta"
+  },
+  {
+   "w": "configurada.",
+   "from": 595,
+   "to": 616,
+   "linea": "cta"
+  },
+  {
+   "w": "Y",
+   "from": 631,
+   "to": 633,
+   "linea": "like"
+  },
+  {
+   "w": "dale",
+   "from": 633,
+   "to": 642,
+   "linea": "like"
+  },
+  {
+   "w": "like",
+   "from": 644,
+   "to": 650,
+   "linea": "like"
+  },
+  {
+   "w": "y",
+   "from": 653,
+   "to": 656,
+   "linea": "like"
+  },
+  {
+   "w": "síguenos",
+   "from": 657,
+   "to": 670,
+   "linea": "like"
+  },
+  {
+   "w": "si",
+   "from": 671,
+   "to": 675,
+   "linea": "like"
+  },
+  {
+   "w": "te",
+   "from": 676,
+   "to": 679,
+   "linea": "like"
+  },
+  {
+   "w": "gustan",
+   "from": 679,
+   "to": 687,
+   "linea": "like"
+  },
+  {
+   "w": "nuestros",
+   "from": 688,
+   "to": 698,
+   "linea": "like"
+  },
+  {
+   "w": "vídeos.",
+   "from": 699,
+   "to": 712,
+   "linea": "like"
+  }
+ ]
+}

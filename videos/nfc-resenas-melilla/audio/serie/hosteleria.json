@@ -1,0 +1,181 @@
+{
+ "titulo": "La cuenta y la reseña",
+ "voz": "em_alex",
+ "velocidad": 1.05,
+ "musica": {
+  "estilo": "rumba",
+  "bpm": 104,
+  "volumen": 0.5
+ },
+ "tema": {
+  "fondo": [
+   "#1E2A24",
+   "#24332B"
+  ],
+  "tinta": "#1E2A24",
+  "claro": "#F3F1E8",
+  "acento": "#F2A541",
+  "acento2": "#7FD1B9",
+  "titulo": "permanent",
+  "texto": "spacegrotesk",
+  "decor": "pizarra",
+  "entrada": "persiana",
+  "subs": "tiza",
+  "camara": 1.0
+ },
+ "lineas": [
+  {
+   "id": "gancho",
+   "escena": "gancho",
+   "voz": "Esto es lo que tarda tu cliente en dejarte una reseña.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "golpe",
+     "en": "tarda",
+     "sfx": "impacto"
+    }
+   ],
+   "v": {
+    "layout": "gancho",
+    "enfasis": [
+     "tarda",
+     "reseña"
+    ],
+    "emoji": "⏱️"
+   }
+  },
+  {
+   "id": "c1",
+   "escena": "carrera",
+   "voz": "Sin tarjeta: buscar el bar, acertar con el nombre, bajar, encontrar el botón… y a mitad, se cansa.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "escribe",
+     "en": "buscar",
+     "sfx": "click"
+    },
+    {
+     "tipo": "cansa",
+     "en": "cansa",
+     "sfx": "error"
+    }
+   ],
+   "v": {
+    "layout": "crono"
+   }
+  },
+  {
+   "id": "c2",
+   "escena": "carrera",
+   "voz": "Con tarjeta: un toque, y la reseña se abre sola. Sin apps.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "toque",
+     "en": "toque",
+     "sfx": "toque"
+    },
+    {
+     "tipo": "abre",
+     "en": "abre",
+     "sfx": "ding"
+    }
+   ],
+   "v": {
+    "layout": "crono"
+   }
+  },
+  {
+   "id": "mesa",
+   "escena": "mesa",
+   "voz": "Va junto a la cuenta o en cada mesa, y quien quiere, la usa en segundos.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "toque",
+     "en": "quien",
+     "sfx": "toque"
+    }
+   ],
+   "v": {
+    "layout": "toque",
+    "titulo": "Junto a la cuenta"
+   }
+  },
+  {
+   "id": "barra",
+   "escena": "barra",
+   "voz": "Y tú, detrás de la barra, vas viendo llegar opiniones nuevas.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "notif",
+     "en": "viendo",
+     "sfx": "ding",
+     "n": 3,
+     "paso": 0.55
+    }
+   ],
+   "v": {
+    "layout": "notifs",
+    "items": [
+     "«Tapas de diez»",
+     "«Volveremos seguro»",
+     "«Trato buenísimo»"
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "escena": "cta",
+   "voz": "Bares y restaurantes de Melilla: te la llevamos al local y te la dejamos configurada.",
+   "pausa": 0.25,
+   "extra": 0.25,
+   "eventos": [
+    {
+     "tipo": "tarjeta",
+     "en": "bares",
+     "sfx": "impacto"
+    },
+    {
+     "tipo": "telefono",
+     "en": "llevamos",
+     "sfx": "whoosh"
+    }
+   ],
+   "v": {
+    "layout": "cta",
+    "titulo": "¿TIENES UN BAR?"
+   }
+  },
+  {
+   "id": "like",
+   "escena": "like",
+   "voz": "Y dale like y síguenos si te gustan nuestros vídeos.",
+   "pausa": 0.2,
+   "extra": 1.3,
+   "eventos": [
+    {
+     "tipo": "like",
+     "en": "like",
+     "sfx": "like"
+    },
+    {
+     "tipo": "sigue",
+     "en": "siguenos",
+     "sfx": "sigue"
+    }
+   ],
+   "v": {
+    "layout": "like"
+   }
+  }
+ ]
+}

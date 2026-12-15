@@ -1,0 +1,159 @@
+{
+ "titulo": "¡Aprobado!",
+ "voz": "em_santa",
+ "velocidad": 1.05,
+ "musica": {
+  "estilo": "dembow",
+  "bpm": 96,
+  "volumen": 0.5
+ },
+ "tema": {
+  "fondo": [
+   "#2B2D31",
+   "#1F2024"
+  ],
+  "tinta": "#1F2024",
+  "claro": "#FFFFFF",
+  "acento": "#F2C230",
+  "acento2": "#3DDC97",
+  "titulo": "russo",
+  "texto": "spacegrotesk",
+  "decor": "asfalto",
+  "entrada": "volante",
+  "subs": "matricula",
+  "camara": 1.1
+ },
+ "lineas": [
+  {
+   "id": "aprobado",
+   "escena": "aprobado",
+   "voz": "¡Aprobado! El día más feliz de tu alumno…",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "aprobado",
+     "en": "aprobado",
+     "sfx": "sello"
+    }
+   ],
+   "v": {
+    "layout": "aprobado",
+    "titulo": "…y el mejor momento para contarlo"
+   }
+  },
+  {
+   "id": "toque",
+   "escena": "toque",
+   "voz": "Al recoger sus papeles, ve la tarjeta en el mostrador: un toque, y cuenta su experiencia.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "toque",
+     "en": "toque",
+     "sfx": "toque"
+    }
+   ],
+   "v": {
+    "layout": "toque",
+    "titulo": "En el mostrador"
+   }
+  },
+  {
+   "id": "antes",
+   "escena": "antes",
+   "voz": "Antes: «ya os pongo la reseña»… y nunca llegaba. Ahora: la deja en el momento.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "despues",
+     "en": "ahora",
+     "sfx": "impacto"
+    }
+   ],
+   "v": {
+    "layout": "split",
+    "antes": {
+     "emoji": "🙄",
+     "texto": "«Ya os pongo la reseña»"
+    },
+    "despues": {
+     "emoji": "🚗",
+     "texto": "La deja en el momento"
+    }
+   }
+  },
+  {
+   "id": "todos",
+   "escena": "todos",
+   "voz": "Ojo: está a la vista para todos los alumnos, aprueben o no. Así lo pide Google.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "a",
+     "en": "todos",
+     "sfx": "pop"
+    },
+    {
+     "tipo": "b",
+     "en": "pide",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "dato",
+    "emoji": "⚖️",
+    "titulo": "Para todos",
+    "texto": "Aprueben o no: así lo pide Google"
+   }
+  },
+  {
+   "id": "cta",
+   "escena": "cta",
+   "voz": "Autoescuelas de Melilla: os la llevamos y os la dejamos configurada.",
+   "pausa": 0.25,
+   "extra": 0.25,
+   "eventos": [
+    {
+     "tipo": "tarjeta",
+     "en": "autoescuelas",
+     "sfx": "impacto"
+    },
+    {
+     "tipo": "telefono",
+     "en": "llevamos",
+     "sfx": "whoosh"
+    }
+   ],
+   "v": {
+    "layout": "cta",
+    "titulo": "¿TIENES AUTOESCUELA?"
+   }
+  },
+  {
+   "id": "like",
+   "escena": "like",
+   "voz": "Y dale like y síguenos si te gustan nuestros vídeos.",
+   "pausa": 0.2,
+   "extra": 1.3,
+   "eventos": [
+    {
+     "tipo": "like",
+     "en": "like",
+     "sfx": "like"
+    },
+    {
+     "tipo": "sigue",
+     "en": "siguenos",
+     "sfx": "sigue"
+    }
+   ],
+   "v": {
+    "layout": "like"
+   }
+  }
+ ]
+}

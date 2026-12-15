@@ -1,0 +1,188 @@
+{
+ "titulo": "Melilla en 10 segundos",
+ "voz": "ef_dora",
+ "velocidad": 1.05,
+ "musica": {
+  "estilo": "pop",
+  "bpm": 112,
+  "volumen": 0.5
+ },
+ "tema": {
+  "fondo": [
+   "#FFF6E5",
+   "#FDEFD6"
+  ],
+  "tinta": "#1D3557",
+  "claro": "#FFFFFF",
+  "acento": "#E63946",
+  "acento2": "#1D6FA3",
+  "titulo": "abril",
+  "texto": "spacegrotesk",
+  "decor": "postal",
+  "entrada": "barrido",
+  "subs": "etiqueta",
+  "camara": 0.9
+ },
+ "lineas": [
+  {
+   "id": "gancho",
+   "escena": "gancho",
+   "voz": "Melilla en diez segundos… y cómo acaba el viaje.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "golpe",
+     "en": "melilla",
+     "sfx": "impacto"
+    }
+   ],
+   "v": {
+    "layout": "gancho",
+    "enfasis": [
+     "melilla",
+     "viaje"
+    ],
+    "emoji": "🚗"
+   }
+  },
+  {
+   "id": "ruta",
+   "escena": "ruta",
+   "voz": "Paseo Marítimo. Melilla la Vieja. Centro modernista. Atardecer en la playa.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "parada",
+     "en": "paseo",
+     "sfx": "pop"
+    },
+    {
+     "tipo": "parada",
+     "en": "vieja",
+     "sfx": "pop"
+    },
+    {
+     "tipo": "parada",
+     "en": "centro",
+     "sfx": "pop"
+    },
+    {
+     "tipo": "parada",
+     "en": "atardecer",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "ruta",
+    "paradas": [
+     {
+      "e": "🌊",
+      "t": "Paseo Marítimo"
+     },
+     {
+      "e": "🏰",
+      "t": "Melilla la Vieja"
+     },
+     {
+      "e": "🏛️",
+      "t": "Centro modernista"
+     },
+     {
+      "e": "🌅",
+      "t": "Playa"
+     }
+    ]
+   }
+  },
+  {
+   "id": "toque",
+   "escena": "toque",
+   "voz": "Al devolver el coche, la tarjeta espera en el mostrador: un toque, y cuenta qué tal.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "toque",
+     "en": "toque",
+     "sfx": "toque"
+    }
+   ],
+   "v": {
+    "layout": "toque",
+    "titulo": "Al devolver las llaves"
+   }
+  },
+  {
+   "id": "notifs",
+   "escena": "notifs",
+   "voz": "Y el próximo turista que busque en Melilla… lo lee.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "notif",
+     "en": "turista",
+     "sfx": "ding",
+     "n": 3,
+     "paso": 0.5
+    }
+   ],
+   "v": {
+    "layout": "notifs",
+    "titulo": "Lo lee el próximo turista",
+    "items": [
+     "«Coche impecable»",
+     "«Trato genial»",
+     "«Volveremos a Melilla»"
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "escena": "cta",
+   "voz": "Alquiler de coches, hoteles y apartamentos de Melilla: te la llevamos configurada.",
+   "pausa": 0.25,
+   "extra": 0.25,
+   "eventos": [
+    {
+     "tipo": "tarjeta",
+     "en": "alquiler",
+     "sfx": "impacto"
+    },
+    {
+     "tipo": "telefono",
+     "en": "llevamos",
+     "sfx": "whoosh"
+    }
+   ],
+   "v": {
+    "layout": "cta",
+    "titulo": "¿RECIBES TURISTAS?"
+   }
+  },
+  {
+   "id": "like",
+   "escena": "like",
+   "voz": "Y dale like y síguenos si te gustan nuestros vídeos.",
+   "pausa": 0.2,
+   "extra": 1.3,
+   "eventos": [
+    {
+     "tipo": "like",
+     "en": "like",
+     "sfx": "like"
+    },
+    {
+     "tipo": "sigue",
+     "en": "siguenos",
+     "sfx": "sigue"
+    }
+   ],
+   "v": {
+    "layout": "like"
+   }
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "titulo": "La cartera",
+ "voz": "em_santa",
+ "velocidad": 1.0,
+ "musica": {
+  "estilo": "funk",
+  "bpm": 104,
+  "volumen": 0.5
+ },
+ "tema": {
+  "fondo": [
+   "#3B2416",
+   "#2E1B10"
+  ],
+  "tinta": "#2E1B10",
+  "claro": "#FFFFFF",
+  "acento": "#E8A33D",
+  "acento2": "#F4D9A6",
+  "titulo": "bebas",
+  "texto": "spacegrotesk",
+  "decor": "cuero",
+  "entrada": "giro",
+  "subs": "caja",
+  "camara": 1.0
+ },
+ "lineas": [
+  {
+   "id": "gancho",
+   "escena": "gancho",
+   "voz": "Lo último que saco de la cartera… no es el datáfono.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "golpe",
+     "en": "cartera",
+     "sfx": "impacto"
+    }
+   ],
+   "v": {
+    "layout": "gancho",
+    "enfasis": [
+     "cartera",
+     "datafono"
+    ],
+    "emoji": "👀"
+   }
+  },
+  {
+   "id": "cartera",
+   "escena": "cartera",
+   "voz": "Termino el trabajo, abro la cartera… y saco esto.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "abre",
+     "en": "abro",
+     "sfx": "whoosh"
+    },
+    {
+     "tipo": "sale",
+     "en": "saco",
+     "sfx": "pop"
+    }
+   ],
+   "v": {
+    "layout": "cartera",
+    "titulo": "Tarjeta de reseñas"
+   }
+  },
+  {
+   "id": "antes",
+   "escena": "antes",
+   "voz": "Antes dictaba: «busca Fontanería… con hache no…». Ahora: un toque y listo.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "despues",
+     "en": "ahora",
+     "sfx": "impacto"
+    }
+   ],
+   "v": {
+    "layout": "split",
+    "antes": {
+     "emoji": "🗣️",
+     "texto": "«Busca Fontanería… con hache no…»"
+    },
+    "despues": {
+     "emoji": "👆",
+     "texto": "Un toque y listo"
+    }
+   }
+  },
+  {
+   "id": "toque",
+   "escena": "toque",
+   "voz": "El cliente acerca su móvil y, si quiere, me valora en segundos. Sin pilas.",
+   "pausa": 0.15,
+   "extra": 0.3,
+   "eventos": [
+    {
+     "tipo": "toque",
+     "en": "acerca",
+     "sfx": "toque"
+    }
+   ],
+   "v": {
+    "layout": "toque",
+    "titulo": "En la puerta del cliente"
+   }
+  },
+  {
+   "id": "cta",
+   "escena": "cta",
+   "voz": "Cerrajeros, fontaneros, técnicos y reformas de Melilla: te la entregamos en mano, configurada.",
+   "pausa": 0.25,
+   "extra": 0.25,
+   "eventos": [
+    {
+     "tipo": "tarjeta",
+     "en": "cerrajeros",
+     "sfx": "impacto"
+    },
+    {
+     "tipo": "telefono",
+     "en": "entregamos",
+     "sfx": "whoosh"
+    }
+   ],
+   "v": {
+    "layout": "cta",
+    "titulo": "¿TRABAJAS A DOMICILIO?"
+   }
+  },
+  {
+   "id": "like",
+   "escena": "like",
+   "voz": "Y dale like y síguenos si te gustan nuestros vídeos.",
+   "pausa": 0.2,
+   "extra": 1.3,
+   "eventos": [
+    {
+     "tipo": "like",
+     "en": "like",
+     "sfx": "like"
+    },
+    {
+     "tipo": "sigue",
+     "en": "siguenos",
+     "sfx": "sigue"
+    }
+   ],
+   "v": {
+    "layout": "like"
+   }
+  }
+ ]
+}

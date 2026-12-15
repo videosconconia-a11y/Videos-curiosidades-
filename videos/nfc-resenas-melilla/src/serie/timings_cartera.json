@@ -1,0 +1,555 @@
+{
+ "fps": 30,
+ "total": 795,
+ "escenas": [
+  {
+   "id": "gancho",
+   "from": 0,
+   "dur": 104
+  },
+  {
+   "id": "cartera",
+   "from": 104,
+   "dur": 105
+  },
+  {
+   "id": "antes",
+   "from": 209,
+   "dur": 140
+  },
+  {
+   "id": "toque",
+   "from": 349,
+   "dur": 138
+  },
+  {
+   "id": "cta",
+   "from": 487,
+   "dur": 178
+  },
+  {
+   "id": "like",
+   "from": 665,
+   "dur": 130
+  }
+ ],
+ "eventos": [
+  {
+   "escena": "gancho",
+   "linea": "gancho",
+   "tipo": "golpe",
+   "k": 0,
+   "f": 41
+  },
+  {
+   "escena": "cartera",
+   "linea": "cartera",
+   "tipo": "abre",
+   "k": 0,
+   "f": 143
+  },
+  {
+   "escena": "cartera",
+   "linea": "cartera",
+   "tipo": "sale",
+   "k": 0,
+   "f": 187
+  },
+  {
+   "escena": "antes",
+   "linea": "antes",
+   "tipo": "despues",
+   "k": 0,
+   "f": 314
+  },
+  {
+   "escena": "toque",
+   "linea": "toque",
+   "tipo": "toque",
+   "k": 0,
+   "f": 368
+  },
+  {
+   "escena": "cta",
+   "linea": "cta",
+   "tipo": "tarjeta",
+   "k": 0,
+   "f": 490
+  },
+  {
+   "escena": "cta",
+   "linea": "cta",
+   "tipo": "telefono",
+   "k": 0,
+   "f": 598
+  },
+  {
+   "escena": "like",
+   "linea": "like",
+   "tipo": "like",
+   "k": 0,
+   "f": 682
+  },
+  {
+   "escena": "like",
+   "linea": "like",
+   "tipo": "sigue",
+   "k": 0,
+   "f": 694
+  }
+ ],
+ "lineas": [
+  {
+   "id": "gancho",
+   "escena": "gancho",
+   "from": 4,
+   "to": 95
+  },
+  {
+   "id": "cartera",
+   "escena": "cartera",
+   "from": 108,
+   "to": 199
+  },
+  {
+   "id": "antes",
+   "escena": "antes",
+   "from": 212,
+   "to": 339
+  },
+  {
+   "id": "toque",
+   "escena": "toque",
+   "from": 352,
+   "to": 474
+  },
+  {
+   "id": "cta",
+   "escena": "cta",
+   "from": 490,
+   "to": 655
+  },
+  {
+   "id": "like",
+   "escena": "like",
+   "from": 669,
+   "to": 756
+  }
+ ],
+ "palabras": [
+  {
+   "w": "Lo",
+   "from": 4,
+   "to": 6,
+   "linea": "gancho"
+  },
+  {
+   "w": "último",
+   "from": 7,
+   "to": 20,
+   "linea": "gancho"
+  },
+  {
+   "w": "que",
+   "from": 22,
+   "to": 25,
+   "linea": "gancho"
+  },
+  {
+   "w": "saco",
+   "from": 26,
+   "to": 34,
+   "linea": "gancho"
+  },
+  {
+   "w": "de",
+   "from": 36,
+   "to": 38,
+   "linea": "gancho"
+  },
+  {
+   "w": "la",
+   "from": 39,
+   "to": 41,
+   "linea": "gancho"
+  },
+  {
+   "w": "cartera…",
+   "from": 41,
+   "to": 65,
+   "linea": "gancho"
+  },
+  {
+   "w": "no",
+   "from": 66,
+   "to": 69,
+   "linea": "gancho"
+  },
+  {
+   "w": "es",
+   "from": 70,
+   "to": 74,
+   "linea": "gancho"
+  },
+  {
+   "w": "el",
+   "from": 75,
+   "to": 93,
+   "linea": "gancho"
+  },
+  {
+   "w": "datáfono.",
+   "from": 93,
+   "to": 95,
+   "linea": "gancho"
+  },
+  {
+   "w": "Termino",
+   "from": 108,
+   "to": 119,
+   "linea": "cartera"
+  },
+  {
+   "w": "el",
+   "from": 120,
+   "to": 122,
+   "linea": "cartera"
+  },
+  {
+   "w": "trabajo,",
+   "from": 122,
+   "to": 137,
+   "linea": "cartera"
+  },
+  {
+   "w": "abro",
+   "from": 143,
+   "to": 151,
+   "linea": "cartera"
+  },
+  {
+   "w": "la",
+   "from": 152,
+   "to": 154,
+   "linea": "cartera"
+  },
+  {
+   "w": "cartera…",
+   "from": 154,
+   "to": 175,
+   "linea": "cartera"
+  },
+  {
+   "w": "y",
+   "from": 177,
+   "to": 186,
+   "linea": "cartera"
+  },
+  {
+   "w": "saco",
+   "from": 187,
+   "to": 197,
+   "linea": "cartera"
+  },
+  {
+   "w": "esto.",
+   "from": 197,
+   "to": 199,
+   "linea": "cartera"
+  },
+  {
+   "w": "Antes",
+   "from": 212,
+   "to": 220,
+   "linea": "antes"
+  },
+  {
+   "w": "dictaba:",
+   "from": 221,
+   "to": 236,
+   "linea": "antes"
+  },
+  {
+   "w": "«busca",
+   "from": 240,
+   "to": 247,
+   "linea": "antes"
+  },
+  {
+   "w": "Fontanería…",
+   "from": 248,
+   "to": 273,
+   "linea": "antes"
+  },
+  {
+   "w": "con",
+   "from": 274,
+   "to": 282,
+   "linea": "antes"
+  },
+  {
+   "w": "hache",
+   "from": 284,
+   "to": 295,
+   "linea": "antes"
+  },
+  {
+   "w": "no…».",
+   "from": 300,
+   "to": 312,
+   "linea": "antes"
+  },
+  {
+   "w": "Ahora:",
+   "from": 314,
+   "to": 323,
+   "linea": "antes"
+  },
+  {
+   "w": "un",
+   "from": 324,
+   "to": 326,
+   "linea": "antes"
+  },
+  {
+   "w": "toque",
+   "from": 326,
+   "to": 338,
+   "linea": "antes"
+  },
+  {
+   "w": "y",
+   "from": 338,
+   "to": 339,
+   "linea": "antes"
+  },
+  {
+   "w": "listo.",
+   "from": 339,
+   "to": 339,
+   "linea": "antes"
+  },
+  {
+   "w": "El",
+   "from": 352,
+   "to": 354,
+   "linea": "toque"
+  },
+  {
+   "w": "cliente",
+   "from": 355,
+   "to": 367,
+   "linea": "toque"
+  },
+  {
+   "w": "acerca",
+   "from": 368,
+   "to": 378,
+   "linea": "toque"
+  },
+  {
+   "w": "su",
+   "from": 379,
+   "to": 382,
+   "linea": "toque"
+  },
+  {
+   "w": "móvil",
+   "from": 384,
+   "to": 396,
+   "linea": "toque"
+  },
+  {
+   "w": "y,",
+   "from": 397,
+   "to": 399,
+   "linea": "toque"
+  },
+  {
+   "w": "si",
+   "from": 400,
+   "to": 404,
+   "linea": "toque"
+  },
+  {
+   "w": "quiere,",
+   "from": 405,
+   "to": 413,
+   "linea": "toque"
+  },
+  {
+   "w": "me",
+   "from": 415,
+   "to": 418,
+   "linea": "toque"
+  },
+  {
+   "w": "valora",
+   "from": 419,
+   "to": 429,
+   "linea": "toque"
+  },
+  {
+   "w": "en",
+   "from": 429,
+   "to": 432,
+   "linea": "toque"
+  },
+  {
+   "w": "segundos.",
+   "from": 433,
+   "to": 447,
+   "linea": "toque"
+  },
+  {
+   "w": "Sin",
+   "from": 454,
+   "to": 459,
+   "linea": "toque"
+  },
+  {
+   "w": "pilas.",
+   "from": 460,
+   "to": 470,
+   "linea": "toque"
+  },
+  {
+   "w": "Cerrajeros,",
+   "from": 490,
+   "to": 507,
+   "linea": "cta"
+  },
+  {
+   "w": "fontaneros,",
+   "from": 509,
+   "to": 528,
+   "linea": "cta"
+  },
+  {
+   "w": "técnicos",
+   "from": 531,
+   "to": 548,
+   "linea": "cta"
+  },
+  {
+   "w": "y",
+   "from": 549,
+   "to": 551,
+   "linea": "cta"
+  },
+  {
+   "w": "reformas",
+   "from": 553,
+   "to": 565,
+   "linea": "cta"
+  },
+  {
+   "w": "de",
+   "from": 567,
+   "to": 569,
+   "linea": "cta"
+  },
+  {
+   "w": "Melilla:",
+   "from": 569,
+   "to": 583,
+   "linea": "cta"
+  },
+  {
+   "w": "te",
+   "from": 588,
+   "to": 595,
+   "linea": "cta"
+  },
+  {
+   "w": "la",
+   "from": 595,
+   "to": 598,
+   "linea": "cta"
+  },
+  {
+   "w": "entregamos",
+   "from": 598,
+   "to": 614,
+   "linea": "cta"
+  },
+  {
+   "w": "en",
+   "from": 616,
+   "to": 620,
+   "linea": "cta"
+  },
+  {
+   "w": "mano,",
+   "from": 621,
+   "to": 627,
+   "linea": "cta"
+  },
+  {
+   "w": "configurada.",
+   "from": 631,
+   "to": 653,
+   "linea": "cta"
+  },
+  {
+   "w": "Y",
+   "from": 669,
+   "to": 670,
+   "linea": "like"
+  },
+  {
+   "w": "dale",
+   "from": 671,
+   "to": 679,
+   "linea": "like"
+  },
+  {
+   "w": "like",
+   "from": 682,
+   "to": 691,
+   "linea": "like"
+  },
+  {
+   "w": "y",
+   "from": 692,
+   "to": 694,
+   "linea": "like"
+  },
+  {
+   "w": "síguenos",
+   "from": 694,
+   "to": 707,
+   "linea": "like"
+  },
+  {
+   "w": "si",
+   "from": 710,
+   "to": 712,
+   "linea": "like"
+  },
+  {
+   "w": "te",
+   "from": 714,
+   "to": 716,
+   "linea": "like"
+  },
+  {
+   "w": "gustan",
+   "from": 717,
+   "to": 727,
+   "linea": "like"
+  },
+  {
+   "w": "nuestros",
+   "from": 728,
+   "to": 739,
+   "linea": "like"
+  },
+  {
+   "w": "vídeos.",
+   "from": 740,
+   "to": 753,
+   "linea": "like"
+  }
+ ]
+}

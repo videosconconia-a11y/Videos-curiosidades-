@@ -1,0 +1,733 @@
+{
+ "fps": 30,
+ "total": 933,
+ "escenas": [
+  {
+   "id": "gancho",
+   "from": 0,
+   "dur": 108
+  },
+  {
+   "id": "carrera",
+   "from": 108,
+   "dur": 284
+  },
+  {
+   "id": "mesa",
+   "from": 392,
+   "dur": 134
+  },
+  {
+   "id": "barra",
+   "from": 526,
+   "dur": 120
+  },
+  {
+   "id": "cta",
+   "from": 646,
+   "dur": 159
+  },
+  {
+   "id": "like",
+   "from": 805,
+   "dur": 128
+  }
+ ],
+ "eventos": [
+  {
+   "escena": "gancho",
+   "linea": "gancho",
+   "tipo": "golpe",
+   "k": 0,
+   "f": 25
+  },
+  {
+   "escena": "carrera",
+   "linea": "c1",
+   "tipo": "escribe",
+   "k": 0,
+   "f": 136
+  },
+  {
+   "escena": "carrera",
+   "linea": "c1",
+   "tipo": "cansa",
+   "k": 0,
+   "f": 269
+  },
+  {
+   "escena": "carrera",
+   "linea": "c2",
+   "tipo": "toque",
+   "k": 0,
+   "f": 310
+  },
+  {
+   "escena": "carrera",
+   "linea": "c2",
+   "tipo": "abre",
+   "k": 0,
+   "f": 342
+  },
+  {
+   "escena": "mesa",
+   "linea": "mesa",
+   "tipo": "toque",
+   "k": 0,
+   "f": 462
+  },
+  {
+   "escena": "barra",
+   "linea": "barra",
+   "tipo": "notif",
+   "k": 0,
+   "f": 583
+  },
+  {
+   "escena": "barra",
+   "linea": "barra",
+   "tipo": "notif",
+   "k": 1,
+   "f": 600
+  },
+  {
+   "escena": "barra",
+   "linea": "barra",
+   "tipo": "notif",
+   "k": 2,
+   "f": 616
+  },
+  {
+   "escena": "cta",
+   "linea": "cta",
+   "tipo": "tarjeta",
+   "k": 0,
+   "f": 650
+  },
+  {
+   "escena": "cta",
+   "linea": "cta",
+   "tipo": "telefono",
+   "k": 0,
+   "f": 718
+  },
+  {
+   "escena": "like",
+   "linea": "like",
+   "tipo": "like",
+   "k": 0,
+   "f": 821
+  },
+  {
+   "escena": "like",
+   "linea": "like",
+   "tipo": "sigue",
+   "k": 0,
+   "f": 834
+  }
+ ],
+ "lineas": [
+  {
+   "id": "gancho",
+   "escena": "gancho",
+   "from": 4,
+   "to": 98
+  },
+  {
+   "id": "c1",
+   "escena": "carrera",
+   "from": 111,
+   "to": 270
+  },
+  {
+   "id": "c2",
+   "escena": "carrera",
+   "from": 284,
+   "to": 382
+  },
+  {
+   "id": "mesa",
+   "escena": "mesa",
+   "from": 395,
+   "to": 516
+  },
+  {
+   "id": "barra",
+   "escena": "barra",
+   "from": 529,
+   "to": 634
+  },
+  {
+   "id": "cta",
+   "escena": "cta",
+   "from": 650,
+   "to": 795
+  },
+  {
+   "id": "like",
+   "escena": "like",
+   "from": 809,
+   "to": 894
+  }
+ ],
+ "palabras": [
+  {
+   "w": "Esto",
+   "from": 4,
+   "to": 10,
+   "linea": "gancho"
+  },
+  {
+   "w": "es",
+   "from": 11,
+   "to": 15,
+   "linea": "gancho"
+  },
+  {
+   "w": "lo",
+   "from": 17,
+   "to": 21,
+   "linea": "gancho"
+  },
+  {
+   "w": "que",
+   "from": 22,
+   "to": 24,
+   "linea": "gancho"
+  },
+  {
+   "w": "tarda",
+   "from": 25,
+   "to": 35,
+   "linea": "gancho"
+  },
+  {
+   "w": "tu",
+   "from": 36,
+   "to": 39,
+   "linea": "gancho"
+  },
+  {
+   "w": "cliente",
+   "from": 41,
+   "to": 58,
+   "linea": "gancho"
+  },
+  {
+   "w": "en",
+   "from": 60,
+   "to": 61,
+   "linea": "gancho"
+  },
+  {
+   "w": "dejarte",
+   "from": 63,
+   "to": 75,
+   "linea": "gancho"
+  },
+  {
+   "w": "una",
+   "from": 76,
+   "to": 80,
+   "linea": "gancho"
+  },
+  {
+   "w": "reseña.",
+   "from": 81,
+   "to": 96,
+   "linea": "gancho"
+  },
+  {
+   "w": "Sin",
+   "from": 111,
+   "to": 114,
+   "linea": "c1"
+  },
+  {
+   "w": "tarjeta:",
+   "from": 115,
+   "to": 132,
+   "linea": "c1"
+  },
+  {
+   "w": "buscar",
+   "from": 136,
+   "to": 144,
+   "linea": "c1"
+  },
+  {
+   "w": "el",
+   "from": 147,
+   "to": 149,
+   "linea": "c1"
+  },
+  {
+   "w": "bar,",
+   "from": 149,
+   "to": 155,
+   "linea": "c1"
+  },
+  {
+   "w": "acertar",
+   "from": 158,
+   "to": 171,
+   "linea": "c1"
+  },
+  {
+   "w": "con",
+   "from": 172,
+   "to": 175,
+   "linea": "c1"
+  },
+  {
+   "w": "el",
+   "from": 175,
+   "to": 177,
+   "linea": "c1"
+  },
+  {
+   "w": "nombre,",
+   "from": 181,
+   "to": 189,
+   "linea": "c1"
+  },
+  {
+   "w": "bajar,",
+   "from": 192,
+   "to": 200,
+   "linea": "c1"
+  },
+  {
+   "w": "encontrar",
+   "from": 204,
+   "to": 219,
+   "linea": "c1"
+  },
+  {
+   "w": "el",
+   "from": 221,
+   "to": 222,
+   "linea": "c1"
+  },
+  {
+   "w": "botón…",
+   "from": 223,
+   "to": 238,
+   "linea": "c1"
+  },
+  {
+   "w": "y",
+   "from": 238,
+   "to": 240,
+   "linea": "c1"
+  },
+  {
+   "w": "a",
+   "from": 240,
+   "to": 248,
+   "linea": "c1"
+  },
+  {
+   "w": "mitad,",
+   "from": 252,
+   "to": 255,
+   "linea": "c1"
+  },
+  {
+   "w": "se",
+   "from": 256,
+   "to": 269,
+   "linea": "c1"
+  },
+  {
+   "w": "cansa.",
+   "from": 269,
+   "to": 270,
+   "linea": "c1"
+  },
+  {
+   "w": "Con",
+   "from": 284,
+   "to": 286,
+   "linea": "c2"
+  },
+  {
+   "w": "tarjeta:",
+   "from": 288,
+   "to": 302,
+   "linea": "c2"
+  },
+  {
+   "w": "un",
+   "from": 304,
+   "to": 309,
+   "linea": "c2"
+  },
+  {
+   "w": "toque,",
+   "from": 310,
+   "to": 319,
+   "linea": "c2"
+  },
+  {
+   "w": "y",
+   "from": 322,
+   "to": 324,
+   "linea": "c2"
+  },
+  {
+   "w": "la",
+   "from": 323,
+   "to": 325,
+   "linea": "c2"
+  },
+  {
+   "w": "reseña",
+   "from": 326,
+   "to": 337,
+   "linea": "c2"
+  },
+  {
+   "w": "se",
+   "from": 338,
+   "to": 341,
+   "linea": "c2"
+  },
+  {
+   "w": "abre",
+   "from": 342,
+   "to": 348,
+   "linea": "c2"
+  },
+  {
+   "w": "sola.",
+   "from": 349,
+   "to": 360,
+   "linea": "c2"
+  },
+  {
+   "w": "Sin",
+   "from": 364,
+   "to": 368,
+   "linea": "c2"
+  },
+  {
+   "w": "apps.",
+   "from": 369,
+   "to": 377,
+   "linea": "c2"
+  },
+  {
+   "w": "Va",
+   "from": 395,
+   "to": 399,
+   "linea": "mesa"
+  },
+  {
+   "w": "junto",
+   "from": 400,
+   "to": 408,
+   "linea": "mesa"
+  },
+  {
+   "w": "a",
+   "from": 409,
+   "to": 411,
+   "linea": "mesa"
+  },
+  {
+   "w": "la",
+   "from": 410,
+   "to": 412,
+   "linea": "mesa"
+  },
+  {
+   "w": "cuenta",
+   "from": 414,
+   "to": 425,
+   "linea": "mesa"
+  },
+  {
+   "w": "o",
+   "from": 427,
+   "to": 429,
+   "linea": "mesa"
+  },
+  {
+   "w": "en",
+   "from": 430,
+   "to": 432,
+   "linea": "mesa"
+  },
+  {
+   "w": "cada",
+   "from": 433,
+   "to": 440,
+   "linea": "mesa"
+  },
+  {
+   "w": "mesa,",
+   "from": 440,
+   "to": 452,
+   "linea": "mesa"
+  },
+  {
+   "w": "y",
+   "from": 459,
+   "to": 461,
+   "linea": "mesa"
+  },
+  {
+   "w": "quien",
+   "from": 462,
+   "to": 468,
+   "linea": "mesa"
+  },
+  {
+   "w": "quiere,",
+   "from": 470,
+   "to": 481,
+   "linea": "mesa"
+  },
+  {
+   "w": "la",
+   "from": 483,
+   "to": 486,
+   "linea": "mesa"
+  },
+  {
+   "w": "usa",
+   "from": 487,
+   "to": 495,
+   "linea": "mesa"
+  },
+  {
+   "w": "en",
+   "from": 495,
+   "to": 498,
+   "linea": "mesa"
+  },
+  {
+   "w": "segundos.",
+   "from": 498,
+   "to": 513,
+   "linea": "mesa"
+  },
+  {
+   "w": "Y",
+   "from": 529,
+   "to": 532,
+   "linea": "barra"
+  },
+  {
+   "w": "tú,",
+   "from": 533,
+   "to": 539,
+   "linea": "barra"
+  },
+  {
+   "w": "detrás",
+   "from": 543,
+   "to": 553,
+   "linea": "barra"
+  },
+  {
+   "w": "de",
+   "from": 553,
+   "to": 555,
+   "linea": "barra"
+  },
+  {
+   "w": "la",
+   "from": 556,
+   "to": 558,
+   "linea": "barra"
+  },
+  {
+   "w": "barra,",
+   "from": 559,
+   "to": 569,
+   "linea": "barra"
+  },
+  {
+   "w": "vas",
+   "from": 576,
+   "to": 582,
+   "linea": "barra"
+  },
+  {
+   "w": "viendo",
+   "from": 583,
+   "to": 594,
+   "linea": "barra"
+  },
+  {
+   "w": "llegar",
+   "from": 595,
+   "to": 603,
+   "linea": "barra"
+  },
+  {
+   "w": "opiniones",
+   "from": 604,
+   "to": 617,
+   "linea": "barra"
+  },
+  {
+   "w": "nuevas.",
+   "from": 618,
+   "to": 631,
+   "linea": "barra"
+  },
+  {
+   "w": "Bares",
+   "from": 650,
+   "to": 659,
+   "linea": "cta"
+  },
+  {
+   "w": "y",
+   "from": 662,
+   "to": 664,
+   "linea": "cta"
+  },
+  {
+   "w": "restaurantes",
+   "from": 664,
+   "to": 684,
+   "linea": "cta"
+  },
+  {
+   "w": "de",
+   "from": 685,
+   "to": 686,
+   "linea": "cta"
+  },
+  {
+   "w": "Melilla:",
+   "from": 688,
+   "to": 700,
+   "linea": "cta"
+  },
+  {
+   "w": "te",
+   "from": 711,
+   "to": 714,
+   "linea": "cta"
+  },
+  {
+   "w": "la",
+   "from": 715,
+   "to": 717,
+   "linea": "cta"
+  },
+  {
+   "w": "llevamos",
+   "from": 718,
+   "to": 731,
+   "linea": "cta"
+  },
+  {
+   "w": "al",
+   "from": 731,
+   "to": 734,
+   "linea": "cta"
+  },
+  {
+   "w": "local",
+   "from": 736,
+   "to": 748,
+   "linea": "cta"
+  },
+  {
+   "w": "y",
+   "from": 750,
+   "to": 751,
+   "linea": "cta"
+  },
+  {
+   "w": "te",
+   "from": 753,
+   "to": 757,
+   "linea": "cta"
+  },
+  {
+   "w": "la",
+   "from": 758,
+   "to": 760,
+   "linea": "cta"
+  },
+  {
+   "w": "dejamos",
+   "from": 761,
+   "to": 773,
+   "linea": "cta"
+  },
+  {
+   "w": "configurada.",
+   "from": 774,
+   "to": 794,
+   "linea": "cta"
+  },
+  {
+   "w": "Y",
+   "from": 809,
+   "to": 810,
+   "linea": "like"
+  },
+  {
+   "w": "dale",
+   "from": 811,
+   "to": 819,
+   "linea": "like"
+  },
+  {
+   "w": "like",
+   "from": 821,
+   "to": 832,
+   "linea": "like"
+  },
+  {
+   "w": "y",
+   "from": 833,
+   "to": 835,
+   "linea": "like"
+  },
+  {
+   "w": "síguenos",
+   "from": 834,
+   "to": 848,
+   "linea": "like"
+  },
+  {
+   "w": "si",
+   "from": 849,
+   "to": 852,
+   "linea": "like"
+  },
+  {
+   "w": "te",
+   "from": 854,
+   "to": 857,
+   "linea": "like"
+  },
+  {
+   "w": "gustan",
+   "from": 858,
+   "to": 867,
+   "linea": "like"
+  },
+  {
+   "w": "nuestros",
+   "from": 868,
+   "to": 878,
+   "linea": "like"
+  },
+  {
+   "w": "vídeos.",
+   "from": 879,
+   "to": 892,
+   "linea": "like"
+  }
+ ]
+}
